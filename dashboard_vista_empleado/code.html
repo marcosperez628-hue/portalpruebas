@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2d3133",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#000865",
+                    "tertiary-container": "#506d7b",
+                    "surface-container-high": "#e5e9eb",
+                    "secondary": "#006a6a",
+                    "on-surface": "#181c1e",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "on-secondary-fixed": "#002020",
+                    "surface-bright": "#f7fafc",
+                    "secondary-container": "#90efef",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#dfe0ff",
+                    "on-background": "#181c1e",
+                    "surface": "#f7fafc",
+                    "on-surface-variant": "#444556",
+                    "on-secondary-container": "#006e6e",
+                    "tertiary": "#385562",
+                    "tertiary-fixed": "#c9e7f7",
+                    "primary": "#1b31e7",
+                    "background": "#f7fafc",
+                    "inverse-primary": "#bdc2ff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#eef1f3",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e0e3e5",
+                    "outline-variant": "#c5c5d9",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#3e51ff",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-primary-fixed-variant": "#001ede",
+                    "secondary-fixed": "#93f2f2",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface-tint": "#3044f4",
+                    "on-primary-container": "#e8e8ff",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f1f4f6",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "surface-container": "#ebeef0",
+                    "surface-variant": "#e0e3e5",
+                    "surface-dim": "#d7dadc",
+                    "outline": "#757688"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background-color: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface flex min-h-screen">
+<!-- NavigationDrawer (JSON Authority) -->
+<aside class="fixed left-0 top-0 h-screen flex flex-col p-6 space-y-4 bg-slate-50 w-72 rounded-r-none border-r-0 transition-all duration-300 ease-in-out z-50">
+<div class="flex flex-col space-y-1 mb-8">
+<div class="flex items-center space-x-3 mb-6">
+<img alt="Alex Rivera" class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Close-up professional portrait of a smiling man with neat hair in a clean studio setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5YwutRUbt5UNZB79XgM_STxM2F0QFS0XGapmyKCvVEhaJsyMk_zgCXeORtbX7w2RTgTnzJbn90B99ll3aXXLetXbM30gFbjvnUBU9JphG_okzgA4tlSFUvf1CGGArKXvzZapfolyD6XBmDh8ADvS32THLdHRi6GjS-6ex9Z7A-YQfYG4P091ICAQOL7LqE0dCSy6kgbKjqDDRrZhYyECaNo3b35jC_O1GpOjqlszYMRKuCz3AcTU5ssE6k6tym1wu6fTiCAvPVg-C"/>
+<div>
+<p class="font-headline font-bold text-on-surface">Alex Rivera</p>
+<p class="font-label text-xs text-on-surface-variant">HR Administrator</p>
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest mt-1 block">Admin View</span>
+</div>
+</div>
+</div>
+<nav class="flex flex-col space-y-2">
+<!-- Dashboard (Active) -->
+<a class="flex items-center px-4 py-3 text-indigo-600 font-bold border-l-4 border-indigo-600 bg-indigo-50/50 hover:bg-slate-200/50 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="dashboard">dashboard</span>
+<span class="font-label text-sm">Dashboard</span>
+</a>
+<!-- Directory -> Inicio (Adapted to User Request) -->
+<a class="flex items-center px-4 py-3 text-slate-600 hover:text-indigo-500 hover:bg-slate-200/50 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="home">home</span>
+<span class="font-label text-sm">Inicio</span>
+</a>
+<!-- Time & Attendance -> Mi Perfil -->
+<a class="flex items-center px-4 py-3 text-slate-600 hover:text-indigo-500 hover:bg-slate-200/50 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="person">person</span>
+<span class="font-label text-sm">Mi Perfil</span>
+</a>
+<!-- Payroll -> Formación -->
+<a class="flex items-center px-4 py-3 text-slate-600 hover:text-indigo-500 hover:bg-slate-200/50 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="school">school</span>
+<span class="font-label text-sm">Formación</span>
+</a>
+<!-- Performance -> Beneficios -->
+<a class="flex items-center px-4 py-3 text-slate-600 hover:text-indigo-500 hover:bg-slate-200/50 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="card_giftcard">card_giftcard</span>
+<span class="font-label text-sm">Beneficios</span>
+</a>
+<!-- Settings -> Ayuda -->
+<a class="flex items-center px-4 py-3 text-slate-600 hover:text-indigo-500 hover:bg-slate-200/50 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="help">help</span>
+<span class="font-label text-sm">Ayuda</span>
+</a>
+</nav>
+</aside>
+<main class="flex-1 ml-72">
+<!-- TopAppBar (JSON Authority) -->
+<header class="sticky top-0 w-full px-8 py-4 flex justify-between items-center bg-white/80 backdrop-blur-xl z-40 shadow-sm">
+<div class="flex items-center space-x-4">
+<span class="material-symbols-outlined text-indigo-600" data-icon="menu">menu</span>
+<h1 class="text-2xl font-black text-indigo-700 tracking-tighter">The Curator</h1>
+</div>
+<div class="flex items-center space-x-6">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-xl text-sm focus:ring-2 focus:ring-primary w-64" placeholder="Buscar servicios..." type="text"/>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors" data-icon="notifications">notifications</span>
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-fixed text-sm" data-icon="person">person</span>
+</div>
+</div>
+</div>
+</header>
+<div class="p-8 max-w-7xl mx-auto space-y-8">
+<!-- Hero Greeting Section -->
+<section class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="text-4xl font-headline font-extrabold text-on-surface tracking-tight mb-2">¡Hola de nuevo, Alex!</h2>
+<p class="text-on-surface-variant font-body">Este es el resumen de tu actividad y bienestar hoy.</p>
+</div>
+<div class="flex gap-3">
+<button class="px-6 py-3 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl font-bold shadow-md hover:scale-[0.98] transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                        Nueva Solicitud
+                    </button>
+<button class="px-6 py-3 bg-secondary-container text-on-secondary-container rounded-xl font-bold hover:bg-secondary-fixed transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="lightbulb">lightbulb</span>
+                        Sugerencia
+                    </button>
+</div>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Vacation Card -->
+<div class="md:col-span-4 bg-surface-container-lowest p-8 rounded-xl flex flex-col justify-between min-h-[240px]">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined p-3 bg-indigo-50 text-primary rounded-full" data-icon="beach_access">beach_access</span>
+<span class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase bg-surface-container-low px-2 py-1 rounded">Días Restantes</span>
+</div>
+<div>
+<p class="text-5xl font-black font-headline text-on-surface mt-6">14</p>
+<p class="text-on-surface-variant text-sm mt-1">Días de vacaciones disponibles</p>
+</div>
+<div class="w-full bg-surface-container-low h-2 rounded-full mt-6 overflow-hidden">
+<div class="bg-primary h-full w-[60%]"></div>
+</div>
+</div>
+<!-- Last Payroll Card -->
+<div class="md:col-span-8 bg-surface-container-lowest p-8 rounded-xl min-h-[240px]">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-xl font-headline font-bold text-on-surface">Última Nómina</h3>
+<a class="text-primary text-sm font-bold flex items-center gap-1 hover:underline" href="#">
+                            Ver historial <span class="material-symbols-outlined text-xs" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="flex items-center justify-between p-6 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-4">
+<div class="p-3 bg-white rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="payments">payments</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Octubre 2023</p>
+<p class="text-xs text-on-surface-variant">Depositado el 28 Oct</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-black text-on-surface">2.450,00 €</p>
+<button class="text-xs font-bold text-indigo-600 mt-1 flex items-center gap-1 ml-auto">
+<span class="material-symbols-outlined text-xs" data-icon="download">download</span> PDF
+                            </button>
+</div>
+</div>
+</div>
+<!-- Personal Suggestions & Requests -->
+<div class="md:col-span-7 bg-surface-container-lowest p-8 rounded-xl">
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-xl font-headline font-bold text-on-surface">Mis Solicitudes y Sugerencias</h3>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-container-low text-on-surface-variant text-xs font-bold rounded-full cursor-pointer hover:bg-surface-container-high transition-colors">Todas</span>
+<span class="px-3 py-1 bg-white border border-outline-variant/30 text-on-surface-variant text-xs font-bold rounded-full cursor-pointer hover:bg-surface-container-low transition-colors">Pendientes</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-4 bg-surface hover:bg-slate-50 transition-colors rounded-xl border-l-4 border-secondary">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="description">description</span>
+<div>
+<p class="text-sm font-bold">Cambio de cuenta bancaria</p>
+<p class="text-xs text-on-surface-variant">Enviado: 12 Nov, 2023</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-bold uppercase rounded-full">Aprobado</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface hover:bg-slate-50 transition-colors rounded-xl border-l-4 border-tertiary-container">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="volunteer_activism">volunteer_activism</span>
+<div>
+<p class="text-sm font-bold">Sugerencia: Fruta fresca los viernes</p>
+<p class="text-xs text-on-surface-variant">Enviado: 05 Nov, 2023</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-tertiary-container text-on-tertiary-container text-[10px] font-bold uppercase rounded-full">En Revisión</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface hover:bg-slate-50 transition-colors rounded-xl border-l-4 border-primary">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="work">work</span>
+<div>
+<p class="text-sm font-bold">Solicitud de Teletrabajo (Especial)</p>
+<p class="text-xs text-on-surface-variant">Enviado: 01 Nov, 2023</p>
+</div>
+</div>
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant text-[10px] font-bold uppercase rounded-full">Pendiente</span>
+</div>
+</div>
+</div>
+<!-- Learning & Benefits Teasers -->
+<div class="md:col-span-5 grid grid-rows-2 gap-6">
+<div class="relative overflow-hidden bg-indigo-900 rounded-xl p-8 group cursor-pointer">
+<div class="absolute inset-0 opacity-40 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Modern high-tech workspace with multiple screens and soft blue ambient lighting, aesthetic of professional growth" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_nEhwtLT95-YB9ACDKBlZz_Dv0938_2sARoVOwjtDrog2_DzdHU3KqONG7B3WB9jCFFLSWEX-DynWqb_nQF_lIPztSDKcRHh-mWsXjEXVYLpkVctOHrVKuGBA301kCrk6euQoex1jG0V98xuypIZ_2t858YvJwvgC7zfaUR0Fooa3yMe5Olv3I0Odv64dmYfFHyQ4T8848IJo7uj22pIxE2CREYv0oTc4WEL35BPnnHy3lKteehftfbSi4LMJUbn8RVdl1DIjUivE')"></div>
+<div class="relative z-10 h-full flex flex-col justify-between">
+<p class="text-[10px] font-bold tracking-widest text-indigo-300 uppercase">Próximo Curso</p>
+<div>
+<h4 class="text-2xl font-headline font-bold text-white mb-2 leading-tight">Liderazgo Adaptativo</h4>
+<p class="text-indigo-200 text-sm">Comienza en 3 días • 4h estimadas</p>
+</div>
+</div>
+</div>
+<div class="bg-secondary-container rounded-xl p-8 flex flex-col justify-between cursor-pointer hover:bg-secondary-fixed transition-colors">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="featured_seasonal_and_gifts">featured_seasonal_and_gifts</span>
+<span class="material-symbols-outlined text-secondary" data-icon="open_in_new">open_in_new</span>
+</div>
+<div>
+<h4 class="text-xl font-headline font-bold text-on-secondary-container mb-1">Tus Beneficios</h4>
+<p class="text-on-secondary-fixed-variant text-sm">Explora descuentos en gimnasios y seguros de salud actualizados.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Focus Section: Community & Help -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-low p-10 rounded-xl flex items-center gap-8">
+<div class="flex-1">
+<h3 class="text-2xl font-headline font-bold mb-4">¿Necesitas ayuda?</h3>
+<p class="text-on-surface-variant mb-6">Consulta nuestro centro de soporte o inicia un chat directo con el equipo de soporte al empleado.</p>
+<button class="bg-on-surface text-surface px-8 py-3 rounded-full font-bold hover:bg-on-surface-variant transition-colors">
+                            Ir al Centro de Ayuda
+                        </button>
+</div>
+<div class="hidden lg:block w-32 h-32 bg-surface-container-highest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant" data-icon="support_agent">support_agent</span>
+</div>
+</div>
+<div class="bg-primary/5 p-10 rounded-xl flex items-center gap-8">
+<div class="flex-1">
+<h3 class="text-2xl font-headline font-bold mb-4 text-primary">Tu Perfil</h3>
+<p class="text-on-surface-variant mb-6">Mantén tus datos actualizados para recibir las mejores recomendaciones de formación y beneficios.</p>
+<button class="border-2 border-primary text-primary px-8 py-3 rounded-full font-bold hover:bg-primary hover:text-on-primary transition-colors">
+                            Editar Perfil
+                        </button>
+</div>
+<div class="hidden lg:block w-32 h-32 rounded-full overflow-hidden">
+<img alt="Alex Rivera Large" class="w-full h-full object-cover" data-alt="Clear profile photo of a man against a minimalist light background, professional headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd-HE0FMgNsza-swYkczU5pGWBgE71TvY6FBCOAc5O6sOLhZLqiKf79T2mXLVZrPZuUfpxFnxNSof-ZuvAx8iE3P4Bj2dliElw687I07seEHyMPEgYgo-f6BBmJMWkSLZk2CnpeXfQCq84rWV_OITE4De8sTsjkYa4Hfo5NAFwvjEssu1JhGkCuSd86cnRSr2flZAHPWGes4dwO5aDAhK0bZYupcSHnZUv8C2uBTU6sek09TwhqUr3hqMcPfoPJDychUI_iZc9KplY"/>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer -->
+<footer class="px-8 py-12 bg-surface text-on-surface-variant/60 text-xs flex flex-col md:flex-row justify-between items-center gap-4">
+<p>© 2023 The Curator HR Portal. Todos los derechos reservados.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary transition-colors" href="#">Política de Privacidad</a>
+<a class="hover:text-primary transition-colors" href="#">Condiciones de Uso</a>
+<a class="hover:text-primary transition-colors" href="#">Contacto</a>
+</div>
+</footer>
+</main>
+<!-- FAB (Conditional Logic Applied) -->
+<!-- Present on Dashboard as it aligns with primary actions -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</body></html>

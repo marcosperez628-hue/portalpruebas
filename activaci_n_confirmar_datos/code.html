@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Confirmar Perfil | The Digital Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-on-surface": "#eef1f3",
+                      "surface": "#f7fafc",
+                      "tertiary-fixed": "#c9e7f7",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#000865",
+                      "surface-container-low": "#f1f4f6",
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#93f2f2",
+                      "on-background": "#181c1e",
+                      "primary-fixed": "#dfe0ff",
+                      "on-tertiary-container": "#cfeefe",
+                      "surface-bright": "#f7fafc",
+                      "on-primary-fixed-variant": "#001ede",
+                      "on-tertiary": "#ffffff",
+                      "secondary": "#006a6a",
+                      "on-surface": "#181c1e",
+                      "on-secondary-fixed": "#002020",
+                      "on-error-container": "#93000a",
+                      "inverse-primary": "#bdc2ff",
+                      "tertiary-container": "#506d7b",
+                      "secondary-fixed-dim": "#76d6d5",
+                      "outline": "#757688",
+                      "tertiary-fixed-dim": "#adcbda",
+                      "primary-container": "#3e51ff",
+                      "outline-variant": "#c5c5d9",
+                      "on-primary": "#ffffff",
+                      "secondary-container": "#90efef",
+                      "inverse-surface": "#2d3133",
+                      "on-surface-variant": "#444556",
+                      "primary": "#1b31e7",
+                      "on-tertiary-fixed-variant": "#2e4b57",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed-variant": "#004f4f",
+                      "surface-variant": "#e0e3e5",
+                      "surface-container": "#ebeef0",
+                      "background": "#f7fafc",
+                      "on-secondary-container": "#006e6e",
+                      "surface-tint": "#3044f4",
+                      "on-tertiary-fixed": "#001f2a",
+                      "error": "#ba1a1a",
+                      "tertiary": "#385562",
+                      "on-primary-container": "#e8e8ff",
+                      "error-container": "#ffdad6",
+                      "surface-container-highest": "#e0e3e5",
+                      "surface-dim": "#d7dadc",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "surface-container-high": "#e5e9eb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<nav class="bg-[#f7fafc] dark:bg-slate-950/50 backdrop-blur-xl docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="hover:bg-[#f1f4f6] dark:hover:bg-slate-800 transition-colors p-2 rounded-full Active: opacity-80 duration-200">
+<span class="material-symbols-outlined text-[#3E51FF] dark:text-indigo-400">arrow_back</span>
+</button>
+<span class="font-manrope font-extrabold text-[#1b31e7] dark:text-indigo-400 tracking-tighter text-xl">The Digital Curator</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<span class="font-manrope font-bold tracking-tight text-slate-900 dark:text-slate-100">Confirmar Perfil</span>
+</div>
+<button class="hover:bg-[#f1f4f6] dark:hover:bg-slate-800 transition-colors p-2 rounded-full Active: opacity-80 duration-200">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">help_outline</span>
+</button>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-8 py-12 md:py-20 min-h-screen">
+<!-- Editorial Header Section -->
+<header class="mb-16 max-w-3xl">
+<p class="font-label text-primary font-semibold tracking-widest uppercase text-xs mb-4">Paso Final</p>
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold tracking-tighter text-on-surface mb-6">Tu presencia digital comienza aquí.</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-2xl">Revisa que tus datos básicos sean correctos y personaliza tu perfil con una fotografía profesional para mejorar la colaboración en el equipo.</p>
+</header>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Profile Photo Section (Asymmetric Large Column) -->
+<section class="md:col-span-5 lg:col-span-4 h-full">
+<div class="bg-surface-container-lowest rounded-xl p-8 h-full flex flex-col items-center justify-center text-center shadow-[0_12px_40px_rgba(24,28,30,0.06)] group cursor-pointer relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="relative z-10">
+<div class="w-48 h-48 rounded-full bg-surface-container-low mb-8 mx-auto flex items-center justify-center overflow-hidden border-4 border-surface-container-lowest outline outline-2 outline-outline-variant/20 transition-transform duration-300 group-hover:scale-105">
+<img alt="Profile Placeholder" class="w-full h-full object-cover" data-alt="professional headshot of a smiling man in a clean white studio setting with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyMtIYbXT1RVJ4yjgXVRHmQUyx-Go7ci5eSP5qEtjDILCQtY2GCOHslr6kCQ4VQ2oW7I7q8lcbexATeszWmjUVn6qRBtqy4LMHebQV1bnsootsD-hq3Ve35IRsjfgZZ7IFEFUtLERU1eH_VNIHWOfAkg4IZ6wcOa0GrTkMYB4xyhyhxtGoJ55gQ8rxsoyVL6NRdJzpKnTZATL8lGIrt9itv_jPdGMlWQopm4L7cFPFTjyopxVtHfFvzoMSeZ4a3y3NPadTH3Qjfc5D"/>
+</div>
+<h3 class="font-headline text-xl font-bold mb-2">Foto de Perfil</h3>
+<p class="text-on-surface-variant text-sm mb-6 px-4">Sube una imagen JPG o PNG. Tamaño recomendado: 400x400px.</p>
+<button class="flex items-center gap-2 px-6 py-3 bg-surface-container-high hover:bg-surface-variant text-on-surface rounded-full font-semibold transition-all duration-300">
+<span class="material-symbols-outlined text-xl">upload</span>
+<span>Subir Imagen</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Data Review Section (Asymmetric Right Content) -->
+<section class="md:col-span-7 lg:col-span-8 flex flex-col gap-8">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<!-- Name Card -->
+<div class="bg-surface-container-low rounded-xl p-8 transition-all hover:translate-y-[-4px]">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-outline mb-4 block">Nombre Completo</label>
+<div class="flex items-center justify-between">
+<p class="font-headline text-xl font-bold">Alejandro Santillán</p>
+<span class="material-symbols-outlined text-on-surface-variant/40">edit</span>
+</div>
+</div>
+<!-- Role Card -->
+<div class="bg-surface-container-low rounded-xl p-8 transition-all hover:translate-y-[-4px]">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-outline mb-4 block">Cargo / Puesto</label>
+<div class="flex items-center justify-between">
+<p class="font-headline text-xl font-bold">Senior UX Designer</p>
+<span class="material-symbols-outlined text-on-surface-variant/40">badge</span>
+</div>
+</div>
+<!-- Email Card -->
+<div class="bg-surface-container-low rounded-xl p-8 sm:col-span-2 transition-all hover:translate-y-[-4px]">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-outline mb-4 block">Correo Electrónico</label>
+<div class="flex items-center justify-between">
+<p class="font-headline text-xl font-bold">a.santillan@digitalcurator.com</p>
+<span class="material-symbols-outlined text-on-surface-variant/40">mail</span>
+</div>
+</div>
+</div>
+<!-- Activation Card / Call to Action -->
+<div class="bg-surface-container-lowest rounded-xl p-10 flex flex-col md:flex-row items-center justify-between gap-8 border-l-4 border-primary shadow-[0_12px_40px_rgba(24,28,30,0.06)] relative overflow-hidden">
+<div class="max-w-md">
+<h4 class="font-headline text-2xl font-bold mb-2">¿Todo listo para empezar?</h4>
+<p class="text-on-surface-variant">Al activar tu cuenta, aceptas nuestras políticas de uso y el código de conducta de la empresa.</p>
+</div>
+<button class="w-full md:w-auto px-10 py-5 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl font-bold text-lg shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all duration-300 flex items-center justify-center gap-3">
+<span>Activar mi cuenta</span>
+<span class="material-symbols-outlined">rocket_launch</span>
+</button>
+</div>
+<!-- Security Note -->
+<div class="flex items-center gap-4 px-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<p class="text-on-surface-variant text-sm">Tu información está protegida por encriptación de grado empresarial.</p>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f1f4f6] dark:bg-slate-900 full-width py-12 tonal-transition bg-slate-100 dark:bg-slate-800/50">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 w-full gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col gap-2">
+<span class="font-manrope font-bold text-slate-900 dark:text-slate-100 text-lg">The Curated Workspace</span>
+<p class="font-inter text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400">© 2024 The Curated Workspace. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-inter text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400 hover:text-[#3E51FF] dark:hover:text-indigo-300 transition-all" href="#">Privacy Policy</a>
+<a class="font-inter text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400 hover:text-[#3E51FF] dark:hover:text-indigo-300 transition-all" href="#">Terms of Service</a>
+<a class="font-inter text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400 hover:text-[#3E51FF] dark:hover:text-indigo-300 transition-all" href="#">Help Center</a>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Crear Contraseña | The Digital Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#eef1f3",
+                        "surface": "#f7fafc",
+                        "tertiary-fixed": "#c9e7f7",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#000865",
+                        "surface-container-low": "#f1f4f6",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#93f2f2",
+                        "on-background": "#181c1e",
+                        "primary-fixed": "#dfe0ff",
+                        "on-tertiary-container": "#cfeefe",
+                        "surface-bright": "#f7fafc",
+                        "on-primary-fixed-variant": "#001ede",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#006a6a",
+                        "on-surface": "#181c1e",
+                        "on-secondary-fixed": "#002020",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#bdc2ff",
+                        "tertiary-container": "#506d7b",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "outline": "#757688",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "primary-container": "#3e51ff",
+                        "outline-variant": "#c5c5d9",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#90efef",
+                        "inverse-surface": "#2d3133",
+                        "on-surface-variant": "#444556",
+                        "primary": "#1b31e7",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "surface-variant": "#e0e3e5",
+                        "surface-container": "#ebeef0",
+                        "background": "#f7fafc",
+                        "on-secondary-container": "#006e6e",
+                        "surface-tint": "#3044f4",
+                        "on-tertiary-fixed": "#001f2a",
+                        "error": "#ba1a1a",
+                        "tertiary": "#385562",
+                        "on-primary-container": "#e8e8ff",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e0e3e5",
+                        "surface-dim": "#d7dadc",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "surface-container-high": "#e5e9eb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(247, 250, 252, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-gradient-bg {
+            background: linear-gradient(135deg, #1b31e7 0%, #3e51ff 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopAppBar Shell (Suppressed navigation per rule: Task-Focused journey) -->
+<header class="sticky top-0 z-50 w-full bg-[#f7fafc] dark:bg-slate-950/50 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="font-manrope font-extrabold text-[#1b31e7] dark:text-indigo-400 tracking-tighter text-2xl">The Digital Curator</span>
+</div>
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="text-sm font-medium">Asistencia</span>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center p-6 md:p-12 relative overflow-hidden">
+<!-- Background Decorative Element (Asymmetric Editorial Feel) -->
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary-fixed-dim rounded-full blur-3xl opacity-20"></div>
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-secondary-fixed rounded-full blur-3xl opacity-20"></div>
+<div class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+<!-- Content Left: Editorial Welcome -->
+<div class="space-y-8">
+<div class="space-y-4">
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold tracking-widest uppercase">Onboarding</span>
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold tracking-tight text-on-background leading-tight">
+                        Tu espacio, <br/>
+<span class="text-primary">tu seguridad.</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-md leading-relaxed">
+                        Bienvenido a la comunidad. Para comenzar tu viaje como curador digital, necesitamos que establezcas una llave de acceso segura y privada.
+                    </p>
+</div>
+<!-- Requirement Bento-ish Grid -->
+<div class="grid grid-cols-1 gap-4">
+<div class="flex items-start gap-4 p-5 rounded-xl bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="w-10 h-10 rounded-xl bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined">shield_lock</span>
+</div>
+<div>
+<p class="font-headline font-bold text-on-surface">Arquitectura de Seguridad</p>
+<p class="text-sm text-on-surface-variant">Diseñada para proteger tu identidad y activos digitales dentro de la plataforma.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Content Right: Focused Password Card -->
+<div class="bg-surface-container-lowest rounded-3xl p-8 md:p-12 shadow-[0_12px_40px_rgba(24,28,30,0.06)] border border-outline-variant/20">
+<div class="mb-10">
+<h2 class="font-headline text-2xl font-bold text-on-background">Crea tu contraseña</h2>
+<p class="text-sm text-on-surface-variant mt-1">Ingresa una combinación robusta para continuar.</p>
+</div>
+<form class="space-y-6">
+<!-- Input New Password -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1" for="password">Nueva Contraseña</label>
+<div class="relative">
+<input class="w-full px-5 py-4 bg-surface-container-low border-2 border-transparent focus:border-primary focus:ring-0 rounded-xl transition-all outline-none placeholder:text-outline/50" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</div>
+<!-- Input Confirm Password -->
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1" for="confirm-password">Confirmar Contraseña</label>
+<div class="relative">
+<input class="w-full px-5 py-4 bg-surface-container-low border-2 border-transparent focus:border-primary focus:ring-0 rounded-xl transition-all outline-none placeholder:text-outline/50" id="confirm-password" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</div>
+<!-- Security Requirements List (No Lines) -->
+<div class="py-4 space-y-3">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-2">Requisitos de robustez</p>
+<div class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span>Mínimo 8 caracteres</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-outline-variant">radio_button_unchecked</span>
+<span>Al menos una letra mayúscula</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-outline-variant">radio_button_unchecked</span>
+<span>Incluir un número o símbolo</span>
+</div>
+</div>
+<!-- Main Action -->
+<button class="w-full custom-gradient-bg text-on-primary font-headline font-bold py-4 rounded-xl shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-100 transition-all" type="submit">
+                        Continuar a mi Perfil
+                    </button>
+</form>
+<div class="mt-8 pt-8 border-t border-outline-variant/10 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">verified_user</span>
+<span class="text-xs text-outline font-medium">Encriptación de grado bancario (AES-256)</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-[#f1f4f6] dark:bg-slate-900 full-width py-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 w-full gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row items-center gap-8">
+<span class="font-manrope font-bold text-slate-900 dark:text-slate-100">The Digital Curator</span>
+<p class="font-inter text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400">© 2024 The Curated Workspace. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-inter text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400 hover:text-[#3E51FF] dark:hover:text-indigo-300 transition-all" href="#">Privacy Policy</a>
+<a class="font-inter text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400 hover:text-[#3E51FF] dark:hover:text-indigo-300 transition-all" href="#">Terms of Service</a>
+<a class="font-inter text-sm font-medium tracking-wide text-slate-500 dark:text-slate-400 hover:text-[#3E51FF] dark:hover:text-indigo-300 transition-all" href="#">Help Center</a>
+</div>
+</div>
+</footer>
+</body></html>

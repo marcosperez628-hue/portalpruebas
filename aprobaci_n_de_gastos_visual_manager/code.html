@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e0e3e5",
+                        "on-surface": "#181c1e",
+                        "outline-variant": "#c5c5d9",
+                        "surface-container": "#ebeef0",
+                        "on-primary-fixed-variant": "#001ede",
+                        "surface-tint": "#3044f4",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#eef1f3",
+                        "surface-dim": "#d7dadc",
+                        "surface-container-low": "#f1f4f6",
+                        "surface-container-high": "#e5e9eb",
+                        "surface-bright": "#f7fafc",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#bdc2ff",
+                        "surface": "#f7fafc",
+                        "on-tertiary-container": "#cfeefe",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-secondary-fixed": "#002020",
+                        "tertiary-fixed": "#c9e7f7",
+                        "secondary": "#006a6a",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "secondary-container": "#90efef",
+                        "background": "#f7fafc",
+                        "tertiary-container": "#506d7b",
+                        "surface-container-highest": "#e0e3e5",
+                        "secondary-fixed": "#93f2f2",
+                        "on-primary-container": "#e8e8ff",
+                        "tertiary": "#385562",
+                        "primary-container": "#3e51ff",
+                        "outline": "#757688",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#444556",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "on-background": "#181c1e",
+                        "primary": "#1b31e7",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#006e6e",
+                        "primary-fixed": "#dfe0ff",
+                        "inverse-surface": "#2d3133",
+                        "on-primary-fixed": "#000865"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(247, 250, 252, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #1b31e7 0%, #3e51ff 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<div class="relative min-h-screen w-full flex flex-col overflow-x-hidden">
+<!-- Header: Back-to-Main Exception -->
+<header class="glass-header sticky top-0 z-50 flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline text-xl font-extrabold tracking-tight">Aprobación de Gastos</h1>
+</div>
+<div class="flex items-center gap-3">
+<span class="bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Manager</span>
+<div class="h-10 w-10 rounded-full overflow-hidden">
+<img alt="Manager profile" data-alt="Professional portrait of a mature male manager in a light blue shirt with a confident smile, neutral office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALbtXQ58kQ9vVJPdhOny5bRcuDHWHul2HLRm1e5JkYAdhiGGh7auoq_ZFYT-0H7JbDt0-C3hzo37PCoLLGPbreCB8roRDqRzUd8HeuoI3oq3n2uK2YWQYVVbeZJ7PQRLb6PzGTDMAUlVKlSmytF7pdwzdYfLQd98fOfOPxcJL0lqfaAMVVhcFlPB7ieIxtpBpeW4OtM52fYiSN69_qHtoGJPnZIRqVk1DsBXHzrqx4Ie4bi_0jWl1u2XDylsu02DMbjHYVBERl5-2P"/>
+</div>
+</div>
+</header>
+<main class="flex-1 px-6 py-8 space-y-10 max-w-5xl mx-auto w-full">
+<!-- Summary Section: Tonal Layering -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between min-h-[160px]">
+<span class="text-on-surface-variant font-label text-xs uppercase tracking-widest font-semibold">Pendientes de Equipo</span>
+<div>
+<div class="font-headline text-5xl font-extrabold tracking-tighter">14</div>
+<p class="text-on-surface-variant text-sm mt-1">Solicitudes por revisar hoy</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/10 p-8 rounded-xl flex flex-col justify-between min-h-[160px] shadow-[0_12px_40px_rgba(24,28,30,0.04)]">
+<span class="text-on-surface-variant font-label text-xs uppercase tracking-widest font-semibold">Presupuesto Mensual</span>
+<div>
+<div class="font-headline text-4xl font-extrabold tracking-tighter">€12,450.00</div>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-secondary h-full" style="width: 65%;"></div>
+</div>
+<p class="text-on-surface-variant text-xs mt-2">65% del límite asignado</p>
+</div>
+</div>
+<div class="primary-gradient p-8 rounded-xl flex flex-col justify-between min-h-[160px] text-on-primary">
+<span class="font-label text-xs uppercase tracking-widest font-semibold opacity-80">Tiempo de Respuesta</span>
+<div>
+<div class="font-headline text-4xl font-extrabold tracking-tighter">4.2h</div>
+<p class="text-sm opacity-90 mt-1">Promedio de aprobación</p>
+</div>
+</div>
+</section>
+<!-- Requests List -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="font-headline text-2xl font-extrabold tracking-tight">Solicitudes Recientes</h2>
+<button class="text-primary font-semibold text-sm hover:underline">Ver Historial</button>
+</div>
+<div class="space-y-4">
+<!-- Request Item 1 -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl transition-all hover:shadow-[0_12px_40px_rgba(24,28,30,0.06)] flex flex-col lg:flex-row gap-6 items-start lg:items-center">
+<div class="flex items-center gap-4 min-w-[240px]">
+<div class="h-14 w-14 rounded-full overflow-hidden shrink-0">
+<img alt="Employee avatar" data-alt="Young professional woman smiling with long brown hair, outdoor soft lighting, blurred park background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ-Szdj4EmBVkNhHccHnMZwKqZ9TplnBz_lpuC-1RQGfEccFlmUbRkqOZZR9ckB08wIk4sQP4ChH0Eud6Yllh5gZSi_EMtTv4DGz1JMbtPNqQqsLqc3_GA5gJ_KSrN4vvinlByXWLR97Lyi8Dh9myy2MLr3ID0DxJ-69sSaAjECzkoqUlUKWW3QvbyvUNNgwSrZRnmnUGE1Ji9PDBgT90c6kr_bmuCFHK9wXZX0ZTfKVrGfTPtjz-Dis6WbDB5ofvSpV59iSvU4Ppo"/>
+</div>
+<div>
+<h4 class="font-bold text-lg leading-tight">Sofía Martínez</h4>
+<p class="text-on-surface-variant text-sm">Product Designer</p>
+</div>
+</div>
+<div class="flex-1 space-y-1">
+<div class="flex items-center gap-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full">Viajes</span>
+<span class="text-on-surface-variant text-xs font-medium">Hace 2 horas</span>
+</div>
+<p class="font-medium text-base text-on-surface">Vuelo Madrid-Berlín (Conferencia UX)</p>
+<p class="text-on-surface-variant text-sm">Proyecto: Redesign Core 2024</p>
+</div>
+<div class="font-headline text-2xl font-extrabold text-right min-w-[120px]">
+                            €452.20
+                        </div>
+<!-- Ticket Quick View -->
+<div class="relative h-20 w-16 rounded-lg overflow-hidden cursor-pointer bg-surface-container group/ticket">
+<img alt="Ticket preview" class="object-cover h-full w-full opacity-60 group-hover/ticket:opacity-100 transition-opacity" data-alt="Close-up of a printed airline boarding pass on a clean wooden surface with shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU55xyLlzeia7V-rSfZjxg6-AGqKSCE3l1JCyPV9Z772zvSB_EtHepCBHNPkmsmB_GEsc1cpYcfjww3zPmtEaZF2fw2j5MTFKHNGmD3fjYqzdoTGtzF5KFInGgq6L3EvhXEm3n1UtH901BXRNJmojxbQySwcTJ5jHCzGUa0jH_F6D5TN0rt-H8X2SAxE241ixFJTWOTC7slq1JnhC0folBtlcLX6rtyYrVyWPNYNdLMaUD7bCp6wck-0iZIPKia1kUvVb7P47mY_JD"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface text-lg">visibility</span>
+</div>
+</div>
+<div class="flex gap-2 shrink-0">
+<button class="h-12 w-12 flex items-center justify-center rounded-xl bg-surface-container-low text-error hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<button class="h-12 px-6 primary-gradient text-on-primary rounded-xl font-bold flex items-center gap-2 shadow-lg shadow-primary/20">
+<span>Aprobar</span>
+<span class="material-symbols-outlined text-lg">check</span>
+</button>
+</div>
+</div>
+<!-- Request Item 2 -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl transition-all hover:shadow-[0_12px_40px_rgba(24,28,30,0.06)] flex flex-col lg:flex-row gap-6 items-start lg:items-center">
+<div class="flex items-center gap-4 min-w-[240px]">
+<div class="h-14 w-14 rounded-full overflow-hidden shrink-0">
+<img alt="Employee avatar" data-alt="Middle-aged man with beard and glasses, smiling, professional headshot in an urban indoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfav_yEykr_gcJtRJah44bGkxRib1tk5MMysLr-VLWz2u1_7cavPcYkghgu5iOAV21IvPfjaFh_ZVGBJaHHdTG7kmEK5QdyjdefCopJERngA5oq4r0CLRgfQf0VpM5pxZJaSidpSilvg1ZKuw1fHaoDXBidtpilFfKGNr4kfDz1hGmYxb-UQnbLP5Xql3HDqo5IMLUKkH4QqILAWldhZcg0Drh9XzNbJo7G1PhBbFSbiOhp1XMrzOxqVQG2fBTqvDe9SqzvAnsqEZo"/>
+</div>
+<div>
+<h4 class="font-bold text-lg leading-tight">Marcos Silva</h4>
+<p class="text-on-surface-variant text-sm">Lead Engineer</p>
+</div>
+</div>
+<div class="flex-1 space-y-1">
+<div class="flex items-center gap-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full">Comidas</span>
+<span class="text-on-surface-variant text-xs font-medium">Hace 5 horas</span>
+</div>
+<p class="font-medium text-base text-on-surface">Cena con Cliente - Amazon Web Services</p>
+<p class="text-on-surface-variant text-sm">Proyecto: Migración Cloud</p>
+</div>
+<div class="font-headline text-2xl font-extrabold text-right min-w-[120px]">
+                            €84.50
+                        </div>
+<!-- Ticket Quick View -->
+<div class="relative h-20 w-16 rounded-lg overflow-hidden cursor-pointer bg-surface-container group/ticket">
+<img alt="Receipt preview" class="object-cover h-full w-full opacity-60 group-hover/ticket:opacity-100 transition-opacity" data-alt="Close-up photo of a long paper restaurant receipt on a dark gray slate background with focused text" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY1_XJJMc1PudjrfG3fih51itbYZUA5TE2udcXUvM1y8iyytjh6-p1Y9U3FXCc55magAYXurBVjjZRbscsy1bVJwe4x98UWu21m9bhiQ-UW3tWPHVQ_aAYTH7Rcc-SQTfirniDz104IynKfrm77wIIgZBjBjXOZjtr4GALaQ1VHM74sGZJD_cydj5bHvG3xCjnofUdArhAm33SNBPECViOslLAxdt6OAwfH4-T4tyYRv77AHXWPNNuJ7tnABR38DsdX8ubY7BOH7oY"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface text-lg">visibility</span>
+</div>
+</div>
+<div class="flex gap-2 shrink-0">
+<button class="h-12 w-12 flex items-center justify-center rounded-xl bg-surface-container-low text-error hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<button class="h-12 px-6 primary-gradient text-on-primary rounded-xl font-bold flex items-center gap-2 shadow-lg shadow-primary/20">
+<span>Aprobar</span>
+<span class="material-symbols-outlined text-lg">check</span>
+</button>
+</div>
+</div>
+<!-- Request Item 3 -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl transition-all hover:shadow-[0_12px_40px_rgba(24,28,30,0.06)] flex flex-col lg:flex-row gap-6 items-start lg:items-center">
+<div class="flex items-center gap-4 min-w-[240px]">
+<div class="h-14 w-14 rounded-full overflow-hidden shrink-0">
+<img alt="Employee avatar" data-alt="Young professional woman with short dark hair, wearing a white blazer, looking confident, soft office interior background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-IOQw6MSn51h51cx1WG94gMCFbbM_c6luSAlofZxkVroIV2k4ccqx1y3d2IfF_K23bbdv3GLJxY_sb9tj2OoXc32uE53s2wg7_AOd9fUY7tV7jbFxjaJciLC7JNpw4qc8I-jNGB-Tre5lf5euiju-FxM9QSrdMB2vpLCUBwmo0gGvT7VwBstFslei0oYeLJIkhxG_PNTW8pvVtv2DO2wjDbKl9tM8VEY7PXdCE5YVFN170Cil4mHnr7uB2lrWDGqrSRaii7XkBez4"/>
+</div>
+<div>
+<h4 class="font-bold text-lg leading-tight">Elena Ruiz</h4>
+<p class="text-on-surface-variant text-sm">Marketing Manager</p>
+</div>
+</div>
+<div class="flex-1 space-y-1">
+<div class="flex items-center gap-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full">Suscripciones</span>
+<span class="text-on-surface-variant text-xs font-medium">Ayer</span>
+</div>
+<p class="font-medium text-base text-on-surface">Licencia Anual Adobe Creative Cloud</p>
+<p class="text-on-surface-variant text-sm">Proyecto: Operaciones Globales</p>
+</div>
+<div class="font-headline text-2xl font-extrabold text-right min-w-[120px]">
+                            €623.88
+                        </div>
+<!-- Ticket Quick View -->
+<div class="relative h-20 w-16 rounded-lg overflow-hidden cursor-pointer bg-surface-container group/ticket">
+<div class="h-full w-full flex items-center justify-center bg-surface-container-high">
+<span class="material-symbols-outlined text-on-surface-variant">description</span>
+</div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface text-lg">visibility</span>
+</div>
+</div>
+<div class="flex gap-2 shrink-0">
+<button class="h-12 w-12 flex items-center justify-center rounded-xl bg-surface-container-low text-error hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<button class="h-12 px-6 primary-gradient text-on-primary rounded-xl font-bold flex items-center gap-2 shadow-lg shadow-primary/20">
+<span>Aprobar</span>
+<span class="material-symbols-outlined text-lg">check</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- No-line separation before footer area -->
+<div class="h-20"></div>
+</div>
+</body></html>

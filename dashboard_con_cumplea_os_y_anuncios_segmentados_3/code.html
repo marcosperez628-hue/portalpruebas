@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>El Curador | Portal del Empleado</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c5c5d9",
+                    "outline": "#757688",
+                    "primary": "#1b31e7",
+                    "secondary-fixed": "#93f2f2",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface": "#f7fafc",
+                    "surface-container": "#ebeef0",
+                    "on-tertiary-fixed": "#001f2a",
+                    "surface-container-high": "#e5e9eb",
+                    "on-surface-variant": "#444556",
+                    "on-primary-container": "#e8e8ff",
+                    "inverse-primary": "#bdc2ff",
+                    "on-background": "#181c1e",
+                    "tertiary-fixed": "#c9e7f7",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-error": "#ffffff",
+                    "background": "#f7fafc",
+                    "surface-container-low": "#f1f4f6",
+                    "surface-bright": "#f7fafc",
+                    "on-error-container": "#93000a",
+                    "secondary": "#006a6a",
+                    "on-secondary-fixed": "#002020",
+                    "on-primary-fixed-variant": "#001ede",
+                    "surface-dim": "#d7dadc",
+                    "inverse-surface": "#2d3133",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface": "#181c1e",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#90efef",
+                    "tertiary-container": "#506d7b",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "primary-container": "#3e51ff",
+                    "surface-tint": "#3044f4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#000865",
+                    "inverse-on-surface": "#eef1f3",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "primary-fixed": "#dfe0ff",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#006e6e",
+                    "tertiary": "#385562"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(247, 250, 252, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface min-h-screen pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-[#f7fafc]/80 backdrop-blur-xl docked full-width top-0 z-50 shadow-[0_12px_40px_rgba(24,28,30,0.06)] sticky">
+<div class="flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="text-[#1b31e7] font-extrabold tracking-tighter font-['Manrope'] text-2xl">El Curador</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#1b31e7] font-bold transition-colors duration-300" href="#">Inicio</a>
+<a class="text-[#181c1e] opacity-70 hover:bg-[#e5e9eb] transition-colors duration-300 px-3 py-1 rounded-xl" href="#">Directorio de Personal</a>
+<a class="text-[#181c1e] opacity-70 hover:bg-[#e5e9eb] transition-colors duration-300 px-3 py-1 rounded-xl" href="#">Documentos</a>
+<a class="text-[#181c1e] opacity-70 hover:bg-[#e5e9eb] transition-colors duration-300 px-3 py-1 rounded-xl" href="#">Mi Perfil</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#181c1e] opacity-70 hover:bg-[#e5e9eb] p-2 rounded-full transition-colors">notifications</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary/20">
+<img alt="retrato profesional de un director creativo sonriente" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXrIrFVU74e6kfVlTxeKq_vPG8C0m8yQyGAE_TU1RK1AvlkJTx67NtVl-HvstHcFABgvsI7-JkSOQq1S94Clsjiz7yWUFOBaD_5IfjBqrDPoudqscCmU-5VNXTF8lRdFsGkFm7Qg4-cA-eXn8VYbHpyolv7wtlS_YNCYqwSnx7XDRdzERGnF-xs17pA6RTF2LZzNO1f7J1OCrqmX2ReTAvFq8c3-Le1EISDDFskoBuIIi0yCbE2wbLD78z4qy4u5QG4Y7WLuwGFhOZ"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-8">
+<!-- Hero Editorial Header -->
+<section class="mb-12">
+<h1 class="font-headline font-extrabold text-5xl tracking-tight text-on-surface mb-2">¡Buenos días, Alex!</h1>
+<p class="text-on-surface-variant text-lg">Esto es lo que está pasando en el estudio hoy.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Quick Actions (Left Column) -->
+<div class="md:col-span-4 space-y-8">
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_12px_40px_rgba(24,28,30,0.06)]">
+<h3 class="font-headline font-bold text-xl mb-6">Enlaces Rápidos</h3>
+<div class="space-y-4">
+<button class="w-full flex items-center justify-between p-4 bg-primary text-on-primary rounded-xl font-semibold transition-transform active:scale-95 group">
+<span class="flex items-center gap-3">
+<span class="material-symbols-outlined">receipt_long</span>
+                            Ver último recibo
+                        </span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 bg-secondary-container text-on-secondary-container rounded-xl font-semibold transition-transform active:scale-95 group">
+<span class="flex items-center gap-3">
+<span class="material-symbols-outlined">event_busy</span>
+                            Solicitar tiempo libre
+                        </span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Birthdays & Anniversaries -->
+<div class="bg-surface-container-low rounded-xl p-6">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline font-bold text-xl">Celebraciones</h3>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Esta Semana</span>
+</div>
+<div class="space-y-4">
+<!-- Celebration Card 1 -->
+<div class="flex items-center gap-4 bg-surface-container-lowest p-3 rounded-xl">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0">
+<img alt="retrato de una diseñadora con gafas sonriendo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq9JFwAzoFXWgnaicOhQiKT35WY86i9z76n2_RvWU8ERnOjSJRcGDhZwOllOlKAzhoB8NuEboGkG2gcErXu5s3tMDkmZ3bqbJ2AvfT-enQ0x8BG77-8LuIpIEJt9R-9twJwtrSUFvirTh_sfKlCFzyDZP4gLhEbn-qXegLft7Hyv3mpyXVKeBFn9tnQyeihAaZKEeC1tPoXBE2dHmAgBMty5LU2JY5Li9R99NYlZqQq50fqJQUjEIE1XqX6ZAmjJIk_4huBPi0BrjT"/>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Sarah Chen</p>
+<p class="text-xs text-on-surface-variant">Cumpleaños Hoy</p>
+</div>
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">cake</span>
+</div>
+<!-- Celebration Card 2 -->
+<div class="flex items-center gap-4 bg-surface-container-lowest p-3 rounded-xl">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0">
+<img alt="hombre sonriendo con camisa casual de lino" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3UW4bhx7zMGHnQYJtC0LNNL_YvthciSNS9LBqV4WwWq5C0s5H9mhbPIpJNYwo_uiTzCAqxscP2pTzRFq9i_WAWVIncQZIQ88ACl1w3BsJ9AK_9Kyyc8X4ey7nhOcUL8PxGCX2tV-hd2nNCyVkd7wlezSbroRMSdqbIaxmyWx9s7BZ5i9RcU49ThZ3tc9vJvmjXvmFLnNEMx14e1LSq7-DDctPy3Ywthq92_6wFme0Veoj153Zt-KIrbhD-8_nldjGUdPld1zkddYw"/>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Marcus Wright</p>
+<p class="text-xs text-on-surface-variant">3er Aniversario</p>
+</div>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Announcements (Right Column) -->
+<div class="md:col-span-8 space-y-8">
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_12px_40px_rgba(24,28,30,0.06)] min-h-[600px]">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+<div>
+<h2 class="font-headline font-extrabold text-3xl tracking-tight">Anuncios</h2>
+<p class="text-on-surface-variant mt-1">Novedades personalizadas para tu espacio de trabajo</p>
+</div>
+<div class="flex gap-2">
+<select class="bg-surface-container-high border-none rounded-xl text-sm font-medium px-4 py-2 focus:ring-2 focus:ring-primary">
+<option>Todos los Departamentos</option>
+<option>Diseño</option>
+<option>Ingeniería</option>
+<option>Marketing</option>
+</select>
+</div>
+</div>
+<div class="space-y-12">
+<!-- Feature Announcement -->
+<article class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl aspect-[21/9] mb-6">
+<img alt="interior de oficina minimalista moderna" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQekuEUiVqzE4DyWX2cEp7Dd_i2ctyERRgjI3apmbrMlFLx_hMd2FFuSNnlwT9M6bofnMckyEPS5NfzKveCwoqpS_7nYytkyglI7y8NOEqnGoV4d4vRN9ZjfvrGhhIlPBmudtjrvffKCRiKRyQVk_mVGDfmbm83LkyEvRPgLXtqjx-qwezbs_zCLlwvhAYlAxYR8ApABQWGNr2Oyh6yHUXo0uKa6pcvA1cr5iP7v9Bl5ZXy8Lymgjv93qVQWSawjfwq8bkRXLGF8P8"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-on-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Global</span>
+</div>
+</div>
+<div class="max-w-2xl">
+<h3 class="font-headline font-bold text-2xl mb-3 group-hover:text-primary transition-colors">Nueva Apertura: Centro en Copenhague</h3>
+<p class="text-on-surface-variant leading-relaxed">Estamos encantados de anunciar que nuestro nuevo centro creativo abrirá sus puertas este septiembre en el corazón de Copenhague. Un espacio diseñado para el flujo colaborativo y la experimentación híbrida.</p>
+<div class="flex items-center gap-4 mt-4 text-xs font-medium text-outline">
+<span>24 de mayo, 2024</span>
+<span>•</span>
+<span>5 min de lectura</span>
+</div>
+</div>
+</article>
+<!-- Secondary Announcements List -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<article class="flex flex-col gap-4">
+<span class="text-secondary font-bold text-xs uppercase tracking-widest">Depto. de Diseño</span>
+<h4 class="font-headline font-bold text-lg leading-snug">La nueva biblioteca de activos de marca Q3 ya está en Figma</h4>
+<p class="text-on-surface-variant text-sm">Iconos actualizados, tokens de color y patrones editoriales listos para usar.</p>
+</article>
+<article class="flex flex-col gap-4">
+<span class="text-on-tertiary-fixed-variant font-bold text-xs uppercase tracking-widest">Bienestar</span>
+<h4 class="font-headline font-bold text-lg leading-snug">Semana de la Salud Mental: Calendario de Talleres</h4>
+<p class="text-on-surface-variant text-sm">Únete a nuestras sesiones diarias de meditación y enfoque a partir del próximo lunes.</p>
+</article>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff] shadow-[0_-8px_30px_rgba(0,0,0,0.04)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center bg-[#3E51FF]/10 text-[#3E51FF] rounded-2xl px-4 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 hover:opacity-100 transition-opacity active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest mt-1">Personal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 hover:opacity-100 transition-opacity active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest mt-1">Docs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 hover:opacity-100 transition-opacity active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest mt-1">Yo</span>
+</a>
+</nav>
+</body></html>

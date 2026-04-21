@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Workspace - Control Horario</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#006e6e",
+                        "secondary": "#006a6a",
+                        "surface-container-high": "#e5e9eb",
+                        "background": "#f7fafc",
+                        "on-surface": "#181c1e",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "outline": "#757688",
+                        "on-tertiary-fixed": "#001f2a",
+                        "tertiary-fixed": "#c9e7f7",
+                        "surface-container-low": "#f1f4f6",
+                        "surface-container-highest": "#e0e3e5",
+                        "primary-fixed": "#dfe0ff",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "secondary-fixed": "#93f2f2",
+                        "surface-dim": "#d7dadc",
+                        "tertiary": "#385562",
+                        "surface-container": "#ebeef0",
+                        "inverse-on-surface": "#eef1f3",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "on-tertiary-container": "#cfeefe",
+                        "inverse-surface": "#2d3133",
+                        "outline-variant": "#c5c5d9",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#90efef",
+                        "primary-container": "#3e51ff",
+                        "on-primary-fixed": "#000865",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-primary-fixed-variant": "#001ede",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#444556",
+                        "on-secondary-fixed": "#002020",
+                        "inverse-primary": "#bdc2ff",
+                        "on-primary-container": "#e8e8ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#506d7b",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#3044f4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#181c1e",
+                        "surface-bright": "#f7fafc",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "primary": "#1b31e7",
+                        "surface-variant": "#e0e3e5",
+                        "surface": "#f7fafc",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col md:flex-row">
+<!-- Navigation Drawer (Web) -->
+<aside class="hidden md:flex flex-col h-screen w-80 bg-[#f1f4f6] dark:bg-[#1c2124] rounded-r-3xl sticky top-0 overflow-y-auto shrink-0 py-8">
+<div class="px-8 mb-10 flex flex-col gap-1">
+<h2 class="font-headline font-bold text-indigo-600 text-sm tracking-widest uppercase">The Workspace</h2>
+<div class="flex items-center gap-4 mt-6">
+<img alt="User Avatar" class="w-12 h-12 rounded-full object-cover" data-alt="professional portrait of a confident male executive Alex Rivera with a friendly smile, studio lighting, corporate aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2Ji_kUupZ2e4ftFyHk8-3vbzbZ1nDC2SAl042-YU1FgX2SzeUu1oFpjnOZHxs9f3yHau0uvCrBNrJThkj7EV12OaPFnocSPSmeyUVCHw5wX3SnyqVhM0XPmlEIl0MrQP6Swa2er98WrlTjveWATac1hx24rdIDjTaHeTZcCWeFz-FN5DX2HamDFhx3df5YSJ3xbnszoz5CmR2HZbMcK1UlN41n01j2xKmF1H9i3qcUsUmArbrbsOkyMWtNXTxkG9Fk-N4p15LN4XD"/>
+<div>
+<p class="font-headline font-semibold text-on-surface">Alex Rivera</p>
+<p class="text-xs text-on-surface-variant">Product Strategy</p>
+</div>
+</div>
+</div>
+<nav class="flex flex-col flex-1">
+<a class="text-slate-500 hover:text-slate-900 px-8 py-4 flex items-center gap-4 transition-all hover:bg-slate-200" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-headline font-semibold">My Performance</span>
+</a>
+<a class="bg-white dark:bg-slate-800 text-indigo-600 shadow-sm rounded-xl mx-4 px-6 py-4 flex items-center gap-4 translate-x-1" href="#">
+<span class="material-symbols-outlined">schedule</span>
+<span class="font-headline font-semibold">Time Tracking</span>
+</a>
+<a class="text-slate-500 hover:text-slate-900 px-8 py-4 flex items-center gap-4 transition-all hover:bg-slate-200" href="#">
+<span class="material-symbols-outlined">group_add</span>
+<span class="font-headline font-semibold">Recruitment</span>
+</a>
+<a class="text-slate-500 hover:text-slate-900 px-8 py-4 flex items-center gap-4 transition-all hover:bg-slate-200" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-headline font-semibold">Engagement</span>
+</a>
+</nav>
+</aside>
+<main class="flex-1 flex flex-col min-w-0">
+<!-- TopAppBar -->
+<header class="bg-[#f7fafc] dark:bg-[#181c1e] flex justify-between items-center px-8 py-6 w-full max-w-screen-2xl mx-auto z-40">
+<h1 class="font-['Manrope'] font-bold tracking-tight text-3xl text-on-surface">Control Horario</h1>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex gap-8 items-center mr-8">
+<a class="text-slate-500 font-medium hover:text-indigo-500 transition-colors" href="#">Resumen</a>
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600" href="#">Tiempo</a>
+<a class="text-slate-500 font-medium hover:text-indigo-500 transition-colors" href="#">Solicitudes</a>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-slate-100 transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant">notifications</span>
+</button>
+<img alt="Employee Profile Picture" class="w-10 h-10 rounded-full bg-surface-container-high object-cover" data-alt="professional employee headshot, soft natural lighting, minimalist office background, high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzM7DziHgNMa_9oBstNjoONW37M2bo8cfHNosztvsJpQDAjK9GbZo20qnpaBX52iuHLWd1hQhseQ3QIEfG-R6e9TUyzF8o19Hg0q9QGrz0ZE2g-x5W5prOx3boqbJ_GVDTdxltuwV3Ft-WMYzcaOP-xcfitPZHo6dhe9YuKM68dZZRSeBK1G0ASZMvMnPhcFFb7I6HJ6R0x8GfiaV2ebpNJQcw01ik7cz1UiUpu7cli9mCV0jXODuXcORsU9MQdt6Bujsj73oUIJTs"/>
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="p-4 md:p-8 space-y-8 max-w-screen-2xl mx-auto w-full pb-32 md:pb-8">
+<!-- Hero Bento Grid Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Main Punch Clock Card -->
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-3xl p-8 flex flex-col items-center justify-center relative overflow-hidden group">
+<!-- Subtle background decoration -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/5 rounded-full blur-3xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="z-10 text-center space-y-6">
+<div class="space-y-1">
+<span class="text-xs font-label uppercase tracking-widest text-slate-400 font-bold">Tiempo transcurrido hoy</span>
+<div class="font-headline text-7xl font-extrabold tracking-tighter text-on-surface">06:24:18</div>
+</div>
+<!-- Punch Button Container with Glassmorphism -->
+<div class="py-4">
+<button class="relative group h-64 w-64 rounded-full flex flex-col items-center justify-center p-2 transition-transform active:scale-95 duration-300">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-primary-container rounded-full shadow-2xl opacity-90 group-hover:opacity-100 transition-opacity"></div>
+<div class="z-10 flex flex-col items-center text-white">
+<span class="material-symbols-outlined text-5xl mb-2" style="font-variation-settings: 'FILL' 1;">timer</span>
+<span class="font-headline text-3xl font-black">ENTRADA</span>
+<span class="text-xs opacity-70 mt-1 font-label uppercase tracking-wider">Registrar salida</span>
+</div>
+</button>
+</div>
+<div class="flex items-center justify-center gap-12 pt-4">
+<div class="text-center">
+<p class="text-xs text-slate-400 font-label uppercase tracking-widest">Inicio</p>
+<p class="font-headline font-bold text-lg">08:30 AM</p>
+</div>
+<div class="h-8 w-px bg-slate-100"></div>
+<div class="text-center">
+<p class="text-xs text-slate-400 font-label uppercase tracking-widest">Pausa</p>
+<p class="font-headline font-bold text-lg">1h 15m</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Info Stack -->
+<div class="flex flex-col gap-6">
+<!-- Geolocation Card -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="font-headline font-bold text-on-surface">Ubicación Actual</h3>
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-[10px] font-label font-bold rounded-full uppercase tracking-wider">Verificado</span>
+</div>
+<div class="relative h-40 w-full rounded-2xl overflow-hidden bg-surface-container-low group">
+<img alt="Map View" class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 transition-all duration-500" data-alt="clean minimalist map of a city center with soft gray tones and a single blue pin marker, editorial style" data-location="Madrid, Spain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaLiWXa7MmY9FaVKRa1N9b6hX356gmY8b9VrKxdoERfOu-R7M4lfmWe4R3mGflY178N2fijH7PlHNZAL9u40hcCfcMakqd0i6hApPcnweTU2HB2hrjBjxJlka_gngDCfsw6Grq8R0m-GVSjc50jQ79rmGZaFc01Gc1n-EH2qzhAdoxf16aDK__IEyTEJ8V1HkCbpkNXXNY0oQOFywRcL3I9z4_KonPD0vbYyTseE7FCAL04GNJMTXlbS5Lfhw5jrlMPCLj_2-HB3Kt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">location_on</span>
+<span class="text-xs font-semibold text-on-surface">Oficina Central, Madrid</span>
+</div>
+</div>
+</div>
+<!-- Today's Stats Card -->
+<div class="bg-surface-container-lowest rounded-3xl p-6 flex-1 flex flex-col justify-between">
+<h3 class="font-headline font-bold text-on-surface mb-4">Progreso Diario</h3>
+<div class="space-y-6">
+<div class="flex items-end gap-3 h-24 items-end justify-between px-2">
+<div class="w-full bg-surface-container-low rounded-full h-full relative flex flex-col justify-end overflow-hidden">
+<div class="bg-primary/20 w-full" style="height: 80%"></div>
+<div class="bg-primary w-full h-1 absolute bottom-0"></div>
+</div>
+<div class="w-full bg-surface-container-low rounded-full h-full relative flex flex-col justify-end overflow-hidden">
+<div class="bg-primary/20 w-full" style="height: 90%"></div>
+<div class="bg-primary w-full h-1 absolute bottom-0"></div>
+</div>
+<div class="w-full bg-primary rounded-full h-full relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-primary to-primary-container"></div>
+</div>
+<div class="w-full bg-surface-container-low rounded-full h-full"></div>
+<div class="w-full bg-surface-container-low rounded-full h-full"></div>
+</div>
+<div class="flex justify-between items-center text-xs font-label text-slate-500 uppercase tracking-widest font-bold">
+<span>Lun</span>
+<span>Mar</span>
+<span class="text-primary">Hoy</span>
+<span>Jue</span>
+<span>Vie</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Weekly History Section -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="font-headline font-bold text-2xl text-on-surface">Historial Semanal</h2>
+<button class="text-indigo-600 font-label text-sm font-bold flex items-center gap-1 hover:gap-2 transition-all">
+                        Ver todo el mes <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-8 py-4 font-label text-xs uppercase tracking-widest font-bold text-slate-500">Fecha</th>
+<th class="px-8 py-4 font-label text-xs uppercase tracking-widest font-bold text-slate-500">Entrada</th>
+<th class="px-8 py-4 font-label text-xs uppercase tracking-widest font-bold text-slate-500">Salida</th>
+<th class="px-8 py-4 font-label text-xs uppercase tracking-widest font-bold text-slate-500">Total</th>
+<th class="px-8 py-4 font-label text-xs uppercase tracking-widest font-bold text-slate-500">Estado</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-50">
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="px-8 py-5 font-headline font-semibold">Martes, 12 Oct</td>
+<td class="px-8 py-5 font-body text-on-surface-variant">08:32 AM</td>
+<td class="px-8 py-5 font-body text-on-surface-variant">06:05 PM</td>
+<td class="px-8 py-5 font-headline font-bold text-on-surface">08h 33m</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-tertiary-container text-white text-[10px] font-label font-bold rounded-full uppercase tracking-wider">Completado</span>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="px-8 py-5 font-headline font-semibold">Lunes, 11 Oct</td>
+<td class="px-8 py-5 font-body text-on-surface-variant">09:15 AM</td>
+<td class="px-8 py-5 font-body text-on-surface-variant">05:45 PM</td>
+<td class="px-8 py-5 font-headline font-bold text-on-surface">07h 30m</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-tertiary-container text-white text-[10px] font-label font-bold rounded-full uppercase tracking-wider">Completado</span>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="px-8 py-5 font-headline font-semibold">Viernes, 08 Oct</td>
+<td class="px-8 py-5 font-body text-on-surface-variant">08:20 AM</td>
+<td class="px-8 py-5 font-body text-on-surface-variant">04:30 PM</td>
+<td class="px-8 py-5 font-headline font-bold text-on-surface">08h 10m</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-tertiary-container text-white text-[10px] font-label font-bold rounded-full uppercase tracking-wider">Completado</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-white/80 dark:bg-[#181c1e]/80 backdrop-blur-xl shadow-[0_-12px_40px_rgba(24,28,30,0.06)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-indigo-500 transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-indigo-500 transition-all" href="#">
+<span class="material-symbols-outlined">rocket_launch</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Reviews</span>
+</a>
+<a class="flex flex-col items-center justify-center text-indigo-600 bg-indigo-50 dark:bg-indigo-900/20 rounded-2xl px-4 py-2 scale-110 duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">timer</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Time</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-indigo-500 transition-all" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Jobs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-indigo-500 transition-all" href="#">
+<span class="material-symbols-outlined">poll</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Surveys</span>
+</a>
+</nav>
+</body></html>

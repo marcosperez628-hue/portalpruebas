@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Roles y Permisos - The Workspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c5c5d9",
+                    "outline": "#757688",
+                    "primary": "#1b31e7",
+                    "secondary-fixed": "#93f2f2",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface": "#f7fafc",
+                    "surface-container": "#ebeef0",
+                    "on-tertiary-fixed": "#001f2a",
+                    "surface-container-high": "#e5e9eb",
+                    "on-surface-variant": "#444556",
+                    "on-primary-container": "#e8e8ff",
+                    "inverse-primary": "#bdc2ff",
+                    "on-background": "#181c1e",
+                    "tertiary-fixed": "#c9e7f7",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-error": "#ffffff",
+                    "background": "#f7fafc",
+                    "surface-container-low": "#f1f4f6",
+                    "surface-bright": "#f7fafc",
+                    "on-error-container": "#93000a",
+                    "secondary": "#006a6a",
+                    "on-secondary-fixed": "#002020",
+                    "on-primary-fixed-variant": "#001ede",
+                    "surface-dim": "#d7dadc",
+                    "inverse-surface": "#2d3133",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface": "#181c1e",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#90efef",
+                    "tertiary-container": "#506d7b",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "primary-container": "#3e51ff",
+                    "surface-tint": "#3044f4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#000865",
+                    "inverse-on-surface": "#eef1f3",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "primary-fixed": "#dfe0ff",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#006e6e",
+                    "tertiary": "#385562"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e5e9eb;
+            border-radius: 10px;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-[#f7fafc]/80 backdrop-blur-xl docked full-width top-0 z-50 flex justify-between items-center w-full px-6 py-4 shadow-[0_12px_40px_rgba(24,28,30,0.06)]">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="Usuario" class="w-full h-full object-cover" data-alt="close-up professional headshot of a smiling man with clean background, soft studio lighting, high resolution" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFeWGCVmEbxCBx62_WFiAQF7Hm62T8q2SwIqGUMz2VjEtjLqxz1yQdGn8aCdV-5d_vIQgb_P6_LXM0gM6e_GMBLYgVjwSSSkR91vpG9KuqHX0QHsL6hpSljJ5BRkB93to9JZ-ZtrDVWTGAFKitjAuQOEOKUYa3MPtv9K-QQgveenY60N_377bGzzNH9ZYiTwBESwncnPgwknVg0g5O4QGirg0jvPUQvzJ_1poqt5_qnpA2-wmJWpPGuJdVEBlKBAaHwsA2Mr1jDmTR"/>
+</div>
+<h1 class="font-['Manrope'] font-bold tracking-tight text-2xl text-[#1b31e7]">The Workspace</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-[#181c1e] opacity-70 hover:bg-[#e5e9eb] transition-colors duration-300 px-3 py-1 rounded-xl" href="#">Inicio</a>
+<a class="text-[#181c1e] opacity-70 hover:bg-[#e5e9eb] transition-colors duration-300 px-3 py-1 rounded-xl" href="#">Directorio</a>
+<a class="text-[#181c1e] opacity-70 hover:bg-[#e5e9eb] transition-colors duration-300 px-3 py-1 rounded-xl" href="#">Documentos</a>
+<a class="text-[#1b31e7] font-bold" href="#">Ajustes</a>
+</nav>
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-[#e5e9eb] p-2 rounded-full transition-colors active:scale-95" data-icon="notifications">notifications</button>
+</div>
+</header>
+<div class="flex h-screen pt-[72px]">
+<!-- NavigationDrawer -->
+<aside class="hidden lg:flex flex-col h-full w-80 bg-[#f1f4f6] py-8 px-4 border-none">
+<div class="px-4 mb-10 flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-white flex items-center justify-center shadow-sm overflow-hidden">
+<img alt="Alex Morgan" class="w-full h-full object-cover" data-alt="professional portrait of a creative designer with neutral background, focused expression, high fashion lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvwEpr6ddGomePi8u_YQyUSpE2E0MKCOZRr32c1iFfFLPmTK_21qBvaNLOG0Ofozgl1sPphMzOV2hU5LGVQht1iGYE1-p1qW6Yd5hCFtr9NLkgeqXLhwLHyeN9S2IYOFxLM-FFg4ykHoDV3881M4ks1PQXp9oBJYbqzVACQ13I5omtUtvn8O2vTm0Ffs-zX-PStaXqHRSIFUBwGL_jXNLEjPiaNmpD0_hRLeO8Y1fvj7vspMXTSQNQ8gRRWhIYxIzU5-GJ7G5kHpFh"/>
+</div>
+<div>
+<h2 class="font-headline font-bold text-on-surface">Alex Morgan</h2>
+<p class="text-xs text-on-surface-variant">Diseñador de Producto</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface opacity-60 hover:bg-[#e5e9eb] rounded-xl transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+<span class="font-medium text-sm">Información Personal</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface opacity-60 hover:bg-[#e5e9eb] rounded-xl transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="shield">shield</span>
+<span class="font-medium text-sm">Seguridad</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white text-[#1b31e7] border-l-4 border-[#1b31e7] font-semibold rounded-r-xl transition-all duration-200 shadow-sm" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-medium text-sm">Preferencias</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface opacity-60 hover:bg-[#e5e9eb] rounded-xl transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-medium text-sm">Historial Laboral</span>
+</a>
+</nav>
+<div class="mt-auto px-4 py-4 bg-surface-container rounded-2xl">
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-1">Estado</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-xs font-medium">Acceso de Administrador</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto custom-scrollbar px-6 py-8 md:px-12 md:py-10">
+<header class="mb-10">
+<h2 class="font-headline font-extrabold text-4xl tracking-tight mb-2">Roles y Permisos</h2>
+<p class="text-on-surface-variant max-w-2xl leading-relaxed">
+                    Defina niveles de control de acceso para su organización. Seleccione permisos específicos para mantener la seguridad mientras empodera a su equipo.
+                </p>
+</header>
+<!-- Bento-style Grid for Permissions -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
+<!-- Admin Role Card -->
+<section class="xl:col-span-1 bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_40px_rgba(24,28,30,0.06)] flex flex-col gap-8 transition-transform hover:scale-[1.01] duration-300">
+<div class="flex justify-between items-start">
+<div>
+<span class="inline-block px-3 py-1 bg-primary/10 text-primary font-bold text-[10px] uppercase tracking-wider rounded-full mb-3">Acceso al Sistema</span>
+<h3 class="font-headline font-bold text-2xl">Administrador</h3>
+</div>
+<div class="bg-surface-container p-3 rounded-2xl">
+<span class="material-symbols-outlined text-primary" data-icon="verified_user">verified_user</span>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede ver salarios</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede aprobar vacaciones</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede editar info. personal</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede gestionar documentos</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Manager Role Card -->
+<section class="xl:col-span-1 bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_40px_rgba(24,28,30,0.06)] flex flex-col gap-8 transition-transform hover:scale-[1.01] duration-300">
+<div class="flex justify-between items-start">
+<div>
+<span class="inline-block px-3 py-1 bg-secondary-container/20 text-on-secondary-container font-bold text-[10px] uppercase tracking-wider rounded-full mb-3">Acceso Departamental</span>
+<h3 class="font-headline font-bold text-2xl">Gerente</h3>
+</div>
+<div class="bg-surface-container p-3 rounded-2xl">
+<span class="material-symbols-outlined text-secondary" data-icon="supervisor_account">supervisor_account</span>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede ver salarios</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede aprobar vacaciones</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede editar info. personal</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede gestionar documentos</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Employee Role Card -->
+<section class="xl:col-span-1 bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_40px_rgba(24,28,30,0.06)] flex flex-col gap-8 transition-transform hover:scale-[1.01] duration-300">
+<div class="flex justify-between items-start">
+<div>
+<span class="inline-block px-3 py-1 bg-tertiary-container/20 text-on-tertiary-fixed-variant font-bold text-[10px] uppercase tracking-wider rounded-full mb-3">Acceso Estándar</span>
+<h3 class="font-headline font-bold text-2xl">Empleado</h3>
+</div>
+<div class="bg-surface-container p-3 rounded-2xl">
+<span class="material-symbols-outlined text-tertiary" data-icon="person">person</span>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede ver salarios</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede aprobar vacaciones</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede editar info. personal</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between group">
+<span class="text-sm font-medium text-on-surface-variant group-hover:text-on-surface transition-colors">Puede gestionar documentos</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Bulk Management & Stats Bento Item -->
+<section class="xl:col-span-2 bg-[#1b31e7] p-8 rounded-xl flex flex-col md:flex-row gap-8 items-center justify-between overflow-hidden relative">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg fill="none" height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+<path d="M0 100 C 20 0, 50 0, 100 100" fill="none" stroke="white" stroke-width="0.5"></path>
+<path d="M0 80 C 30 20, 60 20, 100 80" fill="none" stroke="white" stroke-width="0.5"></path>
+</svg>
+</div>
+<div class="z-10">
+<h3 class="font-headline font-bold text-white text-3xl mb-4">Propagación Rápida</h3>
+<p class="text-white/80 max-w-sm mb-6">Aplique actualizaciones de permisos a los 428 usuarios al instante. Nuestro motor curador garantiza tiempo de inactividad cero.</p>
+<button class="bg-white text-primary font-bold px-6 py-3 rounded-xl transition-all active:scale-95 hover:shadow-lg">Actualizar Política Global</button>
+</div>
+<div class="z-10 grid grid-cols-2 gap-4 w-full md:w-auto">
+<div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10">
+<p class="text-[10px] uppercase tracking-widest text-white/60 mb-1">Usuarios Activos</p>
+<p class="text-2xl font-bold text-white">428</p>
+</div>
+<div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10">
+<p class="text-[10px] uppercase tracking-widest text-white/60 mb-1">Roles Personalizados</p>
+<p class="text-2xl font-bold text-white">12</p>
+</div>
+</div>
+</section>
+<!-- Recent Activity Bento Item -->
+<section class="xl:col-span-1 bg-surface-container-low p-8 rounded-xl flex flex-col gap-6">
+<h3 class="font-headline font-bold text-xl">Registro de Auditoría</h3>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xs" data-icon="history">history</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Admin actualizó 'Gerente'</p>
+<p class="text-xs text-on-surface-variant">Hace 2 minutos</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-xs" data-icon="person_add">person_add</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Nuevo 'Empleado' añadido</p>
+<p class="text-xs text-on-surface-variant">Hace 1 hora</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff] shadow-[0_-8px_30px_rgba(0,0,0,0.04)] rounded-t-3xl">
+<button class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest">Inicio</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest">Directorio</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest">Docs</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-[#3E51FF]/10 text-[#3E51FF] rounded-2xl px-4 py-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest">Yo</span>
+</button>
+</nav>
+</body></html>

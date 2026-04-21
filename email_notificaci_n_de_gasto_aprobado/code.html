@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notificación de Aprobación de Gasto - The Workspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "surface": "#f7fafc",
+                    "primary-fixed": "#dfe0ff",
+                    "tertiary-fixed": "#c9e7f7",
+                    "on-surface": "#181c1e",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "primary": "#1b31e7",
+                    "on-primary-fixed-variant": "#001ede",
+                    "background": "#f7fafc",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#93f2f2",
+                    "primary-container": "#3e51ff",
+                    "on-secondary-fixed": "#002020",
+                    "on-primary-container": "#e8e8ff",
+                    "on-primary-fixed": "#000865",
+                    "surface-bright": "#f7fafc",
+                    "outline-variant": "#c5c5d9",
+                    "surface-container-low": "#f1f4f6",
+                    "secondary": "#006a6a",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#eef1f3",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface-container": "#ebeef0",
+                    "on-tertiary-container": "#cfeefe",
+                    "surface-variant": "#e0e3e5",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#3044f4",
+                    "on-secondary-container": "#006e6e",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "surface-dim": "#d7dadc",
+                    "inverse-surface": "#2d3133",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "inverse-primary": "#bdc2ff",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "outline": "#757688",
+                    "on-background": "#181c1e",
+                    "tertiary": "#385562",
+                    "on-surface-variant": "#444556",
+                    "secondary-container": "#90efef",
+                    "tertiary-container": "#506d7b",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e5e9eb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen">
+<header class="fixed top-0 w-full z-50 bg-[#f7fafc]/80 backdrop-blur-xl flex justify-between items-center px-8 h-20 w-full">
+<div class="flex items-center gap-2">
+<span class="text-[#3E51FF] font-black italic text-2xl tracking-tighter">The Workspace</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-[#f1f4f6] transition-colors rounded-full">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary text-xs font-bold" title="Employee Profile">
+                AR
+            </div>
+</div>
+</header>
+<main class="pt-28 pb-32 px-4 md:px-8 max-w-4xl mx-auto">
+<div class="mb-12">
+<h1 class="text-4xl font-extrabold tracking-tight text-on-surface mb-2">Comunicaciones</h1>
+<p class="text-on-surface-variant">Centro de notificaciones y aprobaciones corporativas.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-8 md:p-12 shadow-[0_12px_40px_rgba(24,28,30,0.06)] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-primary/5 to-transparent rounded-full -translate-y-32 translate-x-32"></div>
+<div class="relative z-10">
+<div class="flex items-center justify-between mb-10">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<span class="block text-xs font-bold uppercase tracking-widest text-secondary mb-1">Notificación Oficial</span>
+<h2 class="text-2xl font-bold text-on-surface tracking-tight">¡Gasto Aprobado!</h2>
+</div>
+</div>
+<div class="hidden md:block text-right">
+<span class="text-sm font-medium text-on-surface-variant">Ref: EXP-2023-0892</span>
+</div>
+</div>
+<div class="mb-10">
+<p class="text-lg text-on-surface leading-relaxed">
+                        Hola <span class="font-bold">Alex Rivera</span>,
+                    </p>
+<p class="text-on-surface-variant mt-4 leading-relaxed max-w-2xl">
+                        Nos complace informarte que tu solicitud de reembolso de gastos ha sido revisada y aprobada por el departamento financiero. Los fondos serán transferidos a tu cuenta nómina en el próximo ciclo de pagos.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<div class="bg-surface-container-low p-6 rounded-xl transition-all hover:bg-surface-container-high">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant block mb-2">Importe Total</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-primary">124,50</span>
+<span class="text-lg font-bold text-primary">€</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl transition-all hover:bg-surface-container-high">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant block mb-2">Categoría</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary">restaurant</span>
+<span class="text-lg font-bold text-on-surface">Comidas</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl transition-all hover:bg-surface-container-high">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant block mb-2">Fecha Gasto</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary">calendar_today</span>
+<span class="text-lg font-bold text-on-surface">14 Oct, 2023</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-6 p-6 bg-primary/5 rounded-xl border-l-4 border-primary mb-12">
+<div class="flex-1">
+<h4 class="font-bold text-on-surface mb-1">¿Necesitas más detalles?</h4>
+<p class="text-sm text-on-surface-variant">Puedes revisar el desglose completo de la factura y los comentarios del aprobador directamente en tu portal de empleado.</p>
+</div>
+<a class="w-full md:w-auto px-8 py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-xl font-bold text-sm tracking-wide shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all text-center" href="#">
+                        Ver en el Portal
+                    </a>
+</div>
+<div class="border-t border-outline-variant/20 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container-high rounded-full overflow-hidden">
+<img alt="Finance Lead" class="w-full h-full object-cover" data-alt="Professional headshot of a middle-aged woman with glasses smiling warmly, clean office background with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFKbT8AqHxN-lFG0b8OllSmoFbm4whnIIwAGfwiLN1eiIo80qCzhUY9u4RlHl-iJm6M9m_8xhtll1Ff_mhp7jESO7VbRcW-Xb54qlnaumM4nf5ppG2eLzHD6oYJvRMHfTpjmm18YwqBtJeSbTpIqtp896-XLziBRcIjrOddaiZnHG_wkHr3c_mVxB1mzlL8EYBtEWvfsefquHnzWHU07ss93ValOp30YVWM9gxqHhaMxT92921kSFOCA-8lNqOQMWhL7yPozCQnOIT"/>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface">Aprobado por Elena Martínez</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider">Responsable de Finanzas</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold rounded-full uppercase">Completado</span>
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold rounded-full uppercase">Digitalizado</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center px-4">
+<p class="text-[11px] text-on-surface-variant leading-relaxed">
+                Este es un mensaje automático generado por <span class="font-bold">The Workspace</span>.<br/>
+                © 2023 The Workspace Inc. Calle de la Innovación 42, Madrid, España.
+            </p>
+<div class="flex justify-center gap-6 mt-4">
+<a class="text-[11px] font-bold text-primary hover:underline" href="#">Preferencias de email</a>
+<a class="text-[11px] font-bold text-primary hover:underline" href="#">Centro de Ayuda</a>
+<a class="text-[11px] font-bold text-primary hover:underline" href="#">Privacidad</a>
+</div>
+</div>
+</main>
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-6 pb-2 bg-[#ffffff]/90 backdrop-blur-lg rounded-t-3xl shadow-[0_-12px_40px_rgba(24,28,30,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-400" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Portal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#3E51FF] scale-110" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mail</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Inbox</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400" href="#">
+<span class="material-symbols-outlined">assignment_turned_in</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Profile</span>
+</a>
+</nav>
+<div class="hidden md:flex fixed left-0 top-20 h-[calc(100vh-5rem)] w-72 bg-[#f1f4f6] flex flex-col py-8 px-4 space-y-2">
+<div class="px-4 mb-8">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-12 h-12 rounded-xl bg-white shadow-sm flex items-center justify-center overflow-hidden">
+<img alt="Alex Rivera" class="w-full h-full object-cover" data-alt="Professional portrait of a young male executive in a blue suit, confident expression, neutral modern office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACs_AldVlQbC8hV_fphYKuROsSavVComlpkMeGk986LSErwqu9cYtdRuyqiDWYg366hYHQagAg3taKjZ6yRjER9B7DYvy32WtN_P9pD4--3lxjucT2DdXOwkEZgrsNnOdtRS0bnGernwBx5S_E128f7pv76AueXwpGBdL7efc5dg1mCTt9cTsV7pM94wWfLZxow06HvDU7tj-1R50Y9h4H5GwqfJHAB4BXYkXdLQQNEit-C5IHPDtBKbHkrydlH6_qWk9NMbrx-7o0"/>
+</div>
+<div>
+<h3 class="font-['Inter'] font-bold text-sm text-on-surface">Alex Rivera</h3>
+<p class="text-xs text-on-surface-variant">Department Lead</p>
+</div>
+</div>
+<div class="h-px bg-outline-variant/20 w-full mb-6"></div>
+</div>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:text-[#3E51FF] hover:bg-[#e5e9eb] transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">inbox</span>
+<span class="font-['Inter'] font-medium text-sm">Inbox</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:text-[#3E51FF] hover:bg-[#e5e9eb] transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">send</span>
+<span class="font-['Inter'] font-medium text-sm">Sent</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:text-[#3E51FF] hover:bg-[#e5e9eb] transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">archive</span>
+<span class="font-['Inter'] font-medium text-sm">Archive</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#3E51FF] font-bold border-l-4 border-[#3E51FF] bg-[#ffffff]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fact_check</span>
+<span class="font-['Inter'] font-medium text-sm">Approvals</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:text-[#3E51FF] hover:bg-[#e5e9eb] transition-all rounded-xl mt-auto" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Inter'] font-medium text-sm">Settings</span>
+</a>
+</div>
+</body></html>

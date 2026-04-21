@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-surface": "#2d3133",
+                      "on-tertiary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-primary-fixed": "#000865",
+                      "tertiary-container": "#506d7b",
+                      "surface-container-high": "#e5e9eb",
+                      "secondary": "#006a6a",
+                      "on-surface": "#181c1e",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#adcbda",
+                      "on-secondary-fixed": "#002020",
+                      "surface-bright": "#f7fafc",
+                      "secondary-container": "#90efef",
+                      "on-error": "#ffffff",
+                      "primary-fixed": "#dfe0ff",
+                      "on-background": "#181c1e",
+                      "surface": "#f7fafc",
+                      "on-surface-variant": "#444556",
+                      "on-secondary-container": "#006e6e",
+                      "tertiary": "#385562",
+                      "tertiary-fixed": "#c9e7f7",
+                      "primary": "#1b31e7",
+                      "background": "#f7fafc",
+                      "inverse-primary": "#bdc2ff",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-on-surface": "#eef1f3",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "on-tertiary-fixed": "#001f2a",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#e0e3e5",
+                      "outline-variant": "#c5c5d9",
+                      "on-secondary": "#ffffff",
+                      "primary-container": "#3e51ff",
+                      "secondary-fixed-dim": "#76d6d5",
+                      "on-primary-fixed-variant": "#001ede",
+                      "secondary-fixed": "#93f2f2",
+                      "on-tertiary-fixed-variant": "#2e4b57",
+                      "surface-tint": "#3044f4",
+                      "on-primary-container": "#e8e8ff",
+                      "error": "#ba1a1a",
+                      "surface-container-low": "#f1f4f6",
+                      "on-tertiary-container": "#cfeefe",
+                      "on-secondary-fixed-variant": "#004f4f",
+                      "surface-container": "#ebeef0",
+                      "surface-variant": "#e0e3e5",
+                      "surface-dim": "#d7dadc",
+                      "outline": "#757688"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            backdrop-filter: blur(20px);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 1.5rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar from JSON -->
+<header class="sticky top-0 w-full px-6 py-4 flex justify-between items-center bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none z-40">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-slate-500 hover:bg-slate-100 p-2 rounded-full transition-colors" data-icon="menu">menu</button>
+<span class="text-2xl font-black text-indigo-700 dark:text-indigo-400 tracking-tighter">The Curator</span>
+</div>
+<div class="flex items-center gap-4">
+<nav class="hidden md:flex gap-6 mr-6">
+<a class="text-sm font-medium font-inter text-slate-500 hover:text-indigo-500" href="#">Ayuda</a>
+<a class="text-sm font-medium font-inter text-indigo-600 dark:text-indigo-400 font-bold" href="#">Ajustes</a>
+</nav>
+<img alt="Employee Profile Picture" class="w-10 h-10 rounded-full object-cover" data-alt="professional portrait of a confident HR administrator with a warm smile in a brightly lit modern office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaZ353i67IUX4RPw9CJrXmXz6dYZTnprROq22hZ_v3yCyQoHe3W4CL-E2pnOTJbMU5wLFNR6TkNYxpdNQAzUVpIzDoGSgWqYiCWXFSQ-5ZyIMEtbrSKAqKnNByQwR5nOGzDPqGPaWYUvxBrEP8BVuIHxevV_Mut9lUHJUbQmp8AUwCFJEkAkRDI77fWmYqAW3UeGr03tLxnJFOjmChUaJfqmHHtnSVlL767j0qydZ9gdrElS_Dvc2LG_QQJFhkfXTIpiPDynjpRDWy"/>
+</div>
+</header>
+<div class="flex min-h-screen">
+<!-- NavigationDrawer from JSON -->
+<aside class="fixed left-0 top-0 h-screen hidden md:flex flex-col p-6 space-y-4 bg-slate-50 dark:bg-slate-950 w-72 z-30 pt-24">
+<div class="flex items-center gap-4 mb-8">
+<img alt="User Profile" class="w-12 h-12 rounded-xl" data-alt="close-up profile photo of a modern professional male in business casual attire with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoszfghCCPrUpN_btWqnYET1rKhRfUyPkxbZRKsCM6VOKmB7_jIozGKv4YCxai8chQSVDOWRQWkdX2GSDvVD-lfX4IP44v8NViLQcGsM47HrdGKdQe8wXOVEdqiEyuoDQYR_Tzyld9jk1ueB3tnpuzEhoSOsD5tSjCGNtDBmfSiNt5AHfwhDqmLfNrgI-JDx3wQITqGawlsdLL-AQlpCQHX4Yqa2UVIBN98FjXe6Ljt_r1NmS6YvS9oGvKf0kImjIuMJyjzsH3dygE"/>
+<div class="flex flex-col">
+<span class="font-manrope font-bold text-on-surface">Alex Rivera</span>
+<span class="font-inter text-xs text-slate-500 uppercase tracking-wider">Admin View</span>
+</div>
+</div>
+<nav class="space-y-1">
+<div class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 ease-in-out text-slate-600 dark:text-slate-400 hover:bg-slate-200/50">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-inter text-sm">Dashboard</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 ease-in-out text-slate-600 dark:text-slate-400 hover:bg-slate-200/50">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-inter text-sm">Directory</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 ease-in-out text-slate-600 dark:text-slate-400 hover:bg-slate-200/50">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+<span class="font-inter text-sm">Time &amp; Attendance</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 ease-in-out text-slate-600 dark:text-slate-400 hover:bg-slate-200/50">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-inter text-sm">Payroll</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 ease-in-out text-slate-600 dark:text-slate-400 hover:bg-slate-200/50">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span class="font-inter text-sm">Performance</span>
+</div>
+<div class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 ease-in-out text-indigo-600 dark:text-indigo-400 font-bold border-l-4 border-indigo-600 bg-indigo-50/50 dark:bg-indigo-900/20">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-inter text-sm">Settings</span>
+</div>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-72 p-6 md:p-12">
+<div class="max-w-6xl mx-auto">
+<!-- Page Header -->
+<div class="mb-12">
+<h1 class="text-4xl font-extrabold font-headline tracking-tighter text-on-surface mb-2">Roles y Permisos</h1>
+<p class="text-on-surface-variant max-w-2xl leading-relaxed">
+                        Define la arquitectura de acceso de tu organización. Administra quién puede visualizar, editar o aprobar flujos de trabajo con precisión editorial.
+                    </p>
+</div>
+<!-- Bento Style Grid for Roles Selection -->
+<div class="bento-grid mb-12">
+<!-- Admin Role Card -->
+<div class="col-span-12 md:col-span-4 p-8 bg-primary-container rounded-xl text-on-primary-container shadow-sm border-l-4 border-primary transition-transform hover:scale-[1.02] duration-300">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="shield_person">shield_person</span>
+<span class="px-3 py-1 bg-white/20 rounded-full text-xs font-bold uppercase tracking-widest">Activo</span>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-2">Administrador</h3>
+<p class="text-sm opacity-90 mb-6">Acceso total al sistema, configuraciones globales y gestión de usuarios senior.</p>
+<button class="w-full py-3 bg-white text-primary font-bold rounded-xl hover:bg-slate-50 transition-colors">Configurar Todo</button>
+</div>
+<!-- Manager Role Card -->
+<div class="col-span-12 md:col-span-4 p-8 bg-surface-container-lowest rounded-xl shadow-sm transition-transform hover:scale-[1.02] duration-300">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-4xl text-secondary" data-icon="manage_accounts">manage_accounts</span>
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold uppercase tracking-widest">Personalizado</span>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-2">Manager</h3>
+<p class="text-on-surface-variant text-sm mb-6">Gestión de equipos, aprobaciones de tiempo y revisiones de desempeño.</p>
+<button class="w-full py-3 bg-surface-container-high text-on-surface font-bold rounded-xl hover:bg-slate-200 transition-colors">Editar Accesos</button>
+</div>
+<!-- Employee Role Card -->
+<div class="col-span-12 md:col-span-4 p-8 bg-surface-container-lowest rounded-xl shadow-sm transition-transform hover:scale-[1.02] duration-300">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-4xl text-tertiary" data-icon="person">person</span>
+<span class="px-3 py-1 bg-tertiary-container text-on-tertiary rounded-full text-xs font-bold uppercase tracking-widest">Básico</span>
+</div>
+<h3 class="text-2xl font-bold font-headline mb-2">Empleado</h3>
+<p class="text-on-surface-variant text-sm mb-6">Visualización de datos personales, solicitud de permisos y recibos de nómina.</p>
+<button class="w-full py-3 bg-surface-container-high text-on-surface font-bold rounded-xl hover:bg-slate-200 transition-colors">Ver Límites</button>
+</div>
+</div>
+<!-- Permissions Matrix -->
+<div class="bg-surface-container-low rounded-xl p-1 overflow-hidden">
+<div class="bg-surface-container-lowest p-8 md:p-10">
+<div class="flex flex-col md:flex-row justify-between items-end mb-8 gap-4">
+<div>
+<h2 class="text-2xl font-bold font-headline mb-1">Matriz de Permisos</h2>
+<p class="text-on-surface-variant text-sm">Control detallado por módulos funcionales.</p>
+</div>
+<div class="flex gap-3">
+<button class="px-6 py-2 bg-surface-container-high rounded-xl text-sm font-semibold hover:bg-slate-200 transition-all">Exportar PDF</button>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-xl text-sm font-semibold shadow-lg shadow-primary/20 hover:opacity-90 transition-all">Guardar Cambios</button>
+</div>
+</div>
+<!-- Table-less Matrix (Editorial List) -->
+<div class="space-y-4">
+<!-- Header Row (Hidden on mobile) -->
+<div class="hidden md:grid grid-cols-12 gap-4 px-6 py-4 bg-surface-container-low rounded-xl">
+<div class="col-span-6 text-xs font-bold uppercase tracking-widest text-slate-500">Módulo y Funcionalidad</div>
+<div class="col-span-2 text-center text-xs font-bold uppercase tracking-widest text-slate-500">Admin</div>
+<div class="col-span-2 text-center text-xs font-bold uppercase tracking-widest text-slate-500">Manager</div>
+<div class="col-span-2 text-center text-xs font-bold uppercase tracking-widest text-slate-500">Empleado</div>
+</div>
+<!-- Permission Row: Directory -->
+<div class="grid grid-cols-12 gap-4 items-center px-6 py-6 hover:bg-slate-50 transition-colors rounded-xl group">
+<div class="col-span-12 md:col-span-6 flex items-center gap-4">
+<div class="w-12 h-12 bg-indigo-50 text-primary flex items-center justify-center rounded-xl">
+<span class="material-symbols-outlined" data-icon="contact_page">contact_page</span>
+</div>
+<div>
+<p class="font-bold font-headline">Directorio de Empleados</p>
+<p class="text-xs text-on-surface-variant">Búsqueda y visualización de perfiles.</p>
+</div>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Admin</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Manager</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Empleado</span>
+<span class="material-symbols-outlined text-slate-300" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</div>
+<!-- Permission Row: Payroll -->
+<div class="grid grid-cols-12 gap-4 items-center px-6 py-6 hover:bg-slate-50 transition-colors rounded-xl group">
+<div class="col-span-12 md:col-span-6 flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container flex items-center justify-center rounded-xl">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+<div>
+<p class="font-bold font-headline">Gestión de Nómina</p>
+<p class="text-xs text-on-surface-variant">Cálculo de impuestos y emisión de pagos.</p>
+</div>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Admin</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Manager</span>
+<span class="material-symbols-outlined text-slate-300" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Empleado</span>
+<span class="material-symbols-outlined text-slate-300" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</div>
+<!-- Permission Row: Approvals -->
+<div class="grid grid-cols-12 gap-4 items-center px-6 py-6 hover:bg-slate-50 transition-colors rounded-xl group">
+<div class="col-span-12 md:col-span-6 flex items-center gap-4">
+<div class="w-12 h-12 bg-tertiary-container text-on-tertiary flex items-center justify-center rounded-xl">
+<span class="material-symbols-outlined" data-icon="rule">rule</span>
+</div>
+<div>
+<p class="font-bold font-headline">Aprobaciones de Tiempo</p>
+<p class="text-xs text-on-surface-variant">Validar vacaciones y horas extras.</p>
+</div>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Admin</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Manager</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Empleado</span>
+<span class="material-symbols-outlined text-slate-300" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+</div>
+</div>
+<!-- Permission Row: Personal Data -->
+<div class="grid grid-cols-12 gap-4 items-center px-6 py-6 bg-indigo-50/20 rounded-xl group">
+<div class="col-span-12 md:col-span-6 flex items-center gap-4">
+<div class="w-12 h-12 bg-white text-on-surface flex items-center justify-center rounded-xl shadow-sm">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+</div>
+<div>
+<p class="font-bold font-headline">Mis Datos Personales</p>
+<p class="text-xs text-on-surface-variant">Actualizar información de contacto y bancaria.</p>
+</div>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Admin</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Manager</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="col-span-4 md:col-span-2 flex flex-col md:items-center gap-2">
+<span class="md:hidden text-[10px] uppercase font-bold text-slate-400">Empleado</span>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Editorial Bottom Card -->
+<div class="mt-12 flex flex-col md:flex-row gap-8 items-center">
+<div class="w-full md:w-1/3 h-64 overflow-hidden rounded-xl">
+<img alt="Seguridad" class="w-full h-full object-cover" data-alt="close-up of a high-tech biometric security scanner in a sleek minimalist workspace with moody blue lighting and shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDIS7oFx4c8R8WU8_S8mNKwF8Fs-j1-Q4y8sSvP_DQdI6V9odXn_CZcKkhDXhGl_W28XZyCyunboKfOZ0Ox05BrtQQRGWR5po6zf4y55Pu8O4VvPyIVY0_ugF5IhOnUhDyRk8Zpm0kDwByMF-WbFEb9thRPBIQi7TR8AZIVHtZNASMUAN_CoS6Hs38jWaKawh74RO8-5P9RUCmOEpailssaZBHyLlzSiHxzJC75oeUb_qlGFFZuYLf2ymR1C6R4YZafWjZhTa9Gs3U"/>
+</div>
+<div class="flex-1">
+<h4 class="text-xl font-bold font-headline mb-4">¿Necesitas una política personalizada?</h4>
+<p class="text-on-surface-variant mb-6 leading-relaxed">Si tu estructura organizacional requiere roles híbridos (ej: Manager de Proyecto con accesos de nómina), puedes clonar un perfil existente y ajustar los permisos individuales.</p>
+<button class="px-8 py-4 bg-on-surface text-surface rounded-full text-sm font-bold tracking-tight hover:opacity-90 transition-opacity flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                            Crear Nuevo Rol Personalizado
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Mobile Bottom Navigation Shell Suppression (As per UX Goal for focus) -->
+<!-- The page is deep configuration, so we prioritize the content canvas. -->
+</body></html>

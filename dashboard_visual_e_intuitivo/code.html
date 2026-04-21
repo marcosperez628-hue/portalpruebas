@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portal Ethos - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#001ede",
+                        "secondary-fixed": "#93f2f2",
+                        "on-secondary-container": "#006e6e",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f1f4f6",
+                        "tertiary-container": "#506d7b",
+                        "surface-container-high": "#e5e9eb",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "tertiary-fixed": "#c9e7f7",
+                        "primary-container": "#3e51ff",
+                        "outline-variant": "#c5c5d9",
+                        "primary": "#1b31e7",
+                        "on-surface": "#181c1e",
+                        "surface-tint": "#3044f4",
+                        "surface": "#f7fafc",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#d7dadc",
+                        "on-tertiary-fixed": "#001f2a",
+                        "outline": "#757688",
+                        "inverse-on-surface": "#eef1f3",
+                        "background": "#f7fafc",
+                        "on-surface-variant": "#444556",
+                        "surface-bright": "#f7fafc",
+                        "secondary": "#006a6a",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e0e3e5",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "primary-fixed": "#dfe0ff",
+                        "on-tertiary-container": "#cfeefe",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#2d3133",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "on-primary-container": "#e8e8ff",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "surface-container": "#ebeef0",
+                        "on-background": "#181c1e",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e0e3e5",
+                        "tertiary": "#385562",
+                        "secondary-container": "#90efef",
+                        "on-primary-fixed": "#000865",
+                        "inverse-primary": "#bdc2ff",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "on-secondary-fixed": "#002020"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7fafc; }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-card { backdrop-filter: blur(20px); }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f4f6; }
+        ::-webkit-scrollbar-thumb { background: #c5c5d9; border-radius: 10px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-40 flex justify-between items-center px-6 py-4 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none no-border bg-slate-100/50 dark:bg-slate-800/50">
+<div class="flex items-center gap-4">
+<div class="hidden md:block">
+<span class="text-2xl font-black text-indigo-700 dark:text-indigo-500 tracking-tighter">Portal Ethos</span>
+</div>
+<div class="block md:hidden">
+<img alt="Foto de perfil del empleado" class="w-10 h-10 rounded-full object-cover border-2 border-primary-container" data-alt="Close-up professional headshot of a friendly male UX designer with soft natural lighting and minimalist office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHpRXOXNXdxXjEhSnV33RsWd2DBindvJhsjFwyzGP8atEJAEK3OwNgPeeKgACLMCfdFJg7DW_7UidovwvogyBmbydq7ZaRsUpnwVipaFjmwnq_oMPiGIguE4mp2dP2DC42AR6PWd5Sjfu9WivSipU9gJ_KqyCvo6wUShy6QNnDORWtHWpNMHcktgCdjjDxgvtn5SwP2V6SVsv4q1VKx8FoBGWYUuULF1_Onyyll54yEphNWE2bpSbxKt8ooe7_lz58Cb5e75hE_w3z"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-8 font-['Manrope'] font-bold tracking-tight text-lg">
+<span class="text-indigo-700 dark:text-indigo-400 cursor-pointer">Dashboard</span>
+<span class="text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 transition-colors cursor-pointer px-2 rounded">Documentos</span>
+<span class="text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 transition-colors cursor-pointer px-2 rounded">Nóminas</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-indigo-600 dark:text-indigo-400 p-2 rounded-full hover:bg-slate-200/50 transition-colors active:scale-95 duration-200" data-icon="notifications">notifications</button>
+<div class="hidden md:block">
+<img alt="Foto de perfil del empleado" class="w-10 h-10 rounded-full object-cover" data-alt="High-resolution professional portrait of a male creative professional in a clean, modern studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeDVMhSlV7y5C0BWWcMIVP7q4cVBn4djgB4Dta5akNBVqOUNySDt0fx45hbU6tc-nfdsoPiWNiA6ZKPHwdDd2Ssk82qZpEYnvs0lQp5LOyyqD94JoR2U7H3d5p-DcLU1KOWnXwkL9ri4CuqU5d-xgDwZi9dpN-XZFSH7ragalnIhH1VhhprE2Ola2rpIYHk9EvG_AlDWvtcNIng2Ln_a0y59-32rViRtVmIAXGxRfNzhOtbXFbHXgp_ttONAwl9E4BP8FraL5PldIG"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Side Navigation (Web) -->
+<aside class="hidden md:flex fixed inset-y-0 left-0 z-50 flex-col p-6 h-full w-80 bg-white dark:bg-slate-950 shadow-2xl dark:shadow-indigo-900/20 rounded-r-3xl transition-transform duration-300">
+<div class="mb-12">
+<span class="text-xl font-bold text-slate-900 dark:white">Portal Ethos</span>
+</div>
+<div class="flex items-center gap-4 mb-10 p-4 rounded-2xl bg-slate-100 dark:bg-slate-900">
+<img alt="Avatar de usuario" class="w-12 h-12 rounded-full object-cover" data-alt="Professional avatar photo of a young male with a confident smile, wearing casual professional attire in a modern workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk53IaJcYUgdvPqaYy7kYxyy77qxQvyOSHN0VL3ZIlacZ-R0n16hra_uzWONYnCSjjFyyw-b5JXm6huivX9cTvv67OkjQn5iN8CsgVbhM094UIkFV99vyGiHMu09ZLC6hJbEInV9YOqH_stviKfsbZxZcuWGXIen4RVFHQiZ3_NIIW_N0Ep_irGo_L3TryUv-QJ_v92f_w-X7T23HIs-EKM2CbOdpippNSTd1gRRVlCcRsb1Fj9UXi3fvkA5ZPFupckUTijFtbpubX"/>
+<div>
+<h3 class="font-['Manrope'] font-bold text-slate-900 dark:text-white">Alex Rivera</h3>
+<p class="text-xs text-slate-500">Diseñador UX Senior</p>
+<p class="text-[10px] font-bold text-indigo-600 uppercase mt-1">Sede Central</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<!-- Dashboard Active -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 border-l-4 border-indigo-600 font-['Manrope'] font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl text-slate-600 dark:text-slate-400 hover:pl-6 hover:bg-slate-50 dark:hover:bg-slate-900 transition-all font-['Manrope'] font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span>Documentos</span>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl text-slate-600 dark:text-slate-400 hover:pl-6 hover:bg-slate-50 dark:hover:bg-slate-900 transition-all font-['Manrope'] font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span>Nóminas</span>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl text-slate-600 dark:text-slate-400 hover:pl-6 hover:bg-slate-50 dark:hover:bg-slate-900 transition-all font-['Manrope'] font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span>Calendario</span>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl text-slate-600 dark:text-slate-400 hover:pl-6 hover:bg-slate-50 dark:hover:bg-slate-900 transition-all font-['Manrope'] font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Configuración</span>
+</div>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-32 md:pb-12 md:pl-80 px-6 max-w-screen-2xl mx-auto min-h-screen">
+<!-- Greeting Section -->
+<section class="mb-12">
+<h1 class="text-4xl md:text-6xl font-headline font-extrabold tracking-tight text-on-surface mb-2">¡Hola, Alex! 👋</h1>
+<p class="text-lg text-on-surface-variant font-medium">Es un gran día para seguir construyendo juntos el futuro de Ethos.</p>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Quick Actions (Visual Buttons) -->
+<div class="md:col-span-8 flex flex-col gap-6">
+<div class="bg-surface-container-lowest p-8 rounded-xl">
+<h2 class="text-2xl font-headline font-bold text-on-surface mb-8">Acciones Rápidas</h2>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+<button class="group flex flex-col items-center justify-center p-8 bg-surface-container-low hover:bg-primary transition-all duration-300 rounded-xl">
+<div class="w-14 h-14 rounded-full bg-primary-fixed flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary group-hover:text-white" data-icon="beach_access">beach_access</span>
+</div>
+<span class="font-['Manrope'] font-bold text-sm text-on-surface-variant group-hover:text-white">Solicitar Vacaciones</span>
+</button>
+<button class="group flex flex-col items-center justify-center p-8 bg-surface-container-low hover:bg-primary transition-all duration-300 rounded-xl">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary group-hover:text-white" data-icon="receipt_long">receipt_long</span>
+</div>
+<span class="font-['Manrope'] font-bold text-sm text-on-surface-variant group-hover:text-white">Ver Nómina</span>
+</button>
+<button class="group flex flex-col items-center justify-center p-8 bg-surface-container-low hover:bg-primary transition-all duration-300 rounded-xl">
+<div class="w-14 h-14 rounded-full bg-tertiary-fixed flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-tertiary group-hover:text-white" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+<span class="font-['Manrope'] font-bold text-sm text-on-surface-variant group-hover:text-white">Registrar Gasto</span>
+</button>
+</div>
+</div>
+<!-- Announcements Board -->
+<div class="bg-surface-container-lowest p-8 rounded-xl h-full">
+<div class="flex justify-between items-center mb-8">
+<h2 class="text-2xl font-headline font-bold text-on-surface">Tablón de Anuncios</h2>
+<button class="text-primary font-bold text-sm hover:underline">Ver todo</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Announcement Card 1 -->
+<div class="relative group overflow-hidden rounded-xl bg-surface-container-low">
+<div class="h-48 overflow-hidden">
+<img alt="Nuevas oficinas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sleek, modern minimalist office interior with white walls, glass partitions, and lush indoor plants under soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE9gfNk5T4EgQ8TcJz9cAfOo_mRoTE5e56mnMajW805oaGyYmzz8x5YyjRdl3LFPrKN-LpCpOUisqLbJ7D0mWjXxsIFseVpEj2JeNHu2nJRTG77bX8OKL_dtZvP5cq5sDRYb_nBfu-03HvRs8JDptWrHaLUe8Twl0C8czDj5fUXCKCzh1bvGzvvPu6POP1ztv9xsJAPJIxyP5wXCtqen6ONW9ws0xg6XrvxUfLEscP5MwYmB7-VhdULrHcJpVv5JDXkCR6uIAp0W1r"/>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold uppercase tracking-widest mb-3">INSTALACIONES</span>
+<h3 class="text-xl font-headline font-bold text-on-surface mb-2 leading-tight">Inauguramos la nueva zona de coworking</h3>
+<p class="text-sm text-on-surface-variant line-clamp-2">A partir del próximo lunes podréis reservar los nuevos espacios de colaboración en la planta 4.</p>
+</div>
+</div>
+<!-- Announcement Card 2 -->
+<div class="relative group overflow-hidden rounded-xl bg-surface-container-low">
+<div class="h-48 overflow-hidden">
+<img alt="Bienestar corporativo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Team of diverse colleagues having a relaxed discussion around a table in a bright, contemporary workspace with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2meiRLwT3wbD513yzcM_JI5KopKZpwLvWFvkXTq7qW4zicFXLrpQCXWWO5ZZz4fW1dhUaWsDYwji3kXOvG5iBNqZuT0T3jF04M6NDy83UFbO6LzO-S1ZRhYdbbor7yfXiA1D9AqLXTdbCFcCpMSDg_u8UU-0gHZKcmxOCs6D9T3kjBLGGhnxKM4gtB39JXU5vV31bzHY1tL0ujNwWzfDgUqUEOjWV7yZbHfgimP10BZxXZw3reSBRVqIH6q9YQqZjLL6363pXt-7x"/>
+</div>
+<div class="p-6">
+<span class="inline-block px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary text-[10px] font-bold uppercase tracking-widest mb-3">RECURSOS HUMANOS</span>
+<h3 class="text-xl font-headline font-bold text-on-surface mb-2 leading-tight">Nueva política de trabajo flexible</h3>
+<p class="text-sm text-on-surface-variant line-clamp-2">Actualizamos nuestra guía de bienestar para adaptarnos mejor a vuestras necesidades personales.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Celebrations & Sidebar Info -->
+<div class="md:col-span-4 flex flex-col gap-8">
+<!-- Celebrations List -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm">
+<h2 class="text-2xl font-headline font-bold text-on-surface mb-8">Celebraciones</h2>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Elena" class="w-12 h-12 rounded-full object-cover" data-alt="Close-up portrait of a professional woman with a warm expression in a professional setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw0XWuwaPf4I5e__0kuLJRurCnuRbmjk_7daxCwSAoPbgD1VKn-EzHCAm6uDyvQlZQ6muSAOVx0tIvmrRo9iJs-WOlAVUbRu2ZHLwar_tZfXxYE0QnoYZHWnOt99RUHzVLCDCdVEJlLW7r68AiDGFEkspT3gyWODAWe54UGsoJZh5Yshw5I_KCeUSfZ7131PqWXeL6jiYzT-i6NqTl_abW5IjbCwjnECOaWrSoWwndgYFqsO4mOB31VIiVimGc_r6TMiRS_X7lffv8"/>
+<span class="absolute -bottom-1 -right-1 material-symbols-outlined text-xs bg-primary text-white p-1 rounded-full" data-icon="cake">cake</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Elena Sanz</h4>
+<p class="text-xs text-on-surface-variant">Hoy es su cumpleaños 🎂</p>
+</div>
+<button class="ml-auto text-primary p-2 hover:bg-primary-fixed rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="celebration">celebration</span>
+</button>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Marco" class="w-12 h-12 rounded-full object-cover" data-alt="Professional headshot of a middle-aged male with glasses, smiling softly against a neutral studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiFxW-TVNLanxI0WkQdJ7F7AmGZXw9UV81zb2hf62S8NhYIDxZriDgfoPhvXuVg7CY3CdMpqRq7L1C0lZKcz9-Z24ypUCyaUOzxmlu6S5y9yJp3CAJIuR10Aut-D1RFafmoqP9jRdGaVImy91vY_zjXnkBL2xDq6OWkJAvAzECgplV9KnDlr7CqjjZonZB4fFthhJiJ30--Wm6QJ3VLZ8JFd2JbdxDy7r1YGJbMLowxcDkAXiQK60RoeRVoyWLQFDa_MUPSHxD-2rj"/>
+<span class="absolute -bottom-1 -right-1 material-symbols-outlined text-xs bg-secondary text-white p-1 rounded-full" data-icon="military_tech">military_tech</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Marco Polo</h4>
+<p class="text-xs text-on-surface-variant">3 años en el equipo 🎊</p>
+</div>
+<button class="ml-auto text-primary p-2 hover:bg-primary-fixed rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative">
+<img alt="Lucía" class="w-12 h-12 rounded-full object-cover" data-alt="Close-up profile of a woman smiling brightly in an office setting with soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWQyC1fdeRuvto5j_Z6XXcImDLk3G7FjuWBQFS97CgsUgnBWhkhiOloKGxKa_Vk9ftaKFUPz0Vk-1G6caxSSTUuaqWVHc0kEgTTGf4lIMo0eAUTYJ9vk0JsPsZm9jRmTj8fL_2yv1cA3lUC6jswN7Kc6Lcc79R70Y_Nq6F4wq-0lwdH-O19xpLXeYZJwHRvpovpA3HBSMxGyUuXsoIPXNwl47vzpuqvqIK21LwulIc2g8F89r9hkLAGt3bpkg9rXeuAg_g68Vqj4j4"/>
+<span class="absolute -bottom-1 -right-1 material-symbols-outlined text-xs bg-primary text-white p-1 rounded-full" data-icon="cake">cake</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Lucía Fer</h4>
+<p class="text-xs text-on-surface-variant">Cumpleaños mañana</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Personal Stats Card -->
+<div class="bg-primary text-white p-8 rounded-xl relative overflow-hidden group">
+<div class="relative z-10">
+<h3 class="text-lg font-headline font-bold mb-6">Resumen de Vacaciones</h3>
+<div class="flex items-end gap-2 mb-2">
+<span class="text-5xl font-black">12</span>
+<span class="text-lg opacity-80 pb-2">días libres</span>
+</div>
+<p class="text-sm opacity-70 mb-6">Disponibles para este año</p>
+<div class="w-full bg-white/20 h-2 rounded-full mb-8">
+<div class="bg-white h-full rounded-full w-3/5"></div>
+</div>
+<button class="w-full py-4 bg-white text-primary font-bold rounded-xl active:scale-95 transition-transform">Ver calendario completo</button>
+</div>
+<!-- Decorative Circle -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-white/10 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-950/90 backdrop-blur-lg shadow-[0_-8px_30px_rgb(0,0,0,0.04)] rounded-t-[2rem]">
+<button class="flex flex-col items-center justify-center text-indigo-600 dark:text-indigo-400 bg-indigo-50/50 dark:bg-indigo-900/20 rounded-2xl px-4 py-2 scale-110">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Inicio</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 hover:text-indigo-500 transition-all">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Trámites</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 hover:text-indigo-500 transition-all">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Equipo</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 hover:text-indigo-500 transition-all">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Perfil</span>
+</button>
+</nav>
+</body></html>

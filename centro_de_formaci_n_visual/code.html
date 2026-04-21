@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curator | Centro de Formación</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#757688",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#385562",
+                    "primary-container": "#3e51ff",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary-fixed": "#93f2f2",
+                    "on-primary-container": "#e8e8ff",
+                    "tertiary-container": "#506d7b",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "background": "#f7fafc",
+                    "secondary-container": "#90efef",
+                    "primary-fixed": "#dfe0ff",
+                    "inverse-surface": "#2d3133",
+                    "on-primary-fixed": "#000865",
+                    "primary": "#1b31e7",
+                    "on-background": "#181c1e",
+                    "on-secondary-container": "#006e6e",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#444556",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface": "#f7fafc",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7fafc",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e5e9eb",
+                    "inverse-primary": "#bdc2ff",
+                    "surface-tint": "#3044f4",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#eef1f3",
+                    "surface-dim": "#d7dadc",
+                    "surface-container-low": "#f1f4f6",
+                    "outline-variant": "#c5c5d9",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface": "#181c1e",
+                    "surface-container": "#ebeef0",
+                    "on-primary-fixed-variant": "#001ede",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "tertiary-fixed": "#c9e7f7",
+                    "secondary": "#006a6a",
+                    "on-secondary-fixed": "#002020",
+                    "on-tertiary-fixed": "#001f2a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-gradient {
+            background: linear-gradient(135deg, #1b31e7 0%, #3e51ff 100%);
+        }
+        .glass-overlay {
+            backdrop-filter: blur(20px);
+            background: rgba(247, 250, 252, 0.7);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-[#f7fafc]/80 backdrop-blur-xl docked full-width top-0 sticky z-50 no-border shadow-none bg-surface-container-low">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="Employee Profile Avatar" class="w-full h-full object-cover" data-alt="Professional headshot of a smiling man with clean background, studio lighting, corporate style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaJRY2GhyVfijK43WdzkdUFUNGvdCETjHAttVrVZ_Q22s7TB5UKMEp0mkjrEq6l0an1E1EsXOhwuhfNEkdgBOI8zIvTKUnnCLgfjbs8GQehixJ8gKWEPQfW--2jHhzWQYrP8-sy_rxJhhZgpKsczzH5HZui9y_8wnSI2rVsd3pc7bK7GGRf8E9E8nX2R3bb03SDz3Du1a3PXJjHx96ktY_dZsjKfqaqBE0lqpshDLXNTL80T3syuI2mb6wCop7cXOHX491BnZxzxY1"/>
+</div>
+<h1 class="font-['Manrope'] font-bold text-2xl tracking-tight text-[#3E51FF]">The Curator</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-500 hover:bg-slate-100 transition-colors rounded-full scale-95 active:scale-90 duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pb-32 pt-4">
+<!-- Hero Section: Featured Content -->
+<section class="relative h-[530px] md:h-[618px] rounded-3xl overflow-hidden mb-12">
+<img alt="Featured Course" class="absolute inset-0 w-full h-full object-cover" data-alt="Modern bright office workspace with collaborative energy, cinematic lighting, shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiRgPrRKpdndqjmGjX1jw0AX8OTcdyJ_HgDaDmd0bB0oFKfiq0Ugn_Fu1XDkjcUJXyZMVkUdpTNKYZ7yAkzUMfTI9_3LgqMh69Vi3_6r-8eCqjv_tkwPQNMqUfmkf-5Hx5_l2UF5Od0Ehox_n3MROuR14XNNFufm3gwoQDxCE_vZt7evd7RoNMpfv9-vHgMvfUUrkH-WqbWj8Rt6MFbMcuLJu6uYWn7eTvanHZD9dSzeED7za1aJa8NiOcjYU5vd5_7pSi9XnB5WTL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#181c1e] via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-8 md:p-12 w-full md:w-2/3">
+<div class="inline-flex items-center gap-2 bg-secondary-fixed px-3 py-1 rounded-full mb-4">
+<span class="material-symbols-outlined text-[14px] font-bold" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label text-[11px] font-semibold uppercase tracking-wider text-on-secondary-fixed-variant">Tendencias en Soft Skills</span>
+</div>
+<h2 class="font-headline font-extrabold text-4xl md:text-6xl text-white mb-4 tracking-tight leading-none">Liderazgo Empático en la Era Híbrida</h2>
+<p class="text-white/80 text-lg md:text-xl mb-8 max-w-xl font-body">Domina las herramientas clave para gestionar equipos remotos manteniendo la conexión humana y el rendimiento.</p>
+<div class="flex gap-4">
+<button class="editorial-gradient text-white px-8 py-4 rounded-xl font-semibold flex items-center gap-2 transition-transform active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                        Continuar
+                    </button>
+<button class="glass-overlay text-on-surface px-8 py-4 rounded-xl font-semibold flex items-center gap-2 hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined">info</span>
+                        Ver detalles
+                    </button>
+</div>
+</div>
+</section>
+<!-- Categories Filter -->
+<nav class="flex gap-3 overflow-x-auto no-scrollbar mb-10 pb-2">
+<button class="bg-[#f1f4f6] text-[#3E51FF] whitespace-nowrap px-6 py-2.5 rounded-xl font-semibold text-sm">Explorar Todo</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors whitespace-nowrap px-6 py-2.5 rounded-xl font-semibold text-sm">Soft Skills</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors whitespace-nowrap px-6 py-2.5 rounded-xl font-semibold text-sm">Formación Técnica</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors whitespace-nowrap px-6 py-2.5 rounded-xl font-semibold text-sm">Onboarding</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors whitespace-nowrap px-6 py-2.5 rounded-xl font-semibold text-sm">Certificaciones</button>
+<button class="bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors whitespace-nowrap px-6 py-2.5 rounded-xl font-semibold text-sm">Bienestar</button>
+</nav>
+<!-- Continue Learning: Bento Grid Pattern -->
+<div class="mb-16">
+<h3 class="font-headline font-bold text-2xl mb-6 flex items-center gap-3">
+                Tu Progreso
+                <span class="h-px flex-1 bg-outline-variant/20"></span>
+</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Bento Card 1 (Large) -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-3xl p-8 flex flex-col justify-between group cursor-pointer">
+<div class="flex justify-between items-start mb-12">
+<div>
+<span class="text-primary font-semibold text-sm uppercase tracking-widest block mb-2">Siguiente Módulo</span>
+<h4 class="font-headline font-extrabold text-3xl leading-tight">Arquitecturas en la Nube: AWS Essentials</h4>
+</div>
+<div class="bg-primary-fixed text-primary p-4 rounded-2xl group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">cloud</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between text-sm font-semibold">
+<span>Completado: 65%</span>
+<span>Módulo 4 de 7</span>
+</div>
+<div class="h-3 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary editorial-gradient rounded-full" style="width: 65%"></div>
+</div>
+</div>
+</div>
+<!-- Bento Card 2 (Portrait) -->
+<div class="bg-tertiary-container text-on-tertiary-container rounded-3xl p-8 relative overflow-hidden flex flex-col">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl mb-4">workspace_premium</span>
+<h4 class="font-headline font-bold text-xl mb-2">Certificación ITIL 4</h4>
+<p class="text-sm opacity-80 mb-6">Faltan 2 horas de contenido para el examen final.</p>
+</div>
+<button class="mt-auto bg-white/20 backdrop-blur-md border border-white/30 text-white px-4 py-3 rounded-xl font-bold text-sm hover:bg-white/30 transition-colors">Retomar ahora</button>
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined text-[180px]">school</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Netflix Style Row (Soft Skills) -->
+<section class="mb-16">
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-headline font-bold text-3xl">Soft Skills Sugeridas</h3>
+<a class="text-primary font-bold text-sm hover:underline" href="#">Ver todo</a>
+</div>
+<div class="flex gap-6 overflow-x-auto no-scrollbar py-4 -mx-2 px-2">
+<!-- Card 1 -->
+<div class="flex-none w-[320px] group cursor-pointer">
+<div class="aspect-video rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative shadow-sm transition-all group-hover:shadow-xl group-hover:-translate-y-2">
+<img alt="Communication Course" class="w-full h-full object-cover" data-alt="Group of diverse professionals collaborating around a table in a bright modern office, top-down view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTpw5-vSKS_C4CsElgj-dhGmUAou3u9LM-c3dkXrHMh29jIElAtleVSlSfQPbFQy_FGKrVoKt_y9DiMz4kLoYgkBQiz5zjAr4tnVtra2UKM8F_Q6HefEpWe4VnAOr5syZO-ahoVV3KUQrZ9TuB0CLvV5G3JgrcG9q0z-GSv9m0rLOEJkpDPTsSCC04m1upuHGn_A3yNPp2xDspTyL-ECcocVF89TQ4dNDDe_meFvJJ1OQlcrZ5N8ahBFXiJq4za1m5k346fkHNiEKC"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary shadow-lg">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<h5 class="font-headline font-bold text-lg leading-tight mb-1">Comunicación Persuasiva</h5>
+<p class="text-on-surface-variant text-sm">12 lecciones • Intermedio</p>
+</div>
+<!-- Card 2 -->
+<div class="flex-none w-[320px] group cursor-pointer">
+<div class="aspect-video rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative shadow-sm transition-all group-hover:shadow-xl group-hover:-translate-y-2">
+<img alt="Productivity Course" class="w-full h-full object-cover" data-alt="Minimalist workspace with notebook, pen, and coffee, emphasizing focus and productivity, high key photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUxl6-6JIGucFZmuWfH70F1j97V-Xs8eqAdf_W00SJmUNf1bsSM0uP8Mz6bS0s6EtqU5s5vgH7QbmDymTiAaX6A8dEjy8nXvoqbJxYtf8zgYuM8v87wfAePeIrxi4Dad_p4SopPXpc-TjApNzcTjoeD_R1iShl3cOezJvWX6mvJPXx6AtKpJQwt9VGu98hd5zWJWeGGbmO3PYg_O88n2A4YOfNXGPbAhJUk49fY5VWxgI1_3nArVBHg-2u0R0TXH9oFqmemYVVlsuQ"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary shadow-lg">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<h5 class="font-headline font-bold text-lg leading-tight mb-1">Gestión del Tiempo 2.0</h5>
+<p class="text-on-surface-variant text-sm">8 lecciones • Básico</p>
+</div>
+<!-- Card 3 -->
+<div class="flex-none w-[320px] group cursor-pointer">
+<div class="aspect-video rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative shadow-sm transition-all group-hover:shadow-xl group-hover:-translate-y-2">
+<img alt="Presentation Skills" class="w-full h-full object-cover" data-alt="Woman presenting with confidence in a meeting room, professional and engaging atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAig_KMaiHWKcrvkqoydI2_HH7AaBbM9m-LjDhwbZd4bsTiqvDbTKnZCW2v_MJxfcn_Cbl_KUg1p1ElYL9F8MmB8cPN88y0Gmm-yPo4LLlEuqVrYLvR9djl4VdKVTlIcs419I-cNI921QsIPtVIzwwXjAGYf3fXMyUfRchg3NHfDmsO2gmBOUYb1OHOHHehPsZz-2ifAL2tEcu_tGQUtjd-ahNNmyAbtzYxydz7gaKu6nBqH41_22wq2fMG4Y17hxTKswUcflvQ3Vns"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary shadow-lg">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<h5 class="font-headline font-bold text-lg leading-tight mb-1">Presentaciones de Alto Impacto</h5>
+<p class="text-on-surface-variant text-sm">15 lecciones • Avanzado</p>
+</div>
+<!-- Card 4 -->
+<div class="flex-none w-[320px] group cursor-pointer">
+<div class="aspect-video rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative shadow-sm transition-all group-hover:shadow-xl group-hover:-translate-y-2">
+<img alt="Creativity Course" class="w-full h-full object-cover" data-alt="Creative team brainstorming with colorful post-it notes on a glass wall, vibrant and energetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPvtHrH3UrAAg56cGpwJLEdtTWeDf0BpvQEMUzZcKaH8hogg7-Syq3zMMgsMwStq7YhDyRLwGhJEqCrX05CX-ccuTIForacQlr6Z6Bl_XmXbuShQ6RolODVtitBLHQzThXy8mga28R2fPoCg6DZza-WPEMK9dRJEtkBqJLBxP_HbAtkjncaAtJiG0hK64dFUf7lxoiNuea7zaB5hUYZKwFd8vQyqtA6wwOwiY1yKnQkNif_lqMdzj9LGfc1LsKbnhIm78kU7ZDJwfV"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary shadow-lg">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<h5 class="font-headline font-bold text-lg leading-tight mb-1">Design Thinking en la Empresa</h5>
+<p class="text-on-surface-variant text-sm">10 lecciones • Intermedio</p>
+</div>
+</div>
+</section>
+<!-- Section: Technical Training (Portrait Style Cards) -->
+<section class="mb-16">
+<h3 class="font-headline font-bold text-3xl mb-8">Formación Técnica</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+<!-- Portrait Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative">
+<img alt="Fullstack Course" class="w-full h-full object-cover" data-alt="Dark computer screen with glowing lines of code, cyber aesthetic, neon blue and purple accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2X7iNa4T2r49m2FnpSJenPLIhTot1DLWqnbi-d5EyHL1aFTZa-797vOWewUpahv54k45QloCT6i15CXTz0LyFVlVafZKuq0vx7-6IoN-zzNQOMYp2qiS52XTOxRziyW86u-FpanqbfBiVR6QJLbTMED_DTCkNmMj1gUa20Jl8DpRkm1QDEsfexi-9S12BvQTMZdWlcPA8729FmQStr3yqN8db4izFkMmNxXJmLvvi43rRkcMNh1jiLOgFaDRw-ZocUovy_LwOdHDM"/>
+<div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+<span class="text-white text-xs font-bold uppercase tracking-wider">Desarrollo</span>
+</div>
+</div>
+<h5 class="font-headline font-bold text-base leading-tight">Master en React.js</h5>
+</div>
+<!-- Portrait Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative">
+<img alt="DevOps Course" class="w-full h-full object-cover" data-alt="Modern server room with glowing blue LED lights, technical and futuristic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3toVHuVlaawlE49J0-OjNs0RyO_VIjoOdavI6k4MK6oqV5fBpGr2fo2GvjJLdV4JuPgF4rzM_pWuws7XHHNJM5cbDyUbNN2rhXlfq-hyA8vGRzFGCNS5ZBoiIomm2EtaZYuaCpH4n0ysDIMOFYHL4hOHxLSI7FaaAxavNQG4ZgCVogjORFKH6U9otRMG-99s_1rtVCFYED8SnL1E4X6XJzIzA-Nv6h6oOlFQelVRcUTIGt_8G-UcZKUuLKLBvoDOGhia-7nMFgM2x"/>
+<div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+<span class="text-white text-xs font-bold uppercase tracking-wider">Sistemas</span>
+</div>
+</div>
+<h5 class="font-headline font-bold text-base leading-tight">DevOps &amp; Kubernetes</h5>
+</div>
+<!-- Portrait Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative">
+<img alt="Data Science Course" class="w-full h-full object-cover" data-alt="Abstract visualization of data and statistics, glowing charts on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFBvRvXOL1_-FjCcepsW_NksRTl-OjXzASLBArD-EPE_Xs3yL4lQPaXARLxrZlsyLTEBO7lKm-haqma3ITAmWqf4ZoKVzL7gp-kdvcxaXbu1mRepMvcsPtZUZBzZvk6Bun3M62esHJ9v0hjHnbjsKiWNIBxQqQZoBxNmjHYkqfTrkubceJ16DmBwVyt6VR82dCw61577L6Tls0Kup80gQTCP6hAKANO8gU08jm3GRpNCW2jNzoVMYdbK62gFMI7KcX9L_gTZgut8k_"/>
+<div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+<span class="text-white text-xs font-bold uppercase tracking-wider">Data Science</span>
+</div>
+</div>
+<h5 class="font-headline font-bold text-base leading-tight">Análisis Predictivo</h5>
+</div>
+<!-- Portrait Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative">
+<img alt="Cybersecurity Course" class="w-full h-full object-cover" data-alt="Digital representation of network security, glowing padlock and circuit patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiZ1YKn6f8LoQ38bVE6Ji5xOHBJBAGxGBrdPk7fzWkwuLoKLzSoJRHnqXmQgh_NnyrhNzyeOd2g527ZlZrjF-FpK6gN8u_Ovl8e0QF1_3NL1_VPdDdkrqTJG67QFBmpLSWT-yqm6-Fmi8Hda7I3Yl0rKnEW8AJWmI4nCZJn8M88Qk6zv0RUPHMXRnfir_77WY2mDmrbjET-kJRb3-tSqp_07mS2yacyxlwlxuubHT3e77tN7iQsLSpWzUf5wXNSc1v4tPnTgVIPHQ6"/>
+<div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+<span class="text-white text-xs font-bold uppercase tracking-wider">Ciberseguridad</span>
+</div>
+</div>
+<h5 class="font-headline font-bold text-base leading-tight">Seguridad en la Red</h5>
+</div>
+<!-- Portrait Card 5 -->
+<div class="group cursor-pointer hidden lg:block">
+<div class="aspect-[2/3] rounded-2xl overflow-hidden bg-surface-container-low mb-4 relative">
+<img alt="Mobile Course" class="w-full h-full object-cover" data-alt="Close up of a keyboard and screen with code snippets, clean minimalist tech aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv0UxaoLROvDJSi9aNAqo7KIdhxzR3LGAMbFyRiQ9Rm0BAIGcadxxJjm-rWir8jKAVwSLeaERknLtrGhMnGSDEGtgVaMTGlOCoJq9Z7rjnvkPUbE0vtA3sEcKD5l_5f8VDGJQE_3uwXZZT1xvG2enReDdiUINxLIYo0YOJXSmSid5Y8FE8ooC8FrF4CMNqXMy64nfk2f3bWH2yM4SSVSCUW11Rx7ElXdUuUiCfUCApx-Axp3g_1sNp_eKLiwR8kGXPJKKItM4yj-70"/>
+<div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+<span class="text-white text-xs font-bold uppercase tracking-wider">Mobile</span>
+</div>
+</div>
+<h5 class="font-headline font-bold text-base leading-tight">Flutter Development</h5>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 backdrop-blur-lg shadow-[0_-12px_40px_rgba(24,28,30,0.06)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center bg-[#f1f4f6] text-[#3E51FF] rounded-xl px-6 py-2 scale-105 duration-300 ease-in-out transition-all" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 hover:text-[#3E51FF] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">school</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase">Formación</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 py-2 hover:text-[#3E51FF] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase">Perfil</span>
+</a>
+</nav>
+</body></html>

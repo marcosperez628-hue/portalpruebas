@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#c9e7f7",
+                    "tertiary-container": "#506d7b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "background": "#f7fafc",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-secondary-fixed": "#002020",
+                    "surface-container-highest": "#e0e3e5",
+                    "outline-variant": "#c5c5d9",
+                    "secondary-container": "#90efef",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "inverse-on-surface": "#eef1f3",
+                    "secondary": "#006a6a",
+                    "primary": "#1b31e7",
+                    "surface": "#f7fafc",
+                    "surface-container-low": "#f1f4f6",
+                    "surface-container": "#ebeef0",
+                    "on-surface": "#181c1e",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#181c1e",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "on-secondary-container": "#006e6e",
+                    "primary-container": "#3e51ff",
+                    "secondary-fixed": "#93f2f2",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#bdc2ff",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#444556",
+                    "surface-dim": "#d7dadc",
+                    "tertiary": "#385562",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "on-tertiary-container": "#cfeefe",
+                    "surface-container-high": "#e5e9eb",
+                    "on-primary-fixed-variant": "#001ede",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#2d3133",
+                    "surface-variant": "#e0e3e5",
+                    "primary-fixed": "#dfe0ff",
+                    "on-primary-container": "#e8e8ff",
+                    "surface-tint": "#3044f4",
+                    "surface-bright": "#f7fafc",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-primary-fixed": "#000865",
+                    "outline": "#757688"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar from JSON -->
+<header class="flex items-center justify-between w-full px-6 py-4 sticky top-0 z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors rounded-full active:scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">menu</span>
+</button>
+<h1 class="font-manrope font-bold tracking-tight text-xl text-blue-600 dark:text-blue-400">Control Horario</h1>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="professional corporate headshot of a smiling male executive with short dark hair in high-key studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzakI_l-0Xhyhy_OcLujLOkxRiPLsV-DSfbnzF-wzZDhyZ9wSKTOq8h193_LVtYMRcAiZvTbsMHaTf4O_BSV3brtRdLtirMO3MYAap0GGUdXkMOoEAsqMAk_-oJ5xftb-IusOmJruIqydy31zOgvw6SD3tBoNF2x0qZgR0tQNqlmRrqdlfLAM8HR4JyNwn2tCjgDnUyvcFFjCsfnVwm-Nbn3R4nBn8Kf-SJjBG4E6m_cWmRAMEI-VBGbCieIY6-5haxcHdDsX5f3jv"/>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12 mb-24">
+<!-- Editorial Header Section -->
+<div class="mb-12">
+<h2 class="font-headline text-5xl font-extrabold tracking-tighter text-on-surface mb-4">Envío Automático</h2>
+<p class="text-on-surface-variant font-body text-lg max-w-2xl leading-relaxed">
+                Automatiza la entrega mensual de los registros de jornada para cumplir con la normativa laboral sin esfuerzo administrativo.
+            </p>
+</div>
+<!-- Settings Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Primary Controls -->
+<div class="lg:col-span-7 flex flex-col gap-8">
+<!-- Toggle & Main Config Card -->
+<section class="bg-surface-container-lowest p-8 rounded-xl ring-1 ring-outline-variant/20 shadow-none">
+<div class="flex items-center justify-between mb-10">
+<div>
+<h3 class="font-headline text-2xl font-bold mb-1">Estado del Servicio</h3>
+<p class="text-on-surface-variant text-sm font-medium">Activa el envío automático para el ciclo actual</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-14 h-8 bg-surface-container-high peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-6 after:content-[''] after:absolute after:top-[4px] after:left-[4px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Day Selection -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-xs font-bold uppercase tracking-wider text-on-surface-variant">Día de envío</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low border-0 rounded-xl px-4 py-3 text-on-surface focus:ring-2 focus:ring-primary appearance-none font-medium">
+<option>Día 1 de cada mes</option>
+<option>Día 5 de cada mes</option>
+<option>Día 28 de cada mes</option>
+<option>Último día del mes</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<!-- Format Selection -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-xs font-bold uppercase tracking-wider text-on-surface-variant">Formato de Archivo</label>
+<div class="flex items-center gap-3 p-3 bg-surface-container-low rounded-xl border-2 border-primary/20">
+<div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-green-700">table_view</span>
+</div>
+<div>
+<span class="block text-sm font-bold">Excel (.xlsx)</span>
+<span class="block text-[10px] text-green-600 font-bold uppercase">Predeterminado</span>
+</div>
+<span class="material-symbols-outlined ml-auto text-primary">check_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Recipients Card -->
+<section class="bg-surface-container-lowest p-8 rounded-xl ring-1 ring-outline-variant/20">
+<h3 class="font-headline text-2xl font-bold mb-6">Destinatarios</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-4 rounded-xl bg-primary/5 border-l-4 border-primary">
+<span class="material-symbols-outlined text-primary">groups</span>
+<div class="flex-1">
+<p class="font-bold text-on-surface">Todos los empleados</p>
+<p class="text-xs text-on-surface-variant">Se enviará a los 124 miembros de la organización</p>
+</div>
+<input checked="" class="text-primary focus:ring-primary w-5 h-5" name="dest" type="radio"/>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-low transition-colors group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">corporate_fare</span>
+<div class="flex-1">
+<p class="font-bold text-on-surface">Departamentos específicos</p>
+<p class="text-xs text-on-surface-variant">Selecciona unidades organizativas concretas</p>
+</div>
+<input class="text-primary focus:ring-primary w-5 h-5" name="dest" type="radio"/>
+</div>
+</div>
+<!-- Department Tags (Visible if specific selected) -->
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="px-3 py-1.5 bg-surface-container-high rounded-full text-xs font-semibold flex items-center gap-2">
+                            Tecnología <span class="material-symbols-outlined text-sm cursor-pointer">close</span>
+</span>
+<span class="px-3 py-1.5 bg-surface-container-high rounded-full text-xs font-semibold flex items-center gap-2">
+                            Recursos Humanos <span class="material-symbols-outlined text-sm cursor-pointer">close</span>
+</span>
+<button class="px-3 py-1.5 text-primary text-xs font-bold hover:underline">+ Añadir Departamento</button>
+</div>
+</section>
+<div class="flex items-center justify-end gap-4 mt-4">
+<button class="px-8 py-4 font-headline font-bold text-primary hover:bg-primary/5 rounded-xl transition-all">Descartar cambios</button>
+<button class="px-10 py-4 font-headline font-bold text-on-primary bg-gradient-to-r from-primary to-primary-container rounded-xl shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">Guardar Configuración</button>
+</div>
+</div>
+<!-- Right Column: Email Preview -->
+<div class="lg:col-span-5">
+<div class="sticky top-32">
+<label class="font-label text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-4 block">Vista previa del trabajador</label>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] overflow-hidden ring-1 ring-outline-variant/10">
+<!-- Email Header -->
+<div class="bg-surface-container-low px-6 py-4 flex items-center gap-4 border-b border-outline-variant/10">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-[10px] text-white font-black italic">CH</div>
+<div class="text-xs">
+<p class="font-bold">De: Registro Horario &lt;noreply@empresa.com&gt;</p>
+<p class="text-on-surface-variant">Asunto: Tu registro horario de Octubre 2023</p>
+</div>
+</div>
+<!-- Email Content -->
+<div class="p-8 font-body">
+<div class="max-w-[400px] mx-auto text-center mb-8">
+<h4 class="font-headline text-xl font-extrabold mb-4">¡Hola, Alex!</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                                    Adjunto encontrarás tu resumen de registro de jornada correspondiente al mes de <strong>Octubre 2023</strong>.
+                                </p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6 mb-8 flex items-center justify-between border-2 border-dashed border-outline-variant/30">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-white rounded-lg shadow-sm flex items-center justify-center">
+<span class="material-symbols-outlined text-green-600">table_chart</span>
+</div>
+<div class="text-left">
+<p class="text-xs font-bold">registro_octubre_2023.xlsx</p>
+<p class="text-[10px] text-on-surface-variant">42.5 KB • Formato Microsoft Excel</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary">download</span>
+</div>
+<div class="text-[11px] text-on-surface-variant text-center border-t border-outline-variant/10 pt-6">
+<p>Este es un envío automático programado por el departamento de RRHH de <strong>Ethos Modern Corp</strong>.</p>
+<p class="mt-2 opacity-60">© 2023 Todos los derechos reservados.</p>
+</div>
+</div>
+</div>
+<!-- Preview Meta Info -->
+<div class="mt-6 flex items-start gap-4 p-4 bg-tertiary-fixed rounded-xl">
+<span class="material-symbols-outlined text-tertiary">info</span>
+<p class="text-xs text-on-tertiary-fixed-variant leading-relaxed">
+                            Los campos como <strong>{Nombre}</strong> y <strong>{Mes}</strong> se personalizarán automáticamente para cada destinatario en el momento del envío.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar from JSON -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-8 bg-white/90 dark:bg-slate-950/90 backdrop-blur-lg rounded-t-3xl shadow-[0_-12px_40px_rgba(24,28,30,0.06)] md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-500 dark:hover:text-blue-300 transition-all active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-wider">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-500 dark:hover:text-blue-300 transition-all active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">description</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-wider">Documentos</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-blue-500 dark:hover:text-blue-300 transition-all active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">school</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-wider">Formación</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded-2xl px-5 py-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-inter text-[11px] font-semibold uppercase tracking-wider">Perfil</span>
+</a>
+</nav>
+<!-- Desktop Navigation Side Anchors -->
+<div class="hidden md:flex fixed right-8 bottom-8 flex-col gap-4 z-40">
+<button class="w-14 h-14 bg-primary text-on-primary rounded-full shadow-xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+</body></html>

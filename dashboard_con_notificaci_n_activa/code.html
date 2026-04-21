@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Workspace - Dashboard de Empleado</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#006e6e",
+                    "on-primary-fixed-variant": "#001ede",
+                    "secondary-fixed": "#93f2f2",
+                    "tertiary-container": "#506d7b",
+                    "surface-container-high": "#e5e9eb",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "tertiary-fixed": "#c9e7f7",
+                    "primary-container": "#3e51ff",
+                    "outline-variant": "#c5c5d9",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f1f4f6",
+                    "surface-tint": "#3044f4",
+                    "surface": "#f7fafc",
+                    "on-primary": "#ffffff",
+                    "primary": "#1b31e7",
+                    "on-surface": "#181c1e",
+                    "outline": "#757688",
+                    "inverse-on-surface": "#eef1f3",
+                    "background": "#f7fafc",
+                    "on-surface-variant": "#444556",
+                    "surface-dim": "#d7dadc",
+                    "on-tertiary-fixed": "#001f2a",
+                    "primary-fixed": "#dfe0ff",
+                    "on-tertiary-container": "#cfeefe",
+                    "surface-bright": "#f7fafc",
+                    "secondary": "#006a6a",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e0e3e5",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "inverse-surface": "#2d3133",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-primary-container": "#e8e8ff",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "surface-container": "#ebeef0",
+                    "on-background": "#181c1e",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#90efef",
+                    "on-primary-fixed": "#000865",
+                    "inverse-primary": "#bdc2ff",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "on-secondary-fixed": "#002020",
+                    "surface-variant": "#e0e3e5",
+                    "tertiary": "#385562"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden">
+<!-- TopAppBar -->
+<header class="bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl docked full-width top-0 z-40 flex justify-between items-center w-full px-6 py-4 shadow-none">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-fixed flex items-center justify-center">
+<img alt="employee_profile" class="w-full h-full object-cover" data-alt="Professional portrait of a young employee with a friendly smile, clean studio background, modern editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB77OMKPu5nq-y8fd-gN1MdqWJSN9Iv184jDS-b-dSrbX8KeTXoGouoE81CYbkVqAZdqY7K7i3K_YDKK0h_QF3x5ggHj1952cum_44hrznkNmTO__WOPkOYGxP6xrjSpCVsHaVJKOVJAVAoYZi--mpJOf9dzPKJo_hPm7HoVtRKiiOwOMumSM75N2iB-qXSO8ZKpxMnfCBSeZ5LrXrggKk7GDI_Z-ZQQfKAd5mo-A6Oishb9KPHriAfY_r4uW1H5ZIz29tlLgXTUqK"/>
+</div>
+<h1 class="font-headline font-bold tracking-tight text-slate-900 text-xl">Workspace</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<a class="text-indigo-600 font-semibold text-sm transition-colors" href="#">Inicio</a>
+<a class="text-slate-500 hover:bg-slate-200/50 transition-colors px-2 py-1 rounded-xl text-sm" href="#">Trámites</a>
+<a class="text-slate-500 hover:bg-slate-200/50 transition-colors px-2 py-1 rounded-xl text-sm" href="#">Avisos</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-slate-200/50 transition-colors">
+<span class="material-symbols-outlined text-slate-500" data-icon="search">search</span>
+</button>
+<button class="p-2 rounded-full hover:bg-slate-200/50 transition-colors relative">
+<span class="material-symbols-outlined text-slate-500" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas (Slightly Dimmed/Blurred) -->
+<main class="max-w-7xl mx-auto px-6 py-8 h-[calc(100vh-80px)] overflow-y-auto filter blur-sm brightness-90 transition-all">
+<div class="mb-12">
+<h2 class="font-headline text-4xl font-extrabold tracking-tight mb-2">¡Hola, Alejandro!</h2>
+<p class="text-on-surface-variant font-body">Este es el resumen de tu actividad para hoy, 24 de Mayo.</p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Featured: Announcements -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 transition-all hover:bg-white border-none shadow-none flex flex-col justify-between min-h-[300px]">
+<div>
+<span class="label-md uppercase tracking-widest text-primary font-bold mb-4 block">Anuncios Globales</span>
+<h3 class="font-headline text-3xl font-bold mb-4 leading-tight">Nuevas políticas de trabajo híbrido para el Q3</h3>
+<p class="text-on-surface-variant text-lg max-w-xl">Hemos actualizado nuestra guía de presencialidad flexible. Asegúrate de revisar los cambios antes del 1 de junio.</p>
+</div>
+<div class="flex items-center gap-4 mt-8">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-3 rounded-xl font-semibold shadow-lg hover:opacity-90 transition-opacity">
+                        Leer documento
+                    </button>
+<button class="px-6 py-3 text-primary font-semibold hover:bg-surface-container-high rounded-xl transition-colors">
+                        Saber más
+                    </button>
+</div>
+</div>
+<!-- Side: Birthdays -->
+<div class="md:col-span-4 bg-surface-container-low rounded-xl p-8">
+<h3 class="font-headline text-xl font-bold mb-6">Próximos Cumpleaños</h3>
+<div class="space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling professional woman, warm soft lighting, modern office aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABsJvD4DYQ75cMMhK6qvhy6ohr3rEqdMBK__HV5ydewOgAuoWQ3PZ0ki_gfHSpDCnQCKvj_9ylg2kl4UgSCp6KPrQHesJCj8nsdSeMZZj1241G2mb730sEKBUX0Z_7cMs8WZKYWWuoocU2W-uO9pahtGlT4l6VhzW8RjFf39bYVwuQ38ue-e_lMnzf125UmDHV_shN4PG8rhIdRhnxOKEvVvONp8dGxLg55AnQ5ELOGOha1s0lP0cjEE1G_HKKPndBxgoD-o7sBBH0"/>
+</div>
+<div>
+<p class="font-semibold">Lucía Moreno</p>
+<p class="text-sm text-on-surface-variant">Hoy • 24 de Mayo</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary" data-icon="cake">cake</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4 opacity-70">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up of a man with glasses, professional creative style, soft focus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDMJ2hyFGgmu4ApVb1rPb9gHoQ-We3mKsCHB44NR03L61e7K4R4ygPh797B1l0B1IZXlJ2zjRf9umWKG8-8RdVkjHa46uH1qbpyy21TslpvJ04jMbqLE_hUp_kuwgBWQj02tisNipCC_5ED0Fo056el01Mmq5AAk2i9HvGX7DYnc2fzBnm84JyO93BB2g3s7BuZu-u09HGBSbZ1Q6XLJU6jQd3DM-VYs7GywzOJ4odnIJUdsnA8sXnQi0-08FESlD5I_a38qmsCIhO"/>
+</div>
+<div>
+<p class="font-semibold">Marco Rossi</p>
+<p class="text-sm text-on-surface-variant">Mañana • 25 de Mayo</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="cake">cake</span>
+</div>
+</div>
+</div>
+<!-- Bottom: Quick Stats -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-6 border-none">
+<span class="material-symbols-outlined text-primary text-3xl mb-4" data-icon="pending_actions">pending_actions</span>
+<h4 class="font-headline text-4xl font-bold mb-1">12</h4>
+<p class="text-on-surface-variant text-sm font-semibold uppercase tracking-wider">Tareas Pendientes</p>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl p-6 border-none">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4" data-icon="event_available">event_available</span>
+<h4 class="font-headline text-4xl font-bold mb-1">03</h4>
+<p class="text-on-surface-variant text-sm font-semibold uppercase tracking-wider">Reuniones Hoy</p>
+</div>
+<div class="md:col-span-4 bg-primary text-on-primary rounded-xl p-6 border-none relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-3xl mb-4" data-icon="request_quote">request_quote</span>
+<h4 class="font-headline text-4xl font-bold mb-1">€245</h4>
+<p class="text-primary-fixed-dim text-sm font-semibold uppercase tracking-wider">Gastos este mes</p>
+</div>
+<div class="absolute -right-4 -bottom-4 w-24 h-24 bg-white/10 rounded-full blur-2xl group-hover:scale-150 transition-transform"></div>
+</div>
+</div>
+</main>
+<!-- In-App Notification Banner Overlay -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 w-full max-w-2xl px-4">
+<div class="glass-card rounded-full p-2 pl-6 pr-2 shadow-[0_20px_50px_rgba(0,0,0,0.15)] flex items-center justify-between border border-white/50 animate-in fade-in slide-in-from-top-4 duration-500">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col">
+<p class="text-on-surface text-sm md:text-base font-semibold">
+                        ¡Buenas noticias! Tu gasto de <span class="text-primary">"Cena de equipo"</span> por <span class="font-bold">45.20€</span> ha sido aprobado.
+                    </p>
+</div>
+</div>
+<button class="bg-primary text-on-primary px-5 py-2.5 rounded-full text-sm font-bold shadow-md hover:scale-105 active:scale-95 transition-all whitespace-nowrap ml-4">
+                Ver detalles
+            </button>
+</div>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-8 bg-white/90 dark:bg-slate-950/90 backdrop-blur-2xl rounded-t-3xl shadow-[0_-12px_40px_rgba(24,28,30,0.06)]">
+<div class="flex flex-col items-center justify-center text-indigo-600 scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Trámites</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-primary rounded-full"></span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Avisos</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Mi Perfil</span>
+</div>
+</nav>
+</body></html>

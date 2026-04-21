@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Staff Directory | The Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface-container": "#ebeef0",
+                    "surface-container-high": "#e5e9eb",
+                    "surface": "#f7fafc",
+                    "tertiary-container": "#506d7b",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-background": "#181c1e",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed-variant": "#001ede",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "primary": "#1b31e7",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#93f2f2",
+                    "on-primary-fixed": "#000865",
+                    "surface-bright": "#f7fafc",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#3044f4",
+                    "on-primary-container": "#e8e8ff",
+                    "secondary-container": "#90efef",
+                    "outline": "#757688",
+                    "tertiary-fixed": "#c9e7f7",
+                    "on-tertiary-container": "#cfeefe",
+                    "inverse-surface": "#2d3133",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#181c1e",
+                    "background": "#f7fafc",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#eef1f3",
+                    "surface-variant": "#e0e3e5",
+                    "on-secondary-container": "#006e6e",
+                    "surface-container-low": "#f1f4f6",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "surface-dim": "#d7dadc",
+                    "primary-fixed": "#dfe0ff",
+                    "outline-variant": "#c5c5d9",
+                    "secondary": "#006a6a",
+                    "inverse-primary": "#bdc2ff",
+                    "tertiary": "#385562",
+                    "on-secondary-fixed": "#002020",
+                    "primary-container": "#3e51ff",
+                    "on-surface-variant": "#444556"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex items-center gap-4">
+<img alt="Employee Profile Photo" class="w-10 h-10 rounded-full object-cover" data-alt="professional headshot of a smiling executive man in a tailored charcoal suit against a clean studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh_P0J1Qownb8Df-b2zd4B4gKDxqv0dRIY_33I2Q4Uh7p7XeBJJKk_Q5GqTJYEsfMEo4KSwV0geLKYMIpxoK0byhzHKFVHjnFFlG5VhHhLkAGJfabDVl6OLouMWBCHbgFpITbycXN-ssnq3DMwl7utk8PI4zjHLIbLayobtqZkaeEpgfiEOd-SNbn3B2iOX7gLCRlycsPKN9JPjU7cl-qoDNLtu_tL7_ATSoYLCIatidaGnIzoIjUrPR_1XZB2NTz5uQM0j5s1HVfV"/>
+<span class="text-indigo-700 dark:text-indigo-400 font-manrope font-black tracking-tighter text-xl">The Curator</span>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<span class="text-indigo-600 font-bold font-manrope tracking-tight text-lg cursor-pointer">Directory</span>
+<span class="text-slate-500 hover:bg-slate-200/50 transition-colors font-manrope tracking-tight text-lg cursor-pointer px-2 rounded-lg">Home</span>
+<span class="text-slate-500 hover:bg-slate-200/50 transition-colors font-manrope tracking-tight text-lg cursor-pointer px-2 rounded-lg">Docs</span>
+</nav>
+<button class="material-symbols-outlined text-indigo-600 active:scale-95 duration-200" data-icon="notifications">notifications</button>
+</div>
+</header>
+<!-- Sidebar Navigation Drawer (Web) -->
+<aside class="hidden lg:flex flex-col h-screen w-72 fixed left-0 top-0 py-8 px-4 bg-slate-50 dark:bg-slate-950 bg-slate-100 dark:bg-slate-900 border-r-0 z-40 pt-24">
+<div class="flex flex-col gap-1 mb-8 px-4">
+<span class="font-manrope font-bold text-on-surface text-lg">Admin Central</span>
+<span class="font-inter text-sm text-slate-500">Organization Lead</span>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-manrope font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-indigo-700 dark:text-indigo-400 bg-white dark:bg-slate-900 border-l-4 border-indigo-600 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+<span class="font-manrope font-semibold">Staff</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-manrope font-semibold">Payroll</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="upload_file">upload_file</span>
+<span class="font-manrope font-semibold">Bulk Upload</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="settings_suggest">settings_suggest</span>
+<span class="font-manrope font-semibold">Settings</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-72 pt-28 pb-32 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Search & Filter Editorial Header -->
+<section class="mb-12">
+<h1 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tighter mb-8 text-on-surface">Staff Directory</h1>
+<div class="flex flex-col md:flex-row gap-6 items-start md:items-center justify-between">
+<!-- Search Bar with Glassmorphism -->
+<div class="relative w-full max-w-xl group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">search</span>
+<input class="w-full pl-12 pr-6 py-4 bg-surface-container-lowest border-2 border-transparent outline-variant/20 rounded-xl shadow-sm focus:ring-0 focus:border-primary transition-all text-on-surface placeholder:text-outline-variant" placeholder="Search by name, role or department..." type="text"/>
+</div>
+<!-- Filter Chips -->
+<div class="flex flex-wrap gap-2">
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary text-sm font-medium transition-all">All Staff</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high text-sm font-medium transition-all">Engineering</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high text-sm font-medium transition-all">Design</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high text-sm font-medium transition-all">HR</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high text-sm font-medium transition-all">Sales</button>
+</div>
+</div>
+</section>
+<!-- Employee Bento Grid / List -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Employee Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer">
+<div class="flex items-start justify-between mb-4">
+<img alt="Employee" class="w-16 h-16 rounded-xl object-cover ring-4 ring-primary/5" data-alt="portrait of a young professional woman with a friendly expression, soft natural lighting, minimalist office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFwBDvnblSLbjBKCeFYeldGOE7ek1G4Z3IXrQ57j4KnV44bQWJTtl9anrj_M7lsd6pj6jvecI-jcNRW89EQ2z3esu-CTtqJZSM425kTg5gASqOPhNZjQZBaCT1fymau9sycwW_XMfOO8u2kRT3rEGzleWhH-xHllQijEHAZLYG-aG2EchLhbjXYtsBuunz4HGpdWZp89a9FEFmtfrobSkq6-SMgWZcd4joFJbbQbMjNPtTZCT0XuQSJfySsUkVdDwioHZTXD7altG6"/>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] uppercase tracking-widest font-bold">Active</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Elena Rodriguez</h3>
+<p class="text-primary font-medium text-sm">Lead Product Designer</p>
+</div>
+<div class="mt-6 pt-6 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase text-outline-variant font-bold tracking-widest">Department</span>
+<span class="text-sm text-on-surface-variant font-medium">Creative Lab</span>
+</div>
+<button class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</button>
+</div>
+</div>
+<!-- Employee Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer">
+<div class="flex items-start justify-between mb-4">
+<img alt="Employee" class="w-16 h-16 rounded-xl object-cover ring-4 ring-primary/5" data-alt="headshot of a middle-aged man with glasses, professional attire, soft bokeh studio background, high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFlcY4jVVgOzWGw1J3qknuNOCLzcYRnTL09iLRtdpmmfnX03nkbJaMy5sy7cGGpYMVaK5wRXo9gedDWGOgvuUWSKWTHX_lovWUxfc4CeQsQybszSY1SX-3JJWjKfirMxGUEmaXdUETXxfPc4FWRqwhOfZZiXguYAN-HSJ4wLgR8XKRrSmHgJB9EUFtWgEh9n-ZmK7uWiyfVZoW0qHsnD_1ZzL7GCxGJwU-5Vma7QNgzANq0nROfWV1wMR_1Bt_WFM4fvTx9hdkW-hZ"/>
+<span class="px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container text-[10px] uppercase tracking-widest font-bold">Remote</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Marcus Chen</h3>
+<p class="text-primary font-medium text-sm">Senior Devops Engineer</p>
+</div>
+<div class="mt-6 pt-6 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase text-outline-variant font-bold tracking-widest">Department</span>
+<span class="text-sm text-on-surface-variant font-medium">Engineering</span>
+</div>
+<button class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</button>
+</div>
+</div>
+<!-- Employee Card 3 -->
+<div class="group bg-surface-container-lowest rounded-xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer">
+<div class="flex items-start justify-between mb-4">
+<div class="w-16 h-16 rounded-xl bg-indigo-50 flex items-center justify-center">
+<span class="text-indigo-600 font-bold text-xl">SO</span>
+</div>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] uppercase tracking-widest font-bold">Active</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Sarah O'Connor</h3>
+<p class="text-primary font-medium text-sm">HR Director</p>
+</div>
+<div class="mt-6 pt-6 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase text-outline-variant font-bold tracking-widest">Department</span>
+<span class="text-sm text-on-surface-variant font-medium">People Operations</span>
+</div>
+<button class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</button>
+</div>
+</div>
+<!-- Employee Card 4 -->
+<div class="group bg-surface-container-lowest rounded-xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer">
+<div class="flex items-start justify-between mb-4">
+<img alt="Employee" class="w-16 h-16 rounded-xl object-cover ring-4 ring-primary/5" data-alt="portrait of a black woman in business casual attire, smiling, bright office setting with plants in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzzsd5_2r4YkEz__oAX4XIq8AHBQEa5WMxssj5ljWpgnxs2xVcHWsr4Z4tUc-RsV9h0A94f4nYB7Ay_NoptCP0JYqh7YPAfQ7eq7_ELZjcSc_0QgLjX5z4R6QtMKCrAEW8_Qmlhnc76znqPMovZTe4-b8-vf9CPz4gDCrIb9SfyCPNi49GGecIDzR8uusEILsdi4YegH2mvPzDraKZFuu0zfcb3eC13I_EP3s-9DbWXNDzyL-bU0mt8QQxtGqtpcSdZAWydCgxkLO5"/>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] uppercase tracking-widest font-bold">Active</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Jordan Smith</h3>
+<p class="text-primary font-medium text-sm">Account Executive</p>
+</div>
+<div class="mt-6 pt-6 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase text-outline-variant font-bold tracking-widest">Department</span>
+<span class="text-sm text-on-surface-variant font-medium">Sales</span>
+</div>
+<button class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</button>
+</div>
+</div>
+<!-- Employee Card 5 -->
+<div class="group bg-surface-container-lowest rounded-xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer">
+<div class="flex items-start justify-between mb-4">
+<img alt="Employee" class="w-16 h-16 rounded-xl object-cover ring-4 ring-primary/5" data-alt="side profile of a young man with a focused look, casual sweater, natural window lighting, cozy interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG3hXZ_YJ8hMNynbxZrIFY9kLJa_aw_ZhsEv9nv3aTGjTR4gKNM7WK8HyaYUOgJIKd4r-7ddj-YyKPLUQK5GSjMlpTumnnD_G8rYjKcu_SLORStn1XCgLJ7iIwCbwWyhokkqcDaH17JzTZv1gaqp2xik6IkJu5BnF996F49YfPD0019-yQfzPYCuCByl5vAplJ4RFfLnloF9CDWpI3XNFbyjTYetRLaQxntZzlN48NtJt-9aheFyLJdhoJAr8CWKa8ZBNF2QqOsg8x"/>
+<span class="px-3 py-1 rounded-full bg-error-container text-on-error-container text-[10px] uppercase tracking-widest font-bold">O.O.O</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Liam Davies</h3>
+<p class="text-primary font-medium text-sm">Frontend Developer</p>
+</div>
+<div class="mt-6 pt-6 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase text-outline-variant font-bold tracking-widest">Department</span>
+<span class="text-sm text-on-surface-variant font-medium">Engineering</span>
+</div>
+<button class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</button>
+</div>
+</div>
+<!-- Employee Card 6 -->
+<div class="group bg-surface-container-lowest rounded-xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer">
+<div class="flex items-start justify-between mb-4">
+<img alt="Employee" class="w-16 h-16 rounded-xl object-cover ring-4 ring-primary/5" data-alt="portrait of an asian woman in a blazer, modern boardroom background, cinematic soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz0VGE8JVV5L9O-sLPEAaVwz7NoDq44RCc_cGVMJVj-7JuVOddQZS8KUdRJl04SAPIuQZWU6i5Okw3h8ziri3XmyCdp6qDxf6jgWu3pa7qkA0leNB331Ij-bOdIf0aZ3r3Vlj7V5GHvOLG7ujLxgVoGELW2mb6EfB0eGEV59xg8D5FUfvYi6n4AU_rVkejq6iyNxV-iPeCewimobLQHJXqVJBrIiAsUpEzQImUQ89tsEvelsO3jRAxoPQP-txpM6WtKShNE0a-MDa_"/>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] uppercase tracking-widest font-bold">Active</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline text-xl font-bold text-on-surface">Yuki Tanaka</h3>
+<p class="text-primary font-medium text-sm">Product Manager</p>
+</div>
+<div class="mt-6 pt-6 border-t border-surface-container-low flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase text-outline-variant font-bold tracking-widest">Department</span>
+<span class="text-sm text-on-surface-variant font-medium">Product</span>
+</div>
+<button class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">chevron_right</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg rounded-t-3xl shadow-[0_-8px_30px_rgba(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-indigo-600 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-900/30 rounded-xl px-3 py-1.5 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Directory</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Docs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Me</span>
+</a>
+</nav>
+<!-- FAB (Suppressed based on context of a Directory/Search focus) -->
+</body></html>

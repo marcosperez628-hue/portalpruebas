@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tablón de Beneficios - The Curator Workspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2d3133",
+                    "primary": "#1b31e7",
+                    "outline-variant": "#c5c5d9",
+                    "on-background": "#181c1e",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#006e6e",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#d7dadc",
+                    "on-tertiary-container": "#cfeefe",
+                    "secondary": "#006a6a",
+                    "surface-tint": "#3044f4",
+                    "surface-variant": "#e0e3e5",
+                    "background": "#f7fafc",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#181c1e",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "outline": "#757688",
+                    "surface-container-high": "#e5e9eb",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#c9e7f7",
+                    "tertiary-container": "#506d7b",
+                    "tertiary": "#385562",
+                    "on-primary-container": "#e8e8ff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f1f4f6",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "on-secondary-fixed": "#002020",
+                    "primary-container": "#3e51ff",
+                    "surface": "#f7fafc",
+                    "inverse-on-surface": "#eef1f3",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#dfe0ff",
+                    "surface-container": "#ebeef0",
+                    "secondary-fixed": "#93f2f2",
+                    "on-primary-fixed": "#000865",
+                    "surface-bright": "#f7fafc",
+                    "inverse-primary": "#bdc2ff",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "secondary-container": "#90efef",
+                    "on-surface-variant": "#444556",
+                    "on-primary-fixed-variant": "#001ede",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav-border {
+            border-left-width: 4px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-40 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm shadow-slate-200/50 flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-indigo-600 md:hidden" data-icon="menu">menu</button>
+<h1 class="text-xl font-black text-indigo-600 tracking-tighter font-headline">The Curator Workspace</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex gap-8 items-center mr-8">
+<a class="text-slate-500 hover:text-indigo-500 font-manrope font-semibold transition-colors" href="#">Dashboard</a>
+<a class="text-slate-500 hover:text-indigo-500 font-manrope font-semibold transition-colors" href="#">Expenses</a>
+<a class="text-indigo-600 font-bold font-manrope transition-colors" href="#">Benefits</a>
+<a class="text-slate-500 hover:text-indigo-500 font-manrope font-semibold transition-colors" href="#">Assets</a>
+</div>
+<img alt="Employee Profile Picture" class="w-10 h-10 rounded-full border-2 border-indigo-100 object-cover" data-alt="professional headshot of a smiling product curator in a clean white office setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD0B64d66hTtBNBto_Fo3pIZIC_A751v__WVhFaggJARP-fLASIvPq58NTruhlCgcnb2_8TBf668GnmZ4m7jyWCpkEtSLlCr2Czf5VwC0qtvArmjmUJ3JvmemsMPuQGUuY1sW2odKG-K-4ftVSRZLJEitD8ZBrfSgZHqKsuoVmw6-LRhO4T009Nsz3TvblzY45MK04JBkCppopWS8DY7RYFqN6gGXK2nS5dFQ9TVpyeWPQd8IQlqYVmK6lkDHOCf4NGNkqmCyFj5lC"/>
+</div>
+</header>
+<!-- NavigationDrawer (Sidebar for Web) -->
+<aside class="hidden md:flex fixed left-0 top-0 h-full w-72 z-50 bg-slate-50 flex-col p-6 space-y-2 transition-all duration-300 ease-in-out">
+<div class="flex items-center gap-3 mb-10 px-2">
+<img alt="User Avatar" class="w-12 h-12 rounded-full" data-alt="close up avatar icon of a young professional with short dark hair and a friendly expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhJ2k0ZMw6l6pOpR6C90iAqZ_FC7YZee1hHa7DiFYO9t6emvwnNE43lANbcFWj2DDiXsFiNASZuIg2fs8iL_bkVVGHx2jlnlTWAfoyk0p9W3crXW9g-CcoySr9gH9QXAJ20K8cOlHWFO7V_0lMBtRb4r2jU4P690iarXupR30BFg6GDT5_935bWxGyXndRB1QARB1Aac4UeBER4a3dWVTYWfkbbhZxKjV5ItCF8aaZ-ux_rw_I9ecNTXZmp9gzjhjMm4RgEB4lWI5Y"/>
+<div>
+<p class="font-manrope font-bold text-slate-800">Alex Rivera</p>
+<p class="text-xs text-slate-500">Product Curator</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100 transition-all rounded-lg font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span> Dashboard
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100 transition-all rounded-lg font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span> Expenses
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 bg-indigo-50 text-indigo-700 rounded-lg border-l-4 border-indigo-600 font-manrope font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="card_giftcard">card_giftcard</span> Benefits
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100 transition-all rounded-lg font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span> Assets
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-slate-100 transition-all rounded-lg font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined" data-icon="support_agent">support_agent</span> Help Desk
+            </a>
+</nav>
+</aside>
+<!-- Main Canvas -->
+<main class="md:ml-72 pt-24 pb-32 px-6 md:px-12 max-w-7xl mx-auto min-h-screen">
+<!-- Header Section -->
+<header class="mb-12">
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight text-on-surface mb-2">Tablón de Beneficios</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl">Descubre las ventajas exclusivas diseñadas para potenciar tu bienestar y crecimiento profesional dentro de nuestro ecosistema.</p>
+</header>
+<!-- Bento Grid for Featured Benefits -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Health Insurance - Large Feature -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-8 flex flex-col md:flex-row gap-8 items-center border border-outline-variant/10 shadow-sm transition-transform hover:scale-[1.01]">
+<div class="w-full md:w-1/2">
+<span class="inline-flex px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold tracking-widest uppercase mb-4">Salud &amp; Bienestar</span>
+<h3 class="text-2xl font-headline font-bold mb-3">Seguro Médico Premium</h3>
+<p class="text-on-surface-variant mb-6 leading-relaxed">Cobertura global completa que incluye odontología, oftalmología y acceso directo a especialistas sin listas de espera.</p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-3 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity flex items-center gap-2">
+                        Ver Detalles <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="w-full md:w-1/2 relative h-48 md:h-64 rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="clean modern medical clinic reception area with soft lighting and minimalist furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_76R9Yb6ljsSkpqQ5aU5fWQozBYo-JzBMku_fhcRK3FOQKvn8AEoq-Wf31qZyMTuUkPl-OLYU5Tw77JJVjkVTHSABKEJ731z1wtQVcjYSZJRSma7ueKgAKcJqbNcNybVb1k_IAt78FzcSTNhuCvZyy3LVf49jiVVziK7sgvJBzK5QwB1x4BIVD1Ex3yqDuarzvPsaUpID5DYT4-XL86CChtdkklNXO19ZaYxhFLaFfY_1q_6ZTIstlIK0xBMJ9HOFAkOt1c3ETvMZ"/>
+</div>
+</div>
+<!-- Gym/Fitness Small -->
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col justify-between border border-outline-variant/5 shadow-sm transition-transform hover:scale-[1.01]">
+<div>
+<div class="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center text-on-tertiary-container mb-6">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-2">Suscripción Fitness</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Acceso ilimitado a más de 500 gimnasios y centros de bienestar en todo el país.</p>
+</div>
+<button class="mt-8 text-primary font-bold text-sm flex items-center gap-2 hover:translate-x-1 transition-transform">
+                    Más información <span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Catalog Section -->
+<div class="mb-8">
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-2xl font-headline font-bold">Catálogo Completo</h3>
+<div class="flex gap-2">
+<button class="p-2 rounded-lg bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card: Meal Vouchers -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/10 hover:shadow-lg transition-all duration-300 group">
+<div class="mb-4 overflow-hidden rounded-lg h-40">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="vibrant healthy mediterranean meal with salmon, avocado and greens on a ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgT2XPkNO6SfOOLOKMv3NehuRaSbwPt52wmS8p7Wbs5MuBWSo3BfFHbcvzZ1HRS_N2em08zyQLBbeQAggoXBE5LOxOeQ8Bt6251m8iadUMGMuSCmcZ9YBqc_SOEkDr5xmFpXTdlqd9w194bZK-L8H6by46d3XbFq5cCLp_ojvB_I-_uB3Uk0jChP7RTufHkpji6LaacM-YJnUgHfZOR2SY6biQ5JSXSlCvUoLHWCBcren0QSiFQumJm6xTZLxNQlp7XGHWMM1bOy9g"/>
+</div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="restaurant">restaurant</span>
+<span class="text-[10px] font-bold tracking-widest uppercase text-on-surface-variant">Gastronomía</span>
+</div>
+<h4 class="text-lg font-headline font-bold mb-2">Tickets Restaurante</h4>
+<p class="text-on-surface-variant text-sm mb-6">Subvención mensual de 220€ para tus comidas diarias en una amplia red de establecimientos.</p>
+<button class="w-full py-2 rounded-lg border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-on-primary transition-colors">Solicitar Acceso</button>
+</div>
+<!-- Card: Flexible Work -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/10 hover:shadow-lg transition-all duration-300 group">
+<div class="mb-4 overflow-hidden rounded-lg h-40">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="bright modern home office setup with minimalist wooden desk and ergonomic chair near a sunny window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqKRVnVWAmUtEUQLsjaWZEXtJlh8NYyI4lMWTPtjQX3vmvcLHC0zfzLCjJT0Wv7sq_4yTMLIfcf_Fe-CCQiuiX8Qps6NxhKK2Fi8BXzUz4a9Iet-qR_4T40IFSYp0hIlrzn5899Eg4O218079z8FcWRtcPQHekYOjP2-ObX3R_vGj-ldfKwqV5r3VP1Uq2RlVO7c3cA5K_mTVfKqRNipyTcRfhy4xGUlo4shsEYFzYptHPUrgUdn6DRz4uEYZRUWUTeG6Xdvhsg9e-"/>
+</div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="home_work">home_work</span>
+<span class="text-[10px] font-bold tracking-widest uppercase text-on-surface-variant">Modalidad</span>
+</div>
+<h4 class="text-lg font-headline font-bold mb-2">Trabajo Flexible</h4>
+<p class="text-on-surface-variant text-sm mb-6">Elige tu ritmo con nuestro modelo híbrido 3+2 y horarios de entrada/salida adaptables.</p>
+<button class="w-full py-2 rounded-lg border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-on-primary transition-colors">Configurar</button>
+</div>
+<!-- Card: Education -->
+<div class="bg-surface-container-lowest rounded-xl p-6 border border-outline-variant/10 hover:shadow-lg transition-all duration-300 group">
+<div class="mb-4 overflow-hidden rounded-lg h-40">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="close up of a modern digital tablet showing online learning course modules with books in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoSNOos_8fwybyRRE_VwjSFMd-7z9Q2y1-59J0OEJ6OJSsPET-F9ARr4NqAT2VjfU9VQVpR5zeUrvvzvNgRkJm7bEQ0zjXGA6cGyxuK4vXxtbfg-U2bEZ5CkXwKwuA1fHCyW6UEISrMLqITvyiXUL1kCmJ7iatE_LVbMvwPecREC73gQAXn4Jqzcib7h8aD_jN0PSMuJQRPqqPwxrd3Cbrslu6Rfbvl5mRzGBPrV3WvTf8Msn6sSSg24OZMeVv0dYHH1jbOJDX7qGS"/>
+</div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="school">school</span>
+<span class="text-[10px] font-bold tracking-widest uppercase text-on-surface-variant">Desarrollo</span>
+</div>
+<h4 class="text-lg font-headline font-bold mb-2">Beca de Formación</h4>
+<p class="text-on-surface-variant text-sm mb-6">Hasta 2.000€ anuales para certificaciones, másters o cursos que impulsen tu carrera.</p>
+<button class="w-full py-2 rounded-lg border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-on-primary transition-colors">Explorar Cursos</button>
+</div>
+</div>
+</div>
+<!-- Glassmorphism Call to Action -->
+<section class="mt-20 p-10 rounded-2xl relative overflow-hidden glass-card border border-white/20 shadow-2xl">
+<div class="relative z-10 max-w-xl">
+<h3 class="text-3xl font-headline font-extrabold mb-4">¿No encuentras lo que necesitas?</h3>
+<p class="text-on-surface-variant mb-8">Nuestra cultura se basa en el feedback. Si tienes una propuesta para un nuevo beneficio, nuestro equipo de People &amp; Culture está listo para escucharte.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-bold hover:scale-105 transition-transform active:scale-95">Enviar Propuesta</button>
+<button class="bg-surface-container-high text-on-surface px-8 py-3 rounded-xl font-bold hover:bg-surface-variant transition-colors">Hablar con Soporte</button>
+</div>
+</div>
+<!-- Decorative element -->
+<div class="absolute -right-20 -top-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-20 right-40 w-60 h-60 bg-secondary/10 rounded-full blur-2xl"></div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 backdrop-blur-2xl shadow-[0_-8px_30px_rgb(0,0,0,0.04)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Expenses</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-indigo-50 text-indigo-700 rounded-2xl px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="redeem" style="font-variation-settings: 'FILL' 1;">redeem</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Benefits</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="devices">devices</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Assets</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="help_center">help_center</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Help</span>
+</a>
+</nav>
+</body></html>

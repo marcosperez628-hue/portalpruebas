@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Custom Fields | The Workspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c5c5d9",
+                    "outline": "#757688",
+                    "primary": "#1b31e7",
+                    "secondary-fixed": "#93f2f2",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface": "#f7fafc",
+                    "surface-container": "#ebeef0",
+                    "on-tertiary-fixed": "#001f2a",
+                    "surface-container-high": "#e5e9eb",
+                    "on-surface-variant": "#444556",
+                    "on-primary-container": "#e8e8ff",
+                    "inverse-primary": "#bdc2ff",
+                    "on-background": "#181c1e",
+                    "tertiary-fixed": "#c9e7f7",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-error": "#ffffff",
+                    "background": "#f7fafc",
+                    "surface-container-low": "#f1f4f6",
+                    "surface-bright": "#f7fafc",
+                    "on-error-container": "#93000a",
+                    "secondary": "#006a6a",
+                    "on-secondary-fixed": "#002020",
+                    "on-primary-fixed-variant": "#001ede",
+                    "surface-dim": "#d7dadc",
+                    "inverse-surface": "#2d3133",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface": "#181c1e",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#90efef",
+                    "tertiary-container": "#506d7b",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "primary-container": "#3e51ff",
+                    "surface-tint": "#3044f4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#000865",
+                    "inverse-on-surface": "#eef1f3",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "primary-fixed": "#dfe0ff",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#006e6e",
+                    "tertiary": "#385562"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(247, 250, 252, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#f7fafc]/80 backdrop-blur-xl flex justify-between items-center w-full px-6 py-4 shadow-[0_12px_40px_rgba(24,28,30,0.06)]">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="Close-up professional portrait of a smiling product designer with clean studio lighting and soft neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH79EJm4ijrJBUClBrvaBQx2NIVNSI9rUiZRl4T65MGojlohvVfHW_xoCvfu-e6LAOy2ISMUYSpCDZCHCGdq6jvkHPifdyKI-T8EQmY021IUFiL2npiDmQsc87tAbssSa9VAm_a17nqzrkZXfSzRakf5hnqZzjQu2uI06BQL5dxWi3muGS5B40U628QN6Nz-Pfnzg7dFCUXu9oU-YCHEMoxLmP7sUxvPIHDDKNiXLudOgZ0YMH-jUVCEWjmcL8F28wBRQfgtZm9j05"/>
+</div>
+<span class="font-['Manrope'] font-bold tracking-tight text-2xl text-[#3E51FF]">The Workspace</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#e5e9eb] transition-colors duration-300 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface">notifications</span>
+</button>
+</div>
+</header>
+<div class="flex min-h-screen pt-20 pb-24 md:pb-0">
+<!-- NavigationDrawer (Sidebar) -->
+<aside class="hidden md:flex flex-col h-screen sticky top-20 w-80 bg-[#f1f4f6] py-8 px-4 border-r-0">
+<div class="mb-10 px-4">
+<p class="font-['Manrope'] font-black text-[#1b31e7] text-xl mb-6">Alex Morgan</p>
+<div class="space-y-1">
+<p class="text-sm font-medium text-on-surface opacity-80">Product Designer</p>
+<p class="text-xs text-on-surface-variant">Member since 2021</p>
+</div>
+</div>
+<nav class="space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#181c1e] opacity-60 hover:bg-[#e5e9eb] transition-all duration-200 ease-in-out font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">badge</span>
+                    Personal Info
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#181c1e] opacity-60 hover:bg-[#e5e9eb] transition-all duration-200 ease-in-out font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">shield</span>
+                    Security
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-white text-[#1b31e7] border-l-4 border-[#1b31e7] font-semibold font-['Inter'] text-sm" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+                    Preferences
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#181c1e] opacity-60 hover:bg-[#e5e9eb] transition-all duration-200 ease-in-out font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">history</span>
+                    Work History
+                </a>
+</nav>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 px-6 md:px-12 py-8 max-w-6xl mx-auto w-full">
+<div class="mb-12">
+<h1 class="text-4xl font-extrabold tracking-tight text-on-surface mb-2">Custom Fields</h1>
+<p class="text-on-surface-variant body-md max-w-2xl">Tailor your workspace by defining custom data points for employee records, contracts, and performance metrics.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Add New Field Form (Bento Style Card) -->
+<section class="lg:col-span-5 bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_40px_rgba(24,28,30,0.06)] relative overflow-hidden">
+<div class="absolute top-0 right-0 -mr-16 -mt-16 w-48 h-48 bg-primary/5 rounded-full blur-3xl"></div>
+<h2 class="text-xl font-bold mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">add_circle</span>
+                        Add New Custom Field
+                    </h2>
+<form class="space-y-6">
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-outline mb-2 ml-1">Label</label>
+<input class="w-full bg-surface-container-low border-none focus:ring-2 focus:ring-primary rounded-xl px-4 py-3 text-on-surface placeholder:text-outline-variant" placeholder="e.g. T-Shirt Size" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-outline mb-2 ml-1">Type</label>
+<div class="grid grid-cols-3 gap-2">
+<label class="cursor-pointer">
+<input checked="" class="hidden peer" name="type" type="radio"/>
+<div class="flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container border border-transparent peer-checked:border-primary peer-checked:bg-primary-container/10 peer-checked:text-primary transition-all">
+<span class="material-symbols-outlined mb-1">text_fields</span>
+<span class="text-[10px] font-bold uppercase">Text</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="hidden peer" name="type" type="radio"/>
+<div class="flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container border border-transparent peer-checked:border-primary peer-checked:bg-primary-container/10 peer-checked:text-primary transition-all">
+<span class="material-symbols-outlined mb-1">calendar_today</span>
+<span class="text-[10px] font-bold uppercase">Date</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="hidden peer" name="type" type="radio"/>
+<div class="flex flex-col items-center justify-center p-3 rounded-xl bg-surface-container border border-transparent peer-checked:border-primary peer-checked:bg-primary-container/10 peer-checked:text-primary transition-all">
+<span class="material-symbols-outlined mb-1">pin</span>
+<span class="text-[10px] font-bold uppercase">Num</span>
+</div>
+</label>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold uppercase tracking-widest text-outline mb-2 ml-1">Section</label>
+<select class="w-full bg-surface-container-low border-none focus:ring-2 focus:ring-primary rounded-xl px-4 py-3 text-on-surface appearance-none">
+<option>Personal Info</option>
+<option>Contract Details</option>
+<option>Health &amp; Safety</option>
+<option>Onboarding</option>
+</select>
+</div>
+<button class="w-full py-4 bg-gradient-to-r from-primary to-primary-container text-white font-bold rounded-xl shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform flex items-center justify-center gap-2">
+<span>Create Field</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</form>
+</section>
+<!-- List of Existing Fields -->
+<section class="lg:col-span-7">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-sm font-bold uppercase tracking-widest text-outline">Active Fields (8)</h2>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">filter_list</span>
+</div>
+</div>
+<div class="space-y-4">
+<!-- Field Row 1 -->
+<div class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl hover:shadow-md transition-all duration-300">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">apparel</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface">T-Shirt Size</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant">Text</span>
+<span class="text-[10px] text-outline">•</span>
+<span class="text-[10px] font-medium text-outline">Personal Info</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg hover:bg-surface-container text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-xl">edit</span>
+</button>
+<button class="p-2 rounded-lg hover:bg-error-container/20 text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+</div>
+<!-- Field Row 2 -->
+<div class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl hover:shadow-md transition-all duration-300">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface">Emergency Contact</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed/30 text-[10px] font-bold uppercase tracking-tighter text-on-secondary-container">Active</span>
+<span class="text-[10px] text-outline">•</span>
+<span class="text-[10px] font-medium text-outline">Contract Details</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg hover:bg-surface-container text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-xl">edit</span>
+</button>
+<button class="p-2 rounded-lg hover:bg-error-container/20 text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+</div>
+<!-- Field Row 3 -->
+<div class="group flex items-center justify-between p-5 bg-surface-container-lowest rounded-xl hover:shadow-md transition-all duration-300">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface">Equity Units</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant">Number</span>
+<span class="text-[10px] text-outline">•</span>
+<span class="text-[10px] font-medium text-outline">Contract Details</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 rounded-lg hover:bg-surface-container text-outline hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-xl">edit</span>
+</button>
+<button class="p-2 rounded-lg hover:bg-error-container/20 text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+</div>
+<!-- Empty state/Add hint -->
+<div class="border-2 border-dashed border-outline-variant/30 rounded-xl p-8 flex flex-col items-center justify-center text-center">
+<div class="w-16 h-16 bg-surface-container rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-outline">settings_suggest</span>
+</div>
+<p class="text-sm font-semibold text-on-surface">Need more flexibility?</p>
+<p class="text-xs text-outline-variant mt-1">You can drag and drop fields to reorder them in the employee portal.</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff] shadow-[0_-8px_30px_rgba(0,0,0,0.04)] rounded-t-3xl overflow-hidden">
+<a class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 hover:opacity-100 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 hover:opacity-100 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest mt-1">Directory</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#181c1e] opacity-50 px-4 py-2 hover:opacity-100 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest mt-1">Docs</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#3E51FF]/10 text-[#3E51FF] rounded-2xl px-4 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Inter'] font-medium text-[10px] uppercase tracking-widest mt-1">Me</span>
+</a>
+</nav>
+</body></html>

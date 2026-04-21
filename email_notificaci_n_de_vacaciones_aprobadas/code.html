@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notificación de Vacaciones - The Workspace</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "surface": "#f7fafc",
+                      "primary-fixed": "#dfe0ff",
+                      "tertiary-fixed": "#c9e7f7",
+                      "on-surface": "#181c1e",
+                      "secondary-fixed-dim": "#76d6d5",
+                      "primary": "#1b31e7",
+                      "on-primary-fixed-variant": "#001ede",
+                      "background": "#f7fafc",
+                      "on-primary": "#ffffff",
+                      "secondary-fixed": "#93f2f2",
+                      "primary-container": "#3e51ff",
+                      "on-secondary-fixed": "#002020",
+                      "on-primary-container": "#e8e8ff",
+                      "on-primary-fixed": "#000865",
+                      "surface-bright": "#f7fafc",
+                      "outline-variant": "#c5c5d9",
+                      "surface-container-low": "#f1f4f6",
+                      "secondary": "#006a6a",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-on-surface": "#eef1f3",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "on-tertiary-fixed-variant": "#2e4b57",
+                      "surface-container": "#ebeef0",
+                      "on-tertiary-container": "#cfeefe",
+                      "surface-variant": "#e0e3e5",
+                      "on-error-container": "#93000a",
+                      "surface-tint": "#3044f4",
+                      "on-secondary-container": "#006e6e",
+                      "tertiary-fixed-dim": "#adcbda",
+                      "surface-dim": "#d7dadc",
+                      "inverse-surface": "#2d3133",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-tertiary-fixed": "#001f2a",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#004f4f",
+                      "inverse-primary": "#bdc2ff",
+                      "error-container": "#ffdad6",
+                      "on-error": "#ffffff",
+                      "outline": "#757688",
+                      "on-background": "#181c1e",
+                      "tertiary": "#385562",
+                      "on-surface-variant": "#444556",
+                      "secondary-container": "#90efef",
+                      "tertiary-container": "#506d7b",
+                      "on-secondary": "#ffffff",
+                      "surface-container-high": "#e5e9eb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex items-center justify-center p-4">
+<!-- Main Content Container (Digital Curator Aesthetic) -->
+<main class="w-full max-w-2xl bg-surface-container-lowest rounded-xl shadow-[0_12px_40px_rgba(24,28,30,0.06)] overflow-hidden">
+<!-- Header Branding (TopAppBar Logic) -->
+<header class="flex justify-between items-center px-8 py-10 bg-gradient-to-r from-surface-container-low to-surface-container-lowest">
+<div class="flex items-center gap-2">
+<span class="text-primary font-black italic text-2xl tracking-tighter">The Workspace</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full font-label text-[10px] uppercase tracking-widest font-bold">Aprobado</span>
+</div>
+</header>
+<!-- Hero Editorial Section -->
+<section class="px-10 pb-12">
+<h1 class="text-5xl font-headline font-extrabold tracking-tight text-on-surface mb-6 leading-[1.1]">
+                ¡Prepara las <br/> <span class="text-primary">maletas!</span>
+</h1>
+<p class="text-on-surface-variant text-lg font-body leading-relaxed max-w-md">
+                Tu solicitud de vacaciones ha sido revisada y confirmada. Aquí tienes los detalles de tu próximo descanso.
+            </p>
+</section>
+<!-- Bento-style Information Grid -->
+<section class="px-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Dates Card -->
+<div class="bg-surface-container-low p-6 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary mb-4" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<h3 class="text-on-surface-variant font-label text-[10px] uppercase tracking-widest font-bold mb-2">Periodo Seleccionado</h3>
+<p class="font-headline font-bold text-xl text-on-surface">15 Jul - 28 Jul</p>
+<p class="text-on-surface-variant text-sm font-body">Temporada de verano 2024</p>
+</div>
+</div>
+<!-- Total Days Card -->
+<div class="bg-primary p-6 rounded-xl flex flex-col justify-between text-on-primary">
+<div>
+<span class="material-symbols-outlined text-on-primary-container mb-4">event_repeat</span>
+<h3 class="text-on-primary-container font-label text-[10px] uppercase tracking-widest font-bold mb-2">Total de Días</h3>
+<div class="flex items-baseline gap-1">
+<span class="font-headline font-extrabold text-4xl">14</span>
+<span class="font-body text-sm opacity-80">días hábiles</span>
+</div>
+</div>
+</div>
+<!-- Manager Message Card (Asymmetric Span) -->
+<div class="md:col-span-2 bg-surface-container-low p-8 rounded-xl relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-4 mb-6">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover" data-alt="portrait of a smiling professional man in a casual navy blazer with soft office background lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs4Qh_rfkblzK-kvL-s9M4lpETeTk-PBBbrKzohGtbjz90RQJj8zv9tMWLyeK3YMgrpE7yDnWFVO3dTC8uJiIb7HoQSIL33mc-hNs7HCjMDRMhKrTzWgypYrYax6eWEjvQA3cMv3P4uPMCe0iXLpZPY0gBkckQ-ru5iSZViEDZZZPenrYpmDb-8aEs-5Nq9Bh0wVvDXkCLmERT5IR4WzueQ5O_NstVv32clFuddJ6vyXCi5asuoIZOecXNaICUtm-8O7QL5yB8jANL"/>
+<div>
+<p class="text-on-surface font-bold font-headline">Alex Rivera</p>
+<p class="text-on-surface-variant text-xs">Department Lead</p>
+</div>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute -top-4 -left-4 text-primary opacity-20 text-4xl">format_quote</span>
+<p class="text-on-surface-variant italic font-body leading-relaxed pl-4">
+                            "¡Disfruta mucho de tu descanso! El equipo tiene todo bajo control para estas fechas. Esperamos que recargues energías para el Q3."
+                        </p>
+</div>
+</div>
+<!-- Glassmorphism texture element -->
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-primary-container opacity-5 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Action Section -->
+<section class="p-10 flex flex-col items-center">
+<a class="inline-flex items-center justify-center px-10 py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold rounded-xl shadow-lg transition-transform active:scale-95 hover:shadow-primary-container/20" href="#">
+                Ir a mis Vacaciones
+                <span class="material-symbols-outlined ml-2 text-sm">arrow_forward</span>
+</a>
+<p class="mt-8 text-on-surface-variant text-xs font-label uppercase tracking-[0.2em] opacity-60">
+                The Workspace © 2024 • Recursos Humanos
+            </p>
+</section>
+<!-- Decorative Footer Image -->
+<div class="h-2 w-full bg-gradient-to-r from-primary via-secondary to-primary-container"></div>
+<div class="relative w-full h-48">
+<img class="w-full h-full object-cover grayscale opacity-10" data-alt="minimalist overhead shot of a clean white sandy beach with gentle blue waves at the edge of the frame" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbs9aQYS5m_ZOF_c-oj6JOc5hZQwZKM73ThWqzZ08mkTfB88_GBS-g6QxdZJCYViiknA6VrROgtDkBFgu9olPjn5lefBlCJU-IQ6-1BceV0EifSi7w_DHIUDrSjPSq4w1W6ZVGn6DFum7WdbmsXtX_t4GLXGfKE2vf8NuhDNz6P1LWj5Hr1wB2IvGsgXGBJx0uhZHzflDUSXWuVaBN9jYAy4uhXzMoi5ZAf5znlDmguTVvC_Twc-k6WkRGzYTfKLNcjRvRfZ3TO8t2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
+</div>
+</main>
+<!-- Navigation Shell (Suppressed as per rules for Transactional Emails/Success screens, but included semantic metadata for platform context) -->
+<!-- The user context is a confirmation screen, so NavigationDrawer and BottomNavBar are hidden to focus on the content canvas -->
+</body></html>

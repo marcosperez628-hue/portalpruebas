@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Centro de Ayuda - The Curator Workspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2d3133",
+                        "primary": "#1b31e7",
+                        "outline-variant": "#c5c5d9",
+                        "on-background": "#181c1e",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#006e6e",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d7dadc",
+                        "on-tertiary-container": "#cfeefe",
+                        "secondary": "#006a6a",
+                        "surface-tint": "#3044f4",
+                        "surface-variant": "#e0e3e5",
+                        "background": "#f7fafc",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#181c1e",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "outline": "#757688",
+                        "surface-container-high": "#e5e9eb",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#c9e7f7",
+                        "tertiary-container": "#506d7b",
+                        "tertiary": "#385562",
+                        "on-primary-container": "#e8e8ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f1f4f6",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "on-secondary-fixed": "#002020",
+                        "primary-container": "#3e51ff",
+                        "surface": "#f7fafc",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dfe0ff",
+                        "surface-container": "#ebeef0",
+                        "secondary-fixed": "#93f2f2",
+                        "on-primary-fixed": "#000865",
+                        "surface-bright": "#f7fafc",
+                        "inverse-primary": "#bdc2ff",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "secondary-container": "#90efef",
+                        "on-surface-variant": "#444556",
+                        "on-primary-fixed-variant": "#001ede",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Navigation Drawer (Desktop) -->
+<aside class="hidden md:flex fixed left-0 top-0 h-full z-50 flex-col p-6 space-y-2 bg-slate-50 dark:bg-slate-900 h-full w-72 rounded-r-none transition-all duration-300 ease-in-out">
+<div class="flex items-center gap-3 mb-10 px-2">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<span class="text-indigo-600 dark:text-indigo-400 font-black font-headline text-xl tracking-tighter">Workspace</span>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-all duration-300" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-headline font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-all duration-300" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-headline font-semibold">Expenses</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-all duration-300" href="#">
+<span class="material-symbols-outlined">card_giftcard</span>
+<span class="font-headline font-semibold">Benefits</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-all duration-300" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-headline font-semibold">Assets</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300 rounded-lg border-l-4 border-indigo-600 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="font-headline font-semibold">Help Desk</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3 px-2">
+<img alt="User Avatar" class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of a professional young Hispanic man in a creative workspace, smiling confidently, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZv3GgQfZHHBEn2BcWpwZ34uaoqQSyQqf1zY5MB1gSyzdCEZtRiMI2bkLhbyTNmJZkxKPIc7AxuuibEqGz7BSzgSOGr4HCF5ktTWO-1wgbRpBOfQyT2qof8nmGEPnHeHtG76JoUMlqe5hEnpWUMjPjkBpqNSVvXt5jLjGoGYy9sYOYn0IJB-ghSMBUBAhZqQ0LUBxcH2jnmHgFLnlXSDYOSP0j7bLvklhQGqHZDJ4MmRX2Ibg3FXrypt8Vj01vpg1JW8GPbkuuM9yq"/>
+<div class="flex flex-col">
+<span class="font-headline font-bold text-slate-800 dark:text-slate-200 text-sm">Alex Rivera</span>
+<span class="text-xs text-slate-500">Product Curator</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Top App Bar -->
+<header class="fixed top-0 right-0 left-0 md:left-72 z-40 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl transition-all shadow-sm shadow-slate-200/50 dark:shadow-none">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="md:hidden p-2 text-indigo-600 hover:bg-slate-200/50 rounded-full transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline font-bold tracking-tight text-slate-900 dark:text-slate-50 text-xl">The Curator Workspace</h1>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 text-slate-500 hover:bg-slate-200/50 rounded-full transition-colors active:scale-98">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-200/50 rounded-full transition-colors active:scale-98">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<img alt="Employee Profile Picture" class="w-8 h-8 rounded-full" data-alt="close up headshot of a person with friendly expression, blurred office interior background, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSsA3GqTGWaBLtwZKiXuZPn1lTNENS5yEATCH8S1LYxy-YHSGt3VF1o7Tc83nZ319Yc08mflwlFxv8CSB9ppbswBEvzXnrkWB3HMm1nmnOPx6YVYXQfHccHFzw_K_hrb1cquEUR5mLVs6kec9ECa5ArwjBdCosfu-flPTpmnbeRJAuAKCl3U8uKLEcigY0CD0DhqDslt1tNesjx4-jZvpyW94PPfzEDABlK9QR0c6sd8oRNaFQXGExDrkx0ZbdMsQQ5YXla9yVx7gS"/>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="pt-24 pb-32 md:pb-12 px-6 md:ml-72 max-w-screen-2xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-7">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-primary font-bold mb-4 block">Centro de Soporte</span>
+<h2 class="font-headline text-5xl font-extrabold text-on-surface mb-6 leading-tight tracking-tight">¿En qué podemos ayudarte hoy?</h2>
+<p class="text-on-surface-variant text-lg max-w-xl mb-8 leading-relaxed">
+                        Accede a asistencia técnica inmediata, consultas de Recursos Humanos o revisa nuestra biblioteca de soluciones. Tu productividad es nuestra prioridad.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 rounded-xl bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold flex items-center gap-2 shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">add_circle</span>
+                            Nuevo Ticket de Soporte
+                        </button>
+<button class="px-8 py-4 rounded-xl bg-secondary-container text-on-secondary-container font-headline font-bold flex items-center gap-2 hover:bg-secondary-fixed transition-colors active:scale-95">
+                            Ver Documentación
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-5 relative hidden lg:block">
+<div class="aspect-square rounded-[3rem] overflow-hidden rotate-3 shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="modern minimalist office with high-end tech, clean lines, floating glass panels, indigo and teal color accents, soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDayUYCOlJbJ7zRV6uWYtQ07GW4cUCtInsm59-t_NOwtBHecCeQ3K2JXzlegC0oyeYNIAdU1BWyvbXN131pWGvEi68lnxBVxGwKoFAbSDfQ8ZLlZHga5EAn6FH8Wo_boycvLv3nz8b6NVmCVbGuitQudOAx_RCjU58Fy6VJf448TDXV-T3GyUYbqVap_O6JeFFtO8y5N-okBKRfL9g-VuN_MdvjF7AJT7QewWVkiwWEGeUQ53QJC60Zs5MXJaX7uqfGsLhbuOar_Grv"/>
+</div>
+<div class="absolute -bottom-6 -left-6 glass-effect p-6 rounded-2xl shadow-xl border border-white/20 max-w-[240px]">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-3 h-3 rounded-full bg-secondary-fixed animate-pulse"></div>
+<span class="font-label text-xs font-bold text-secondary">SOPORTE ACTIVO</span>
+</div>
+<p class="text-sm font-medium text-on-surface-variant">Tiempo promedio de respuesta: <span class="text-primary font-bold">14 min</span></p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: FAQ & Services -->
+<section class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16">
+<div class="md:col-span-2 lg:col-span-2 bg-surface-container-low p-8 rounded-3xl relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">memory</span>
+<h3 class="font-headline text-2xl font-bold mb-2">Soporte IT</h3>
+<p class="text-on-surface-variant mb-6 text-sm">Problemas con hardware, software o accesos a la red interna.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-medium text-on-surface hover:text-primary cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-lg">chevron_right</span> Reseteo de contraseña
+                        </li>
+<li class="flex items-center gap-3 text-sm font-medium text-on-surface hover:text-primary cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-lg">chevron_right</span> Configuración de VPN
+                        </li>
+</ul>
+</div>
+<div class="absolute -right-12 -bottom-12 opacity-5 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-700">
+<span class="material-symbols-outlined text-[12rem]">settings</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-sm border border-outline-variant/10 group">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4">groups</span>
+<h3 class="font-headline text-2xl font-bold mb-2">RRHH</h3>
+<p class="text-on-surface-variant mb-4 text-sm">Consultas sobre beneficios, nómina y políticas.</p>
+<button class="text-primary font-bold text-sm flex items-center gap-1 group-hover:translate-x-2 transition-transform">
+                    Explorar FAQ <span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</div>
+<div class="bg-inverse-surface p-8 rounded-3xl text-inverse-on-surface">
+<span class="material-symbols-outlined text-tertiary-fixed text-4xl mb-4">verified_user</span>
+<h3 class="font-headline text-2xl font-bold mb-2">Seguridad</h3>
+<p class="text-slate-400 mb-4 text-sm">Reporta incidentes de phishing o pérdida de activos.</p>
+<div class="w-full bg-slate-700 h-1 rounded-full overflow-hidden">
+<div class="bg-tertiary-fixed w-full h-full"></div>
+</div>
+</div>
+</section>
+<!-- Active Tickets Section -->
+<section class="mb-16">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h3 class="font-headline text-3xl font-extrabold text-on-surface mb-2">Tus Tickets Activos</h3>
+<p class="text-on-surface-variant">Seguimiento en tiempo real de tus solicitudes.</p>
+</div>
+<button class="hidden md:flex items-center gap-2 text-primary font-bold font-headline hover:bg-primary/5 px-4 py-2 rounded-xl transition-colors">
+                    Historial Completo <span class="material-symbols-outlined">history</span>
+</button>
+</div>
+<div class="space-y-4">
+<!-- Ticket Item 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-6 hover:shadow-xl hover:shadow-slate-200/50 transition-all border border-transparent hover:border-primary/10 group">
+<div class="flex items-start gap-5">
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed-dim flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-3xl">laptop_mac</span>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-1">
+<span class="font-label text-[10px] font-black uppercase tracking-widest text-on-surface-variant">IT-20459</span>
+<span class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold uppercase tracking-wider">En Proceso</span>
+</div>
+<h4 class="font-headline font-bold text-lg text-on-surface group-hover:text-primary transition-colors">Falla en monitor externo Dell 4K</h4>
+<p class="text-on-surface-variant text-sm">Reportado hace 2 días • Asignado a: <span class="font-medium text-on-surface">Marta Soto</span></p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right hidden sm:block">
+<p class="text-xs text-on-surface-variant font-medium">Última actualización</p>
+<p class="text-sm font-bold">Hoy, 10:45 AM</p>
+</div>
+<button class="p-3 rounded-xl bg-surface-container-high text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">forum</span>
+</button>
+</div>
+</div>
+<!-- Ticket Item 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl flex flex-col md:flex-row md:items-center justify-between gap-6 hover:shadow-xl hover:shadow-slate-200/50 transition-all border border-transparent hover:border-primary/10 group">
+<div class="flex items-start gap-5">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-3xl">payments</span>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-1">
+<span class="font-label text-[10px] font-black uppercase tracking-widest text-on-surface-variant">HR-9921</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-[10px] font-bold uppercase tracking-wider">Abierto</span>
+</div>
+<h4 class="font-headline font-bold text-lg text-on-surface group-hover:text-primary transition-colors">Duda sobre reembolso de seguro médico</h4>
+<p class="text-on-surface-variant text-sm">Reportado hace 4 horas • Asignado a: <span class="font-medium text-on-surface">Pendiente</span></p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-right hidden sm:block">
+<p class="text-xs text-on-surface-variant font-medium">Última actualización</p>
+<p class="text-sm font-bold">Hace 4 horas</p>
+</div>
+<button class="p-3 rounded-xl bg-surface-container-high text-on-surface-variant hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQs Section -->
+<section class="bg-surface-container-low rounded-[3rem] p-8 md:p-16">
+<h3 class="font-headline text-3xl font-extrabold text-on-surface mb-12 text-center">Preguntas Frecuentes</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="space-y-8">
+<div>
+<h4 class="font-headline font-bold text-lg mb-3 flex items-center gap-3">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+                            ¿Cómo solicito un nuevo equipo?
+                        </h4>
+<p class="text-on-surface-variant leading-relaxed">Debe iniciar un ticket en la categoría "Hardware" indicando el motivo de la reposición y contando con la aprobación de su manager directo.</p>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg mb-3 flex items-center gap-3">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+                            ¿Dónde consulto mis días de vacaciones?
+                        </h4>
+<p class="text-on-surface-variant leading-relaxed">Puedes visualizar el saldo de tus días disponibles en la pestaña de "Benefits" dentro de tu dashboard principal.</p>
+</div>
+</div>
+<div class="space-y-8">
+<div>
+<h4 class="font-headline font-bold text-lg mb-3 flex items-center gap-3">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+                            Olvidé mi contraseña de acceso
+                        </h4>
+<p class="text-on-surface-variant leading-relaxed">Utiliza la herramienta de autoservicio en el portal de inicio o contacta al canal de soporte urgente vía Slack en #it-help.</p>
+</div>
+<div class="bg-white/50 p-6 rounded-2xl border border-white">
+<h4 class="font-headline font-bold text-lg mb-2">¿No encuentras lo que buscas?</h4>
+<p class="text-sm text-on-surface-variant mb-4">Nuestro equipo de soporte humano está disponible de Lunes a Viernes (9:00 - 18:00).</p>
+<a class="text-primary font-bold underline" href="mailto:soporte@curatorworkspace.com">Contactar Soporte Directo</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-950/90 backdrop-blur-2xl rounded-t-3xl shadow-[0_-8px_30px_rgb(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-indigo-500 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-indigo-500 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Expenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-indigo-500 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">redeem</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Benefits</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-indigo-500 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">devices</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Assets</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-200 rounded-2xl px-5 py-2 transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">help_center</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Help</span>
+</a>
+</nav>
+</body></html>
