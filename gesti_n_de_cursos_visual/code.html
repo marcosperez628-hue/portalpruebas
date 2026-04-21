@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Curator - Admin LMS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#757688",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#385562",
+                    "primary-container": "#3e51ff",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary-fixed": "#93f2f2",
+                    "on-primary-container": "#e8e8ff",
+                    "tertiary-container": "#506d7b",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "background": "#f7fafc",
+                    "secondary-container": "#90efef",
+                    "primary-fixed": "#dfe0ff",
+                    "inverse-surface": "#2d3133",
+                    "on-primary-fixed": "#000865",
+                    "primary": "#1b31e7",
+                    "on-background": "#181c1e",
+                    "on-secondary-container": "#006e6e",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#444556",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface": "#f7fafc",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7fafc",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e5e9eb",
+                    "inverse-primary": "#bdc2ff",
+                    "surface-tint": "#3044f4",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#eef1f3",
+                    "surface-dim": "#d7dadc",
+                    "surface-container-low": "#f1f4f6",
+                    "outline-variant": "#c5c5d9",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface": "#181c1e",
+                    "surface-container": "#ebeef0",
+                    "on-primary-fixed-variant": "#001ede",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "tertiary-fixed": "#c9e7f7",
+                    "secondary": "#006a6a",
+                    "on-secondary-fixed": "#002020",
+                    "on-tertiary-fixed": "#001f2a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(247, 250, 252, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-[#f7fafc]/80 dark:bg-slate-900/80 backdrop-blur-xl docked full-width top-0 sticky z-50 no-border shadow-none bg-surface-container-low">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high">
+<img alt="Employee Profile Avatar" class="w-full h-full object-cover" data-alt="Professional headshot of a smiling male executive in a clean studio setting with soft neutral lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnP6IvBcMTg8S6bq82YY56NDsopexaNp47vGb8hqhLDlfkthSSWOfvJMnQeRmKiL-XpVVujPH_9YTwZQqj4AkLe2hnbKVOY_ziboOMBR1YEFpydhsakelNyyFM1pEjcM_Wl76C1QSwzjJCXXCv8npWZdZMHZzPS3L_HmKuSD0FlPvvXPXY-WG-My8TlMYvvtjwtzKZDMocFHEL1v9wEPcAhTajCmlyV6g8egQpU6Jb_lHLyafyUKStLw1--tuGIZhrl98GHMVPv0Vq"/>
+</div>
+<h1 class="text-[#3E51FF] font-extrabold tracking-tighter font-['Manrope'] font-bold text-2xl tracking-tight">The Curator</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#3E51FF] font-semibold text-sm" href="#">Inicio</a>
+<a class="text-slate-500 hover:bg-slate-100 transition-colors px-3 py-1 rounded-xl text-sm" href="#">Formación</a>
+<a class="text-slate-500 hover:bg-slate-100 transition-colors px-3 py-1 rounded-xl text-sm" href="#">Perfil</a>
+</nav>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl hover:bg-slate-100 transition-colors text-slate-500 scale-95 active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-8 pb-32">
+<!-- Hero/Stats Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-10">
+<div class="max-w-2xl">
+<h2 class="font-headline font-extrabold text-5xl tracking-tighter text-on-surface mb-4">Gestión de Talento</h2>
+<p class="text-on-surface-variant text-lg max-w-md leading-relaxed">
+                        Bienvenido al panel de administración. Aquí puedes orquestar las rutas de aprendizaje y medir el impacto del conocimiento.
+                    </p>
+</div>
+<div class="flex gap-4">
+<button class="bg-surface-container-high text-on-surface-variant px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-surface-variant transition-all scale-95 active:scale-90">
+<span class="material-symbols-outlined text-[20px]" data-icon="upload_file">upload_file</span>
+                        Añadir SCORM
+                    </button>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-3 rounded-full font-bold flex items-center gap-2 shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+                        Crear curso
+                    </button>
+</div>
+</div>
+<!-- Bento Grid Stats -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-8 flex flex-col justify-between min-h-[240px]">
+<div class="flex justify-between items-start">
+<span class="label-md uppercase tracking-widest text-on-surface-variant font-bold">Completitud Global</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1 rounded-full text-xs font-bold font-label">ACTIVO</span>
+</div>
+<div class="mt-4">
+<div class="text-6xl font-headline font-extrabold text-primary tracking-tighter">84.2%</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full mt-6 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 84.2%"></div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col justify-between">
+<span class="label-md uppercase tracking-widest text-on-surface-variant font-bold">Usuarios Hoy</span>
+<div>
+<div class="text-4xl font-headline font-bold text-on-surface">1,284</div>
+<p class="text-sm text-on-surface-variant mt-2">+12% vs ayer</p>
+</div>
+</div>
+<div class="bg-tertiary-container rounded-xl p-8 flex flex-col justify-between text-on-tertiary-container">
+<span class="label-md uppercase tracking-widest font-bold opacity-80">Horas Lectivas</span>
+<div>
+<div class="text-4xl font-headline font-bold">452h</div>
+<p class="text-sm mt-2 opacity-80">Este mes</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Course Management Grid -->
+<section class="mt-16">
+<div class="flex items-center justify-between mb-8">
+<h3 class="font-headline font-bold text-2xl">Cursos Recientes</h3>
+<div class="flex gap-2">
+<button class="p-2 rounded-xl bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</button>
+<button class="p-2 rounded-xl text-outline hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="list">list</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Course Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all hover:shadow-2xl hover:shadow-black/5 flex flex-col">
+<div class="h-48 overflow-hidden relative">
+<img alt="Coding workspace" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Modern workspace with high-end laptop, mechanical keyboard, and a cup of coffee on a clean white desk with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe-AyLSEZlX7OIbIL4hmDGecwITKoN6t7AXwWM9anGCkQfNBmOnQS6FP5mWkms6D9HTXSoA4tdxKV1Lli-r2ZQzkYNDzhT8QJp-vLPJjTuuSwvTkn9xCxM7Ie7ueNxs6_6bRbsSAXidYJUY8hqE0pTedfiC_IVH4ixTcw20a-Gc6S34oS5ySi-wGS27xRI6M2vWHtGF12ySfxgxZfcA_c_z92LLqajulsE0nCNjKgS_MkbZfIl-iBvA1y2VxQ1wONHyrlUKISzsd4V"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase">Tecnología</span>
+</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-headline font-bold text-xl mb-2 text-on-surface">Arquitectura de Microservicios</h4>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Fundamentos avanzados para la escalabilidad de sistemas empresariales en la nube.</p>
+<div class="mt-auto pt-6 flex items-center justify-between">
+<div class="flex -space-x-2">
+<img alt="Avatar" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="Close up portrait of a professional woman with a soft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFi-669Sdccut5mwKuKhAoE7EX6mUdqN-HFEcsE01t7yo_87uBOIrSW-3pMvLRG1PwwIstWCaTrv1JwjOUAyJsJtqsALZkhDBj9Lped8cAj6wQAwtDq2RiqCPRFGZJWytKVWJpGtsW4SnLaC2syhQDP62yNABG2IWV7xKW66kcCx6C3UOE0ACYmtBqTRexiSQwJyOlGwYwx0KTGMJ1FrXXVb_ju4CviJaN0IrgtE2Ryjv4ZmQzVTYaRKwFK-3U5Fg2xh7KFRLCVR3y"/>
+<img alt="Avatar" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="Close up portrait of a young man smiling with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAVisDRajNJ60gCmArbc8FJZOgyR-O-7gDZNGwxzowg-Ya04PeDF0L761rAy4LJalXnFOaUet7tvfPfoc-4Oh3WkD2dQLpXDp7ElJ9NLwInZXKkpKCGMfmnOFJhzaRaXsNAay_TUlinbe4lXmMsFUdNu8c-JLeflchKEBd2IhmLNJrNPRvsfy1mJZv5FdtMg6DzSktr-f6YJOUbe6jgkb7S5u0eAbCplJikFrwO2zoTwODigI1SPF-Pm5TgzRDCBgw75CmDmi75ae6"/>
+<div class="w-8 h-8 rounded-full bg-surface-container-high border-2 border-surface-container-lowest flex items-center justify-center text-[10px] font-bold">+12</div>
+</div>
+<div class="text-right">
+<span class="block text-[10px] font-bold uppercase text-outline tracking-wider">Completitud</span>
+<span class="font-headline font-bold text-primary">92%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden transition-all hover:shadow-2xl hover:shadow-black/5 flex flex-col">
+<div class="h-48 overflow-hidden relative">
+<img alt="Leadership workshop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A professional collaborative environment with people working around a large wooden table in a bright modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOhhNXQ63aRdND2wYrHfEiErWtDe9bWp9GQG3Rx24yBBPl6S3yEb5h-royHhyPxZlrJhV-U9ab4fJvbE02NK_s48o7y_7wIN8GUbGUr9LPgEz1TEHbumetp9XjH65a56dvzaOeKVDj4YuQcS79rh1yTbtZ9RYCRnFgvG97kN5Gnjp0ymGfO9PDJZ4kSrBSBpU6e3eUf4zPa3Zhnb69YIECtVZP1TWosDOAGBHpJmRpV_J3JOd-bPOM7ckVfoMvyob3RMrlGLjQvdhh"/>
+<div class="absolute top-4 left-4">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase">Liderazgo</span>
+</div>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<h4 class="font-headline font-bold text-xl mb-2 text-on-surface">Gestión de Equipos Remotos</h4>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Estrategias de comunicación y cultura para entornos de trabajo distribuidos.</p>
+<div class="mt-auto pt-6 flex items-center justify-between">
+<div class="flex -space-x-2">
+<img alt="Avatar" class="w-8 h-8 rounded-full border-2 border-surface-container-lowest" data-alt="Man in business casual attire with natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5yyUTblInrY4x07ACpUJ-mnNfOmlvpTqX6VSX1Ug_a9CbHA5KPxFfiRNSDKH3kFaM7e5KwIAGk99XOU0GetzgoK1CdU8YSWCwoUaOp9_fEfo7TgJf4nA-0a1v3-06DcKxImF02Lmd1blLJLzI1GbKpSHRzRsgGdMcAwrsvzQoPDZMzOJg4KtEoWJE71PmUaHTskbyAv2lKjMcpMJeaFWy0rMYxf7ab1jNUkzrgXVNExAiScLafRIkOKwvNJjz6Mg2DjOXyeMEuwmf"/>
+<div class="w-8 h-8 rounded-full bg-surface-container-high border-2 border-surface-container-lowest flex items-center justify-center text-[10px] font-bold">+45</div>
+</div>
+<div class="text-right">
+<span class="block text-[10px] font-bold uppercase text-outline tracking-wider">Completitud</span>
+<span class="font-headline font-bold text-primary">68%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Course Card 3 (Draft State) -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden flex flex-col border border-dashed border-outline-variant/30">
+<div class="h-48 bg-surface-container-high/50 flex items-center justify-center">
+<span class="material-symbols-outlined text-outline text-5xl opacity-20" data-icon="image">image</span>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex items-center gap-2 mb-2">
+<h4 class="font-headline font-bold text-xl text-on-surface">Diseño de Interfaz UX/UI</h4>
+<span class="text-[10px] bg-surface-container-highest px-2 py-0.5 rounded text-outline font-bold">BORRADOR</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Curso en proceso de creación. Pendiente de carga de activos finales.</p>
+<div class="mt-auto pt-6">
+<button class="w-full py-2 rounded-xl bg-surface-container-lowest text-primary font-bold text-sm hover:bg-primary-container hover:text-on-primary-container transition-all">Continuar editando</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 backdrop-blur-lg shadow-[0_-12px_40px_rgba(24,28,30,0.06)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center bg-[#f1f4f6] text-[#3E51FF] rounded-xl px-6 py-2 transition-all scale-105 duration-300 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 py-2 hover:text-[#3E51FF] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase mt-1">Formación</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 py-2 hover:text-[#3E51FF] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Inter'] text-[11px] font-semibold tracking-wide uppercase mt-1">Perfil</span>
+</a>
+</nav>
+</body></html>

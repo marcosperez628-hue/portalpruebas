@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Activos | The Curator Workspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-surface": "#2d3133",
+                      "primary": "#1b31e7",
+                      "outline-variant": "#c5c5d9",
+                      "on-background": "#181c1e",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-container": "#006e6e",
+                      "error": "#ba1a1a",
+                      "surface-dim": "#d7dadc",
+                      "on-tertiary-container": "#cfeefe",
+                      "secondary": "#006a6a",
+                      "surface-tint": "#3044f4",
+                      "surface-variant": "#e0e3e5",
+                      "background": "#f7fafc",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#181c1e",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-tertiary-fixed-variant": "#2e4b57",
+                      "tertiary-fixed-dim": "#adcbda",
+                      "outline": "#757688",
+                      "surface-container-high": "#e5e9eb",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#c9e7f7",
+                      "tertiary-container": "#506d7b",
+                      "tertiary": "#385562",
+                      "on-primary-container": "#e8e8ff",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-low": "#f1f4f6",
+                      "on-secondary-fixed-variant": "#004f4f",
+                      "on-secondary-fixed": "#002020",
+                      "primary-container": "#3e51ff",
+                      "surface": "#f7fafc",
+                      "inverse-on-surface": "#eef1f3",
+                      "on-tertiary-fixed": "#001f2a",
+                      "on-error": "#ffffff",
+                      "primary-fixed": "#dfe0ff",
+                      "surface-container": "#ebeef0",
+                      "secondary-fixed": "#93f2f2",
+                      "on-primary-fixed": "#000865",
+                      "surface-bright": "#f7fafc",
+                      "inverse-primary": "#bdc2ff",
+                      "secondary-fixed-dim": "#76d6d5",
+                      "secondary-container": "#90efef",
+                      "on-surface-variant": "#444556",
+                      "on-primary-fixed-variant": "#001ede",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-40 w-full bg-slate-50/80 backdrop-blur-xl shadow-sm shadow-slate-200/50 flex justify-between items-center px-6 py-4 max-w-screen-2xl mx-auto left-0 right-0">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-indigo-600 hover:bg-slate-200/50 transition-colors p-2 rounded-full active:scale-95">menu</button>
+<h1 class="text-xl font-black text-indigo-600 tracking-tighter font-headline">The Curator Workspace</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex space-x-8 items-center">
+<span class="text-slate-500 font-medium cursor-pointer hover:text-indigo-500 transition-colors">Dashboard</span>
+<span class="text-slate-500 font-medium cursor-pointer hover:text-indigo-500 transition-colors">Expenses</span>
+<span class="text-slate-500 font-medium cursor-pointer hover:text-indigo-500 transition-colors">Benefits</span>
+<span class="text-indigo-600 font-bold tracking-tight">Assets</span>
+<span class="text-slate-500 font-medium cursor-pointer hover:text-indigo-500 transition-colors">Help Desk</span>
+</nav>
+<div class="w-10 h-10 rounded-full bg-primary-fixed overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a man in his 30s with short hair and a friendly expression in a modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBjrvjAowAylN12SaOCIlyvBP6Bfm61SMzIlNPGVjw5h4rePfcAcq_1fAxkT1h9650V2pGd4xf6GLMHFKH9BaV-qG3NL1Cun41cc4apasf1AJhG29DQxDg6aGAFfkLUYYpndEusvaoRclZRhToT_whUBMhhS7pxTozArunkDwotPA0Om6RTKHUo7lrk0-Gtq1wXpldO-XZJwSak5H5N_OOoKVHloOEMAz2OEVGFQdM035I58h_59e39-wuQ2jtZxqed3H0vmd3Y2gu"/>
+</div>
+</div>
+</header>
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="fixed left-0 top-0 h-full z-50 w-72 bg-slate-50 flex flex-col p-6 space-y-2 hidden lg:flex border-r border-slate-100">
+<div class="mb-10 flex items-center space-x-3 px-2">
+<span class="material-symbols-outlined text-indigo-600 text-3xl" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<div>
+<p class="font-headline font-bold text-slate-800 leading-none">Alex Rivera</p>
+<p class="text-xs text-slate-500 mt-1">Product Curator</p>
+</div>
+</div>
+<nav class="flex flex-col space-y-2">
+<a class="flex items-center space-x-3 p-3 text-slate-500 hover:bg-slate-100 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center space-x-3 p-3 text-slate-500 hover:bg-slate-100 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-semibold">Expenses</span>
+</a>
+<a class="flex items-center space-x-3 p-3 text-slate-500 hover:bg-slate-100 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">card_giftcard</span>
+<span class="font-semibold">Benefits</span>
+</a>
+<a class="flex items-center space-x-3 p-3 bg-indigo-50 text-indigo-700 rounded-lg border-l-4 border-indigo-600 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<span class="font-semibold">Assets</span>
+</a>
+<a class="flex items-center space-x-3 p-3 text-slate-500 hover:bg-slate-100 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="font-semibold">Help Desk</span>
+</a>
+</nav>
+<div class="mt-auto p-4 bg-indigo-600 rounded-xl text-white">
+<p class="text-sm font-bold">¿Necesitas un nuevo equipo?</p>
+<p class="text-xs opacity-80 mt-1">Consulta nuestra política de renovación de hardware.</p>
+<button class="mt-3 w-full py-2 bg-white text-indigo-600 rounded-lg text-xs font-bold hover:bg-indigo-50 transition-colors">Solicitar</button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-72 pt-24 pb-32 px-6 md:px-10 max-w-6xl mx-auto min-h-screen">
+<header class="mb-12">
+<h2 class="text-4xl font-headline font-extrabold tracking-tight text-on-surface mb-2">Mis Activos</h2>
+<p class="text-on-surface-variant max-w-2xl">Gestiona y revisa el equipamiento tecnológico asignado a tu puesto. Asegúrate de que los números de serie coincidan con tus dispositivos físicos.</p>
+</header>
+<!-- Stats Overview (Editorial Style) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<div class="bg-surface-container-lowest p-6 rounded-xl border-l-4 border-primary">
+<p class="text-label-md uppercase tracking-widest text-on-surface-variant text-xs mb-1">Total Activos</p>
+<p class="text-3xl font-headline font-bold">03</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl border-l-4 border-secondary">
+<p class="text-label-md uppercase tracking-widest text-on-surface-variant text-xs mb-1">Próxima Renovación</p>
+<p class="text-3xl font-headline font-bold text-secondary">2025</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl border-l-4 border-tertiary">
+<p class="text-label-md uppercase tracking-widest text-on-surface-variant text-xs mb-1">Estado General</p>
+<p class="text-3xl font-headline font-bold text-tertiary">Excelente</p>
+</div>
+</div>
+<!-- Assets Grid (Asymmetric Editorial Layout) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Primary Asset: Laptop -->
+<div class="md:col-span-8 group">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest transition-all hover:shadow-lg hover:shadow-indigo-100">
+<div class="aspect-[16/9] w-full overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="sleek modern silver laptop open on a minimal clean desk with soft natural window light and shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpITTaLsZFhfNgoNBwCrjK7dgTi6lnbDWXIiY5YKGwSxZ3EOrIrxZ8etB3ndN1mXXXvGjO03i1tEzuMR7cg43YU9-M1cnJwFvCBuBa5tnVfRF8eu70FIj8IbFGf_QBeXkiBwrBSMu_XwWEzotyrLHUCzgcByUzfBcf-1KDOnKGUKnQKi6wYalp7SkFc2EbRVwkIJxsWaBd141DB93768dwHtj0JZ-DOm7H0ONjFSasaVOsmEldlUiVfsTD45TVIYHQxFgZRjuzeu1e"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold uppercase tracking-widest rounded-full">En Uso</span>
+<h3 class="text-2xl font-headline font-extrabold mt-3">MacBook Pro 16" M2 Max</h3>
+</div>
+<span class="material-symbols-outlined text-slate-300 text-4xl">laptop_mac</span>
+</div>
+<div class="grid grid-cols-2 gap-8 mb-8">
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-1">Número de Serie</p>
+<p class="font-mono text-sm font-semibold">C02FX5G8MD6R</p>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mb-1">Fecha de Entrega</p>
+<p class="text-sm font-semibold">14 de Mayo, 2023</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-3 border-t border-slate-50 pt-6">
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-xl font-bold hover:shadow-md transition-all active:scale-95">
+<span class="material-symbols-outlined text-sm">report_problem</span>
+                                Reportar Incidencia
+                            </button>
+<button class="flex-none flex items-center justify-center w-12 h-12 bg-surface-container-high text-on-surface-variant rounded-xl hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Assets Side Column -->
+<div class="md:col-span-4 flex flex-col gap-8">
+<!-- Mobile Device Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl transition-all hover:shadow-md">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">smartphone</span>
+</div>
+<div>
+<h4 class="font-headline font-bold">iPhone 14 Pro</h4>
+<p class="text-xs text-on-surface-variant">Smartphone Corporativo</p>
+</div>
+</div>
+<div class="space-y-4 mb-6">
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Serie</p>
+<p class="text-sm font-mono">G6TFXL70P6L0</p>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Entrega</p>
+<p class="text-sm">22 Jun 2023</p>
+</div>
+</div>
+<button class="w-full py-2 bg-surface-container-low text-primary text-xs font-bold rounded-lg border border-transparent hover:border-primary/20 transition-all">
+                        Reportar Problema
+                    </button>
+</div>
+<!-- Peripherals Card -->
+<div class="bg-surface-container-lowest p-6 rounded-xl transition-all hover:shadow-md border-t-2 border-indigo-100">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">desktop_windows</span>
+</div>
+<div>
+<h4 class="font-headline font-bold">Dell UltraSharp 32"</h4>
+<p class="text-xs text-on-surface-variant">Monitor 4K</p>
+</div>
+</div>
+<div class="space-y-4 mb-6">
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Serie</p>
+<p class="text-sm font-mono">CN-0X53G-74445</p>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Entrega</p>
+<p class="text-sm">15 May 2023</p>
+</div>
+</div>
+<button class="w-full py-2 bg-surface-container-low text-primary text-xs font-bold rounded-lg border border-transparent hover:border-primary/20 transition-all">
+                        Reportar Problema
+                    </button>
+</div>
+</div>
+</div>
+<!-- Support Section (Glassmorphism) -->
+<section class="mt-12 glass-card border border-white/50 p-8 rounded-3xl flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 rounded-full bg-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-200">
+<span class="material-symbols-outlined text-white text-3xl">support_agent</span>
+</div>
+<div>
+<h3 class="text-xl font-headline font-bold text-slate-800">¿Tienes dudas con tu equipo?</h3>
+<p class="text-on-surface-variant text-sm">Nuestro equipo de soporte IT está disponible de 9:00 a 18:00 para ayudarte.</p>
+</div>
+</div>
+<div class="flex gap-4 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-8 py-3 bg-white text-indigo-600 border border-indigo-100 rounded-xl font-bold hover:bg-indigo-50 transition-colors">Chat Soporte</button>
+<button class="flex-1 md:flex-none px-8 py-3 bg-indigo-600 text-white rounded-xl font-bold shadow-lg shadow-indigo-200 hover:shadow-indigo-300 transition-all">Nueva Consulta</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 backdrop-blur-2xl shadow-[0_-8px_30px_rgb(0,0,0,0.04)] rounded-t-3xl">
+<div class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-indigo-500 transition-all active:scale-90">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-indigo-500 transition-all active:scale-90">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Expenses</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-indigo-500 transition-all active:scale-90">
+<span class="material-symbols-outlined">redeem</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Benefits</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-indigo-50 text-indigo-700 rounded-2xl px-5 py-2 transition-all active:scale-90">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">devices</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Assets</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 hover:text-indigo-500 transition-all active:scale-90">
+<span class="material-symbols-outlined">help_center</span>
+<span class="text-[10px] font-inter font-medium uppercase tracking-widest mt-1">Help</span>
+</div>
+</nav>
+</body></html>

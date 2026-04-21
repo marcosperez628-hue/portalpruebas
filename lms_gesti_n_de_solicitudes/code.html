@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "background": "#f7fafc",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "inverse-surface": "#2d3133",
+                    "on-background": "#181c1e",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "tertiary": "#385562",
+                    "primary-fixed": "#dfe0ff",
+                    "outline": "#757688",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "primary-container": "#3e51ff",
+                    "surface-container-high": "#e5e9eb",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "secondary-fixed": "#93f2f2",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f7fafc",
+                    "surface-variant": "#e0e3e5",
+                    "tertiary-container": "#506d7b",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-secondary-container": "#006e6e",
+                    "primary": "#1b31e7",
+                    "inverse-primary": "#bdc2ff",
+                    "outline-variant": "#c5c5d9",
+                    "on-surface": "#181c1e",
+                    "on-error": "#ffffff",
+                    "surface": "#f7fafc",
+                    "surface-tint": "#3044f4",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-primary-fixed-variant": "#001ede",
+                    "on-primary": "#ffffff",
+                    "secondary": "#006a6a",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "on-primary-fixed": "#000865",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#ebeef0",
+                    "inverse-on-surface": "#eef1f3",
+                    "on-secondary-fixed": "#002020",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-primary-container": "#e8e8ff",
+                    "secondary-container": "#90efef",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f1f4f6",
+                    "tertiary-fixed": "#c9e7f7",
+                    "surface-dim": "#d7dadc",
+                    "on-surface-variant": "#444556"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-pill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f7fafc]/80 backdrop-blur-xl flex items-center justify-between px-6 py-4 shadow-[0_12px_40px_rgba(24,28,30,0.06)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-container flex items-center justify-center text-on-primary">
+<img alt="Employee Profile" class="w-full h-full object-cover" data-alt="professional portrait of a man with short hair and glasses, clean corporate aesthetic, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6OjMXiqVyN2KVOOiKMIJm7OiPGEXxo6QMVEMS-TWfrBBsUvgX7urapMRoOQttWbaXVNPYRSGwneW7N1oJNKZtdK-8aGeLX9_LAv0tWzv9EMfX6jPnho5ChRmc-IDPR2s2x36EOQgOYMRXU6enJ4HYPREldGDNjCsXYzU2zeztFZCocGD_7bE4Gx_4j_OVMx_9WTK5R3if1aqxdqqg5bIrAbqfPltjsC1ug7KiG4xP8jxHu8cvD6cn__IoZw1AwJ5TBQurI6Vr80Q3"/>
+</div>
+<h1 class="font-headline font-extrabold tracking-tighter text-2xl text-on-background ml-2">Solicitudes de Formación</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-6 space-y-8 max-w-lg mx-auto">
+<!-- Budget Summary Card -->
+<section class="bg-surface-container-lowest rounded-xl p-6 shadow-sm border border-outline-variant/20">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h2 class="font-label text-xs uppercase tracking-widest font-bold text-on-surface-variant opacity-70">Presupuesto Anual</h2>
+<p class="font-headline text-3xl font-extrabold text-on-surface mt-1">12.450 €</p>
+</div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Disponible</span>
+</div>
+<div class="space-y-3">
+<div class="flex justify-between text-sm font-medium">
+<span class="text-on-surface-variant">Utilizado (64%)</span>
+<span class="text-on-surface">8.000 €</span>
+</div>
+<div class="h-3 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full w-[64%]"></div>
+</div>
+<p class="text-xs text-on-surface-variant/80 italic">Actualizado hace 2 horas</p>
+</div>
+</section>
+<!-- Filters -->
+<section class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
+<button class="whitespace-nowrap px-4 py-2 bg-primary-container text-on-primary rounded-full text-sm font-bold shadow-md shadow-primary/20">Pendiente</button>
+<button class="whitespace-nowrap px-4 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high rounded-full text-sm font-medium transition-colors">Aprobado</button>
+<button class="whitespace-nowrap px-4 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high rounded-full text-sm font-medium transition-colors">Denegado</button>
+</section>
+<!-- Request List -->
+<section class="space-y-4">
+<div class="flex justify-between items-center px-1">
+<h3 class="font-headline font-bold text-lg text-on-surface">Peticiones Pendientes</h3>
+<span class="text-sm font-medium text-primary bg-primary-fixed px-2 py-0.5 rounded-lg">3 nuevas</span>
+</div>
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 space-y-4 shadow-sm border border-outline-variant/10 transition-all hover:translate-y-[-2px] hover:shadow-md">
+<div class="flex items-center gap-4">
+<img alt="Maria García" class="w-12 h-12 rounded-full bg-surface-container" data-alt="portrait of a professional woman with brown hair, smiling, high-end corporate style, soft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5AdjyNgfd4jB6_R6MyYr8AdcqOWfMS2ua31X3F5Wjtn1Pz2iN2Y9Nv6IARskZ6OF-gDjQBUjXPAHSz7nG3chRgEbKzUVXdK_ob8pP395JDYASXrFvxm_VMyt4M3A1PvXxDqp5NtiMUtJS2mK5z-TZ8oVWWXOaAqfKf-LdKn0wp0DJLezVqf3z_b7rLdevCqUsUj5n1bDWILEBvrOw6I2a-hFsTpiiZsxWmAKWv4KsmelE9dcxwH_tAcdB3nJp-Y_8yaDTvB7Nq-Iv"/>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface leading-tight">Maria García</h4>
+<p class="text-xs text-on-surface-variant font-medium">Senior Product Designer</p>
+</div>
+<div class="text-right">
+<p class="text-[10px] uppercase font-bold text-primary tracking-tighter">12 Oct</p>
+</div>
+</div>
+<div>
+<p class="text-xs uppercase font-bold text-on-surface-variant/60 tracking-widest mb-1">Curso Solicitado</p>
+<p class="font-headline font-bold text-on-surface">Advanced UI Patterns &amp; Systems</p>
+<p class="text-sm font-medium text-on-surface-variant mt-1">450,00 €</p>
+</div>
+<div class="flex gap-3 pt-2">
+<button class="flex-1 bg-surface-container-high text-on-surface-variant py-3 rounded-xl font-bold text-sm active:scale-95 transition-all">Rechazar</button>
+<button class="flex-1 bg-primary-container text-on-primary py-3 rounded-xl font-bold text-sm shadow-lg shadow-primary/20 active:scale-95 transition-all">Aprobar</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 space-y-4 shadow-sm border border-outline-variant/10 transition-all hover:translate-y-[-2px] hover:shadow-md">
+<div class="flex items-center gap-4">
+<img alt="David Chen" class="w-12 h-12 rounded-full bg-surface-container" data-alt="young professional man with black hair, friendly expression, clean minimalist background, professional look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1omOhxnBDxwsSOGWBFshIbBlHn8x9UHVNekzAX8ZEdVWO5VN7XEBLk-KtVEDSfM3-od1Zqe89bZaoy1k1S1gnmeWrqYIYA3fMvnFpmRA2vE67g9-OHxpBmgzkMPNtOXFXw_jkz25NhKzwC0NsEKbXZsQ71xtMwp1yqak7EuiRmJFz1wdFq2OWoRnWJaw-7zz-GRe7eRlITXTfGsveXzR06tK0D_EXKteUlLLuFb-GlTx5vDOYtQQYNdTw11XVMYZzxX0XhEBTEPPr"/>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface leading-tight">David Chen</h4>
+<p class="text-xs text-on-surface-variant font-medium">Fullstack Developer</p>
+</div>
+<div class="text-right">
+<p class="text-[10px] uppercase font-bold text-primary tracking-tighter">10 Oct</p>
+</div>
+</div>
+<div>
+<p class="text-xs uppercase font-bold text-on-surface-variant/60 tracking-widest mb-1">Curso Solicitado</p>
+<p class="font-headline font-bold text-on-surface">Kubernetes in Production</p>
+<p class="text-sm font-medium text-on-surface-variant mt-1">1.200,00 €</p>
+</div>
+<div class="flex gap-3 pt-2">
+<button class="flex-1 bg-surface-container-high text-on-surface-variant py-3 rounded-xl font-bold text-sm active:scale-95 transition-all">Rechazar</button>
+<button class="flex-1 bg-primary-container text-on-primary py-3 rounded-xl font-bold text-sm shadow-lg shadow-primary/20 active:scale-95 transition-all">Aprobar</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-5 space-y-4 shadow-sm border border-outline-variant/10 transition-all hover:translate-y-[-2px] hover:shadow-md">
+<div class="flex items-center gap-4">
+<img alt="Lucia Ruiz" class="w-12 h-12 rounded-full bg-surface-container" data-alt="professional woman with glasses and blonde hair, studio lighting, corporate profile, soft blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOkkrpAhnaRs3mfZ48QBGTFKHltgPzIRpu-bSpAKhchJ0WExQt_Ghb2kxwSPZIoqfrAG0W2inidk4e1zaSDkDpSF0oO3VEUF_ZeNPWwamnIyLmGEvY6qfApIazeStlvi9S3uOBS0GTUC4Ua_zXT76YDE3QJOlC26Ee7LJgbmMxO0GQQmnKHiijaczgBr-on5L7vIrlP89mCFCKFBEvN7MfPDbpltDUQyuntyQsXGHzAqJyj9IENWsSHWloMgebTmfV79WRZ3JdKyLC"/>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface leading-tight">Lucia Ruiz</h4>
+<p class="text-xs text-on-surface-variant font-medium">HR Specialist</p>
+</div>
+<div class="text-right">
+<p class="text-[10px] uppercase font-bold text-primary tracking-tighter">08 Oct</p>
+</div>
+</div>
+<div>
+<p class="text-xs uppercase font-bold text-on-surface-variant/60 tracking-widest mb-1">Curso Solicitado</p>
+<p class="font-headline font-bold text-on-surface">Legal Tech &amp; Privacy Laws</p>
+<p class="text-sm font-medium text-on-surface-variant mt-1">890,00 €</p>
+</div>
+<div class="flex gap-3 pt-2">
+<button class="flex-1 bg-surface-container-high text-on-surface-variant py-3 rounded-xl font-bold text-sm active:scale-95 transition-all">Rechazar</button>
+<button class="flex-1 bg-primary-container text-on-primary py-3 rounded-xl font-bold text-sm shadow-lg shadow-primary/20 active:scale-95 transition-all">Aprobar</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-[#ffffff]/90 backdrop-blur-2xl flex justify-around items-center px-4 py-3 z-50 shadow-2xl rounded-t-3xl">
+<a class="text-[#506d7b] flex flex-col items-center justify-center gap-1" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold">Learn</span>
+</a>
+<a class="text-[#506d7b] flex flex-col items-center justify-center gap-1" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold">Catalog</span>
+</a>
+<a class="text-[#506d7b] flex flex-col items-center justify-center gap-1" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold">Create</span>
+</a>
+<a class="bg-[#3E51FF] text-white rounded-2xl px-4 py-2 flex flex-col items-center justify-center gap-1" href="#">
+<span class="material-symbols-outlined active-pill">verified</span>
+<span class="font-label text-[10px] uppercase tracking-widest font-bold">Approve</span>
+</a>
+</nav>
+</body></html>

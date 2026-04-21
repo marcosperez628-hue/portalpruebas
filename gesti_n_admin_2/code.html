@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Personal | The Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "surface-container": "#ebeef0",
+                        "surface-container-high": "#e5e9eb",
+                        "surface": "#f7fafc",
+                        "tertiary-container": "#506d7b",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-background": "#181c1e",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#001ede",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "primary": "#1b31e7",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#93f2f2",
+                        "on-primary-fixed": "#000865",
+                        "surface-bright": "#f7fafc",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3044f4",
+                        "on-primary-container": "#e8e8ff",
+                        "secondary-container": "#90efef",
+                        "outline": "#757688",
+                        "tertiary-fixed": "#c9e7f7",
+                        "on-tertiary-container": "#cfeefe",
+                        "inverse-surface": "#2d3133",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#181c1e",
+                        "background": "#f7fafc",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#eef1f3",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary-container": "#006e6e",
+                        "surface-container-low": "#f1f4f6",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "surface-dim": "#d7dadc",
+                        "primary-fixed": "#dfe0ff",
+                        "outline-variant": "#c5c5d9",
+                        "secondary": "#006a6a",
+                        "inverse-primary": "#bdc2ff",
+                        "tertiary": "#385562",
+                        "on-secondary-fixed": "#002020",
+                        "primary-container": "#3e51ff",
+                        "on-surface-variant": "#444556"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex items-center gap-4">
+<span class="text-indigo-700 dark:text-indigo-400 font-manrope font-black tracking-tighter text-2xl">The Curator</span>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-8">
+<a class="text-indigo-600 font-bold font-manrope tracking-tight text-lg" href="#">Personal</a>
+<a class="text-slate-500 font-manrope tracking-tight text-lg hover:bg-slate-200/50 transition-colors px-2 rounded" href="#">Directorio</a>
+<a class="text-slate-500 font-manrope tracking-tight text-lg hover:bg-slate-200/50 transition-colors px-2 rounded" href="#">Docs</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500 cursor-pointer p-2 hover:bg-slate-200/50 rounded-full transition-colors" data-icon="notifications">notifications</span>
+<img alt="Foto de perfil del empleado" class="w-10 h-10 rounded-full object-cover border-2 border-primary/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeVkjJksEHcdK9q2K7VjDc5ECS0cQGaMtfVx7nt_GY1zX43wYj8rCwUoA2bINqcfCcDx9d2yyVK1E3f0ak8pbV1X0-PcWqvp9zzQ7_myiFrHcW7TXX8pV_7NTSPVfZot3zOpXTH3JWM861c2C2ZBMoBOWX92z6VEz0HRgsgb_Fx6oP7MperoK3I9Ls_3oFYqCOVBAP9i-kUBkvdliKXf_MmnFJe5L2Q_t9D2PPQBMK6L92qnJ1Kk6UZRKADH-khWOfNY8aOFiFZcdP"/>
+</div>
+</div>
+</header>
+<div class="flex pt-20">
+<!-- NavigationDrawer Shell -->
+<aside class="hidden lg:flex flex-col h-screen w-72 fixed left-0 top-0 pt-24 pb-8 px-4 bg-slate-50 dark:bg-slate-950 border-r-0 z-40">
+<div class="mb-10 px-4">
+<div class="flex items-center gap-3 mb-2">
+<img alt="Avatar de administrador" class="w-12 h-12 rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHQLT3UUcaanVVmXg_h3ps7sjugJ5Qu4AQJK9WIYUpEcG7fJulu4h38a1GbRj0A9wHooOCu-9Qt9j2jcAqeDJDpdWBoBnOTccJnJ5k72C71O0DaFToM9W8B6wzW-5RToMHtRH6OOLHOyalOfZ2dnN8RwL8EY_NWc7FY0hM6H1uB3LZD0RLFRt2cQ_n1vyfTjYOiF71dFgTcFEkwnJKVxp7nvXjevbdTZAzqvAUjZeu3mKbQU8LnWt3Lc-hoYbL8TocCUAgAJUm020y"/>
+<div>
+<h3 class="font-manrope font-bold text-on-surface">Panel Central</h3>
+<p class="text-xs text-slate-500">Líder de Organización</p>
+</div>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 font-manrope font-semibold hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Tablero</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-indigo-700 dark:text-indigo-400 bg-white dark:bg-slate-900 border-l-4 border-indigo-600 font-manrope font-semibold transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+<span>Personal</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 font-manrope font-semibold hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span>Nómina</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 font-manrope font-semibold hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="upload_file">upload_file</span>
+<span>Carga Masiva</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 font-manrope font-semibold hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="settings_suggest">settings_suggest</span>
+<span>Configuración</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 ml-0 lg:ml-72 p-6 md:p-10 bg-surface">
+<!-- Header Section -->
+<div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h1 class="font-headline font-extrabold text-4xl md:text-5xl tracking-tighter text-on-background mb-3">Gestión de Personal</h1>
+<p class="text-on-surface-variant text-lg max-w-2xl">Escala tu organización con precisión. Orquesta acciones masivas, automatiza sincronizaciones y define jerarquías de roles desde un único espacio de trabajo curado.</p>
+</div>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 px-6 py-3 bg-primary-container text-on-primary-container rounded-xl font-bold shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="upload_file">upload_file</span>
+<span>Subir Excel Masivo</span>
+</button>
+<button class="flex items-center gap-2 px-6 py-3 bg-secondary-container text-on-secondary-container rounded-xl font-bold hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="mail_lock">mail_lock</span>
+<span>Configurar Email Automático</span>
+</button>
+</div>
+</div>
+<!-- Bento Grid Content -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Recent Activity (Asymmetric Left) -->
+<div class="lg:col-span-4 flex flex-col gap-8">
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline font-bold text-xl">Actividad Reciente</h2>
+<span class="material-symbols-outlined text-slate-400" data-icon="history">history</span>
+</div>
+<div class="space-y-6">
+<div class="flex gap-4 p-4 rounded-xl bg-surface-container-low border-l-4 border-secondary transition-all hover:translate-x-1">
+<div class="bg-secondary/10 p-2 rounded-lg h-fit">
+<span class="material-symbols-outlined text-secondary" data-icon="sync">sync</span>
+</div>
+<div>
+<p class="font-bold text-sm">Sincronización de Email Completada</p>
+<p class="text-xs text-on-surface-variant mt-1">5 nuevos empleados añadidos mediante sincronización Office365</p>
+<p class="text-[10px] uppercase tracking-widest text-slate-400 mt-2 font-bold">Hace 14 min</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 rounded-xl bg-surface-container-low transition-all hover:translate-x-1">
+<div class="bg-primary/10 p-2 rounded-lg h-fit">
+<span class="material-symbols-outlined text-primary" data-icon="file_open">file_open</span>
+</div>
+<div>
+<p class="font-bold text-sm">Carga Masiva Procesada</p>
+<p class="text-xs text-on-surface-variant mt-1">Datos_Personal_Q3.xlsx mapeado con éxito</p>
+<p class="text-[10px] uppercase tracking-widest text-slate-400 mt-2 font-bold">Hace 2 horas</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 rounded-xl bg-surface-container-low transition-all hover:translate-x-1">
+<div class="bg-error/10 p-2 rounded-lg h-fit">
+<span class="material-symbols-outlined text-error" data-icon="warning">warning</span>
+</div>
+<div>
+<p class="font-bold text-sm">Alerta de Automatización</p>
+<p class="text-xs text-on-surface-variant mt-1">3 disparadores de email fallaron por dominios inválidos</p>
+<p class="text-[10px] uppercase tracking-widest text-slate-400 mt-2 font-bold">Hace 5 horas</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-3 text-primary font-bold text-sm hover:bg-primary/5 rounded-xl transition-colors">Ver todos los registros de auditoría</button>
+</div>
+<!-- Quick Insight Card -->
+<div class="bg-primary-container relative overflow-hidden rounded-xl p-8 text-on-primary-container min-h-[200px] flex flex-col justify-end">
+<div class="absolute top-0 right-0 w-48 h-48 bg-white/10 rounded-full -mr-16 -mt-16 blur-2xl"></div>
+<div class="relative z-10">
+<p class="font-headline font-bold text-3xl mb-1">124</p>
+<p class="text-sm font-medium opacity-80 uppercase tracking-widest">Permisos Activos</p>
+<div class="mt-4 flex -space-x-2">
+<img alt="Retrato profesional de una mujer de negocios" class="w-8 h-8 rounded-full border-2 border-primary-container bg-slate-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUmV2HJJfldgiknJ0KU5TVBF4eXNdqawNNkmyr2KOICxFiivKvGDU5qy6xylh23z9sngMfU3gYcj3jS62Q28ljk7tUw2xJdrxSwBcJEyGNpenaOyH8dShANG8mx4RYi_abSdUGX2UjsM7h8dOMfH2MHxstV3jIEmxtQXuR5uuxvPhVxaoJfX3Bsr2MhlK6j4GwZk4NGm7qga8-aPdh_m5rl5NyKzzVyFt0OtWKppxq115OprC7adcWYpj1iUsS6o1Vd0UoJjdzG2i3"/>
+<img alt="Retrato profesional de un hombre en un estudio creativo" class="w-8 h-8 rounded-full border-2 border-primary-container bg-slate-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3DzKtfkLCJCe9fLaOkN6Kh-DoEi8nJwN_1_rEwmzFPG99cB72p8BzZEw3AkWpAW2NPPL0Pmjp1qDYK0NZu-iwZ_DHW_B4qaiB3_sJ_GQizVBJktooN7htwSKwI1TyUoIEg0xF_Z-wS-_DF6ha9xCp-vCsu6W3JSpwP4WLjGBDQUyk_8bB3LaSr2TCXmPEGdAIhI-sbDxEdMMVlV1PoDZHzfyv_Gh55gk9gbqYCzxjHHgpLtDQarhjceaKgASOx0Z5prgc6gGSVHCs"/>
+<img alt="Retrato profesional de un miembro diverso del equipo" class="w-8 h-8 rounded-full border-2 border-primary-container bg-slate-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmaN1JUogyXfOwS_rpnHMSCAyI5M0Ns2ETbla1olPqUUrbfxRvxmOL2R7BJWhKqH0ObzTUZ0kIQuwcp3A_oDHmEBE4Pgaq-y5N_DX4XA6oYa-8kRrKBM8DnQ9eq8QUT_I6fwd2PCfTwjlvay56EMj-r34h51DKbrNw4GjZDFDsmnZmgLGWtp99oIs0lw762Ilet7Ienb_E8winvLTpIYMJZA3gSwV0AisgcvGVj7k1_30K89CI_Vay6Bhvjr6VE9_i3h_LLF9bd4lC"/>
+<div class="w-8 h-8 rounded-full border-2 border-primary-container bg-indigo-400 flex items-center justify-center text-[10px] font-bold">+12</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Role Management Table (Large Column) -->
+<div class="lg:col-span-8">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col h-full">
+<div class="p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<h2 class="font-headline font-bold text-xl">Gestión de Roles</h2>
+<div class="flex items-center gap-3 bg-surface-container-low px-4 py-2 rounded-xl">
+<span class="material-symbols-outlined text-slate-400 text-xl" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-medium w-full md:w-64" placeholder="Buscar roles o permisos..." type="text"/>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low">
+<tr>
+<th class="px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-on-surface-variant">Nombre del Rol</th>
+<th class="px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-on-surface-variant">Acceso Principal</th>
+<th class="px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-on-surface-variant text-center">Estado</th>
+<th class="px-8 py-4 text-[11px] font-bold uppercase tracking-[0.2em] text-on-surface-variant text-right">Acción</th>
+</tr>
+</thead>
+<tbody>
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-2 h-8 bg-indigo-600 rounded-full"></div>
+<div>
+<p class="font-bold text-on-background">Arquitecto de Sistemas</p>
+<p class="text-xs text-on-surface-variant">Control de infraestructura global</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-tertiary-container/10 text-on-tertiary-fixed-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">Lectura/Escritura Total</span>
+<span class="px-3 py-1 bg-tertiary-container/10 text-on-tertiary-fixed-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">API Dev</span>
+</div>
+</td>
+<td class="px-8 py-5 text-center">
+<span class="inline-block px-3 py-1 bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-extrabold rounded-full uppercase tracking-widest">Activo</span>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors" data-icon="settings">settings</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-2 h-8 bg-teal-500 rounded-full"></div>
+<div>
+<p class="font-bold text-on-background">Líder de Cumplimiento</p>
+<p class="text-xs text-on-surface-variant">Gestión de políticas y auditorías</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-tertiary-container/10 text-on-tertiary-fixed-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">Acceso de Auditoría</span>
+</div>
+</td>
+<td class="px-8 py-5 text-center">
+<span class="inline-block px-3 py-1 bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-extrabold rounded-full uppercase tracking-widest">Activo</span>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors" data-icon="settings">settings</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-2 h-8 bg-slate-300 rounded-full"></div>
+<div>
+<p class="font-bold text-on-background">Invitado de Incorporación</p>
+<p class="text-xs text-on-surface-variant">Acceso limitado de 30 días</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-tertiary-container/10 text-on-tertiary-fixed-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">Sólo Lectura</span>
+</div>
+</td>
+<td class="px-8 py-5 text-center">
+<span class="inline-block px-3 py-1 bg-surface-container-high text-slate-500 text-[10px] font-extrabold rounded-full uppercase tracking-widest">Pendiente</span>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors" data-icon="settings">settings</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-2 h-8 bg-indigo-600 rounded-full"></div>
+<div>
+<p class="font-bold text-on-background">Administrador de RR.HH.</p>
+<p class="text-xs text-on-surface-variant">Gestión completa de personal</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-tertiary-container/10 text-on-tertiary-fixed-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">Escritura de Personal</span>
+<span class="px-3 py-1 bg-tertiary-container/10 text-on-tertiary-fixed-variant text-[10px] font-bold rounded-full uppercase tracking-tighter">Sincronizar Datos</span>
+</div>
+</td>
+<td class="px-8 py-5 text-center">
+<span class="inline-block px-3 py-1 bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-extrabold rounded-full uppercase tracking-widest">Activo</span>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors" data-icon="settings">settings</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="mt-auto p-6 bg-surface-container-low flex justify-between items-center">
+<p class="text-xs font-medium text-on-surface-variant">Mostrando 4 de 28 roles</p>
+<div class="flex gap-2">
+<button class="p-2 hover:bg-white rounded-lg transition-colors"><span class="material-symbols-outlined text-sm" data-icon="chevron_left">chevron_left</span></button>
+<button class="p-2 hover:bg-white rounded-lg transition-colors"><span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Email Automation Glass Section -->
+<section class="mt-12 glass-card rounded-xl p-10 border border-white/40 shadow-xl overflow-hidden relative">
+<div class="absolute top-0 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<div class="relative z-10 flex flex-col lg:flex-row items-center gap-12">
+<div class="flex-1">
+<div class="inline-block px-3 py-1 bg-primary/10 text-primary text-[10px] font-black rounded-full uppercase tracking-widest mb-4">Automatización Activa</div>
+<h2 class="font-headline font-extrabold text-3xl tracking-tight mb-4">Ingesta de datos por Email</h2>
+<p class="text-on-surface-variant mb-8 leading-relaxed">Deja de ingresar manualmente los datos de las nuevas contrataciones. Conecta tu bandeja de entrada de RR.HH. o el email del directorio corporativo. Curaremos perfiles de nuevos empleados y secuencias de salida automáticamente mediante coincidencia de cadenas neuronal.</p>
+<div class="grid grid-cols-2 gap-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-sm font-bold">Encriptado de Extremo a Extremo</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-sm font-bold">Soporte SMTP Personalizado</span>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full max-w-md">
+<div class="bg-white/80 rounded-xl p-6 shadow-sm space-y-4">
+<div class="space-y-1">
+<label class="text-[11px] font-bold uppercase tracking-widest text-slate-500 px-1">Dirección de Email de Disparo</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl text-sm font-mono py-3" readonly="" type="text" value="onboarding@curator-central.ai"/>
+</div>
+<div class="flex items-center justify-between p-4 bg-primary/5 rounded-xl border border-primary/10">
+<div>
+<p class="font-bold text-sm">Sincronización de Salida</p>
+<p class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest">Lógica de baja</p>
+</div>
+<div class="w-10 h-5 bg-primary rounded-full relative flex items-center px-1">
+<div class="w-3.5 h-3.5 bg-white rounded-full absolute right-1"></div>
+</div>
+</div>
+<button class="w-full py-4 bg-primary text-white rounded-xl font-bold text-sm shadow-lg shadow-primary/30 hover:opacity-90 transition-opacity">Iniciar Asistente de Configuración</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- BottomNavBar Shell (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg shadow-[0_-8px_30px_rgba(0,0,0,0.04)] rounded-t-3xl">
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-indigo-600 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-900/30 rounded-xl px-3 py-1.5 transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Directorio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="folder_open">folder_open</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Docs</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 transition-transform active:scale-90">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Yo</span>
+</div>
+</nav>
+</body></html>

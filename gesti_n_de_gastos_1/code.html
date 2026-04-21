@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Gastos - The Curator Workspace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2d3133",
+                        "primary": "#1b31e7",
+                        "outline-variant": "#c5c5d9",
+                        "on-background": "#181c1e",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#006e6e",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d7dadc",
+                        "on-tertiary-container": "#cfeefe",
+                        "secondary": "#006a6a",
+                        "surface-tint": "#3044f4",
+                        "surface-variant": "#e0e3e5",
+                        "background": "#f7fafc",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#181c1e",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "outline": "#757688",
+                        "surface-container-high": "#e5e9eb",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#c9e7f7",
+                        "tertiary-container": "#506d7b",
+                        "tertiary": "#385562",
+                        "on-primary-container": "#e8e8ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f1f4f6",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "on-secondary-fixed": "#002020",
+                        "primary-container": "#3e51ff",
+                        "surface": "#f7fafc",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dfe0ff",
+                        "surface-container": "#ebeef0",
+                        "secondary-fixed": "#93f2f2",
+                        "on-primary-fixed": "#000865",
+                        "surface-bright": "#f7fafc",
+                        "inverse-primary": "#bdc2ff",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "secondary-container": "#90efef",
+                        "on-surface-variant": "#444556",
+                        "on-primary-fixed-variant": "#001ede",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-40 bg-slate-50/80 backdrop-blur-xl shadow-sm shadow-slate-200/50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-slate-900 active:scale-95 transition-transform">menu</button>
+<h1 class="text-xl font-black text-indigo-600 tracking-tighter">The Curator Workspace</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-slate-200">
+<img alt="Employee Profile Picture" class="w-full h-full object-cover" data-alt="professional portrait of a creative professional in a modern office with natural light and soft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrVezcbDdKqqkx6b_G-dE9t2O19-pmbnWsXC9sZoSLWZ08h7JPj50owIDVUBV4qLlStux_UJhlwhenEXiKUWNYfcxH19zJ47fMNDDgCWJ7gKjtgArcz0ge-_F0-5pmysNzxs4lBfKF4mwrhP8YoQZ0UhbSJHkI6aY42iL7tLcZWM-lRYCmPj-EauEihk1rCOGSYJt_eff5ofq6wmOK7ayf4cSoAVJU4nhaAuekBeTpKwbpL4565lvY_waqsgJip_3_OJJCe2d_k780"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-lg mx-auto">
+<!-- Editorial Header -->
+<section class="mb-8">
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface mb-2">Gestión de Gastos</h2>
+<p class="text-on-surface-variant body-md">Administra tus reembolsos con claridad editorial.</p>
+</section>
+<!-- Bento Grid Summary Cards -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="col-span-2 bg-surface-container-lowest p-6 rounded-xl border-l-4 border-primary transition-colors">
+<span class="label-md uppercase tracking-widest text-on-surface-variant block mb-1">Pendiente de Reembolso</span>
+<span class="text-3xl font-bold text-on-surface">€1,450.00</span>
+</div>
+<div class="bg-secondary-container p-5 rounded-xl flex flex-col justify-between">
+<span class="material-symbols-outlined text-on-secondary-container">verified</span>
+<div>
+<span class="text-on-secondary-container font-semibold block mt-4">Aprobados</span>
+<span class="text-xl font-bold text-on-secondary-container">12</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-5 rounded-xl flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary">receipt_long</span>
+<div>
+<span class="text-on-surface-variant font-semibold block mt-4">Este Mes</span>
+<span class="text-xl font-bold text-on-surface">€324.50</span>
+</div>
+</div>
+</div>
+<!-- Quick Upload Action -->
+<section class="mb-10">
+<div class="bg-primary bg-gradient-to-br from-primary to-primary-container p-8 rounded-xl text-on-primary shadow-lg shadow-primary/10">
+<div class="flex items-start justify-between mb-6">
+<div>
+<h3 class="text-xl font-bold mb-1">Nuevo Reembolso</h3>
+<p class="text-on-primary-container text-sm">Sube tu recibo y nosotros hacemos el resto.</p>
+</div>
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="space-y-4">
+<div class="relative">
+<label class="text-[10px] font-bold uppercase tracking-widest text-on-primary-container mb-1 block">Importe (€)</label>
+<input class="w-full bg-white/10 border-0 rounded-lg text-white placeholder:text-white/50 focus:ring-2 focus:ring-white/30 text-lg py-3 px-4" placeholder="0.00" type="number"/>
+</div>
+<div class="relative">
+<label class="text-[10px] font-bold uppercase tracking-widest text-on-primary-container mb-1 block">Categoría</label>
+<select class="w-full bg-white/10 border-0 rounded-lg text-white focus:ring-2 focus:ring-white/30 py-3 px-4 appearance-none">
+<option class="text-on-surface">Viajes</option>
+<option class="text-on-surface">Comidas</option>
+<option class="text-on-surface">Suministros</option>
+</select>
+</div>
+<button class="w-full bg-white text-primary font-bold py-4 rounded-xl active:scale-95 transition-all shadow-md">
+                            Subir Recibo
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Expense History -->
+<section class="mb-10">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-bold">Historial Reciente</h3>
+<button class="text-primary font-semibold text-sm">Ver Todo</button>
+</div>
+<div class="space-y-4">
+<!-- Expense Item 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center gap-4 hover:bg-surface-container-low transition-colors group">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed shrink-0">
+<span class="material-symbols-outlined">flight_takeoff</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Vuelo Madrid - París</h4>
+<span class="font-bold text-on-surface">€450.00</span>
+</div>
+<div class="flex justify-between items-end mt-1">
+<p class="text-xs text-on-surface-variant">14 Oct, 2023 • Viajes</p>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-secondary-fixed text-on-secondary-fixed">
+                                Pagado
+                            </span>
+</div>
+</div>
+</div>
+<!-- Expense Item 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center gap-4 hover:bg-surface-container-low transition-colors group">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container shrink-0">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Cena Cliente TechCorp</h4>
+<span class="font-bold text-on-surface">€125.40</span>
+</div>
+<div class="flex justify-between items-end mt-1">
+<p class="text-xs text-on-surface-variant">16 Oct, 2023 • Comidas</p>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-primary-fixed text-on-primary-fixed">
+                                Aprobado
+                            </span>
+</div>
+</div>
+</div>
+<!-- Expense Item 3 -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center gap-4 hover:bg-surface-container-low transition-colors group">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant shrink-0">
+<span class="material-symbols-outlined">monitor</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Monitor 4K Oficina</h4>
+<span class="font-bold text-on-surface">€349.99</span>
+</div>
+<div class="flex justify-between items-end mt-1">
+<p class="text-xs text-on-surface-variant">18 Oct, 2023 • Suministros</p>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-on-surface-variant">
+                                Pendiente
+                            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- NavigationDrawer (Mobile Placeholder Logic) -->
+<div class="hidden fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm" id="drawer">
+<aside class="fixed left-0 top-0 h-full w-72 bg-slate-50 dark:bg-slate-900 z-50 flex flex-col p-6 space-y-2">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-indigo-100">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="portrait of a confident smiling product manager in a minimalist studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrLU3UkGvmZtPDDp3_Iv6z9T2M0tUOIW8Y76DgRQajzDTv_wV18yIrBczIz2JdJgnM0M-848QPq9Ahnc2lR_AHj5MObEXl04eruF3tKnjxNhRMTM8GOTOS8fFSoXtYPfYhKFg96u5AFz_qbB9ZxSzgQ9M-SGqTZn4ysksv5j-gDZWqgw5Yp8wg9fAUfVL8X9HdYZ1qMElH5_k7MSXDmdbkwGUbDKBPO8J2QWhYtnfX3Bd-Kb5kcB6zFVjrAB_witzT-p2cyvUQFxwJ"/>
+</div>
+<div>
+<p class="font-bold text-slate-800 dark:text-slate-200">Alex Rivera</p>
+<p class="text-xs text-slate-500">Product Curator</p>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 p-3 text-slate-500 hover:bg-slate-100 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 p-3 bg-indigo-50 text-indigo-700 rounded-lg border-l-4 border-indigo-600 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-semibold">Expenses</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-500 hover:bg-slate-100 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">card_giftcard</span>
+<span class="font-semibold">Benefits</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-500 hover:bg-slate-100 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-semibold">Assets</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-500 hover:bg-slate-100 rounded-lg transition-all" href="#">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="font-semibold">Help Desk</span>
+</a>
+</nav>
+</aside>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-950/90 backdrop-blur-2xl shadow-[0_-8px_30px_rgb(0,0,0,0.04)] rounded-t-3xl md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-indigo-50 text-indigo-700 rounded-2xl px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Expenses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1">redeem</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Benefits</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1">devices</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Assets</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-5 py-2 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1">help_center</span>
+<span class="text-[10px] font-medium uppercase tracking-widest">Help</span>
+</a>
+</nav>
+</body></html>

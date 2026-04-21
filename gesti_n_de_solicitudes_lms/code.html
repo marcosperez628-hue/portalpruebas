@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduCurator - Gestión de Solicitudes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#506d7b",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "secondary-container": "#90efef",
+                    "surface-tint": "#3044f4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#000865",
+                    "inverse-on-surface": "#eef1f3",
+                    "primary-container": "#3e51ff",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#006e6e",
+                    "primary-fixed": "#dfe0ff",
+                    "tertiary": "#385562",
+                    "outline-variant": "#c5c5d9",
+                    "error": "#ba1a1a",
+                    "outline": "#757688",
+                    "primary": "#1b31e7",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface": "#f7fafc",
+                    "secondary-fixed": "#93f2f2",
+                    "surface-container": "#ebeef0",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-primary-container": "#e8e8ff",
+                    "inverse-primary": "#bdc2ff",
+                    "surface-container-high": "#e5e9eb",
+                    "on-surface-variant": "#444556",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-background": "#181c1e",
+                    "tertiary-fixed": "#c9e7f7",
+                    "surface-container-low": "#f1f4f6",
+                    "surface-bright": "#f7fafc",
+                    "on-error-container": "#93000a",
+                    "secondary": "#006a6a",
+                    "on-secondary-fixed": "#002020",
+                    "on-primary-fixed-variant": "#001ede",
+                    "on-error": "#ffffff",
+                    "background": "#f7fafc",
+                    "on-surface": "#181c1e",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#d7dadc",
+                    "inverse-surface": "#2d3133",
+                    "surface-container-highest": "#e0e3e5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 bg-[#f7fafc] dark:bg-slate-900 shadow-sm dark:shadow-none">
+<div class="flex items-center justify-between px-6 py-4 max-w-full">
+<div class="flex items-center gap-4">
+<button class="text-slate-500 dark:text-slate-400 hover:bg-[#e5e9eb] dark:hover:bg-slate-700 transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="font-['Manrope'] font-bold tracking-tight text-xl font-black text-[#3E51FF] dark:text-[#3E51FF] tracking-tighter">EduCurator</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-slate-500 dark:text-slate-400 hover:bg-[#e5e9eb] dark:hover:bg-slate-700 transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-10 pb-32">
+<!-- Hero Section -->
+<section class="mb-12">
+<h1 class="font-headline text-5xl font-extrabold tracking-tight text-on-surface mb-2">Gestión de Solicitudes</h1>
+<p class="text-on-surface-variant text-lg">Central de aprobación y seguimiento de planes formativos.</p>
+</section>
+<!-- Stats Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_40px_rgba(24,28,30,0.04)] flex flex-col justify-between">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant font-semibold">Pendientes de Revisión</span>
+<div class="mt-4 flex items-end gap-2">
+<span class="text-4xl font-headline font-bold text-primary">14</span>
+<span class="text-on-surface-variant mb-1">Solicitudes</span>
+</div>
+</div>
+<div class="bg-primary-container p-8 rounded-xl shadow-[0_12px_40px_rgba(62,81,255,0.1)] flex flex-col justify-between text-on-primary">
+<span class="font-label text-xs uppercase tracking-widest opacity-80 font-semibold">Tasa de Aprobación</span>
+<div class="mt-4 flex items-end gap-2">
+<span class="text-4xl font-headline font-bold">87%</span>
+<span class="opacity-80 mb-1">Este mes</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_40px_rgba(24,28,30,0.04)] flex flex-col justify-between">
+<span class="font-label text-xs uppercase tracking-widest text-on-surface-variant font-semibold">Tiempo Medio de Respuesta</span>
+<div class="mt-4 flex items-end gap-2">
+<span class="text-4xl font-headline font-bold text-on-surface">1.2</span>
+<span class="text-on-surface-variant mb-1">Días hábiles</span>
+</div>
+</div>
+</div>
+<!-- Section: Solicitudes Pendientes -->
+<section class="mb-16">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline text-2xl font-bold text-on-surface">Solicitudes Pendientes</h2>
+<div class="flex gap-2">
+<button class="bg-surface-container-high px-4 py-2 rounded-full text-sm font-medium hover:bg-surface-variant transition-colors">Filtrar por Departamento</button>
+</div>
+</div>
+<!-- Bento List for Requests -->
+<div class="space-y-4">
+<!-- Request Item 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 rounded-full object-crop shadow-sm" data-alt="professional portrait of a male employee in a white shirt against a neutral gray background with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0eiRW8AfW7bangGUpGpVELR9pJQQ2g292z7uE_v7klZsntgrdw0GhJzlGwvZsdM2B6H7A6TRtkCwuN8S5wxmuc4Tq31F3dBvqXdsRljnfaWf8Wio9FUU2ip3F59oG_7TnA7ehXK0Tjvmv1wvWqorucPJQjqgHVOXVyZNBzVN5NGVKldNZryDFUTGZi6byck-5j5k7so7fDgkFHXC7lnIPSGX4uelPzwkFJOKldKU5MizxviSneBiyJTt1Bk5Y59wwCes0rRgXZL5a"/>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Alejandro Moreno</h3>
+<p class="text-on-surface-variant text-sm">Product Designer • UX/UI Research</p>
+</div>
+</div>
+<div class="flex-1 max-w-md">
+<span class="bg-tertiary-container/10 text-tertiary-container text-[10px] uppercase tracking-widest font-bold px-2 py-0.5 rounded-full mb-1 inline-block">Curso Solicitado</span>
+<h4 class="font-headline font-semibold text-on-surface">Advanced System Thinking for Designers</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">Duración: 24 horas • Plataforma: Interaction Design Foundation</p>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-full text-primary border-2 border-primary/10 hover:border-primary/40 font-semibold text-sm transition-all active:scale-95">Rechazar</button>
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-semibold text-sm shadow-md hover:shadow-lg transition-all active:scale-95">Aprobar</button>
+</div>
+</div>
+<!-- Request Item 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 rounded-full object-crop shadow-sm" data-alt="vibrant portrait of a woman with curly hair smiling in a bright office environment with natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ1Ls5QmRfcBqiikeqFfHEMukIcRUMFLwo8orJ3F4SxCWgBSx1iBEhvp-bA1ZBgn1OcEh2tg0xEESvZzuudI0_P0u56LeNKipHwutiTptA8-BqmhYuRlDl91CUCMvYBOPXozRAzkpM3SV361jYyy05SpG-qgfD9xcqK2JKsX6PY9cA94DqEyEmmcORgA7lE4klwDXgXZDG_jdfp6cnbWu92MZxDStEFaqTnFl6hZpdOSHghIiNC7Mfsq0PyPdZhwT0F9sNGnO7I5Z3"/>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Sofía Valenzuela</h3>
+<p class="text-on-surface-variant text-sm">Software Engineer • Frontend Lead</p>
+</div>
+</div>
+<div class="flex-1 max-w-md">
+<span class="bg-tertiary-container/10 text-tertiary-container text-[10px] uppercase tracking-widest font-bold px-2 py-0.5 rounded-full mb-1 inline-block">Curso Solicitado</span>
+<h4 class="font-headline font-semibold text-on-surface">React Server Components &amp; Next.js 14</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">Duración: 12 horas • Plataforma: Frontend Masters</p>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-full text-primary border-2 border-primary/10 hover:border-primary/40 font-semibold text-sm transition-all active:scale-95">Rechazar</button>
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-semibold text-sm shadow-md hover:shadow-lg transition-all active:scale-95">Aprobar</button>
+</div>
+</div>
+<!-- Request Item 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6 hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-center gap-4">
+<img class="w-14 h-14 rounded-full object-crop shadow-sm" data-alt="man with glasses looking confident in a casual blue shirt with soft natural window light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGWngfNXBgt71I4_61YdeYIQA93zcgL154o_asY9lGto522QyJgX5KuyzqHK3DS5Nw9eIBBKWbpxLvn4Anz8l__r76Z_kyzfS9v33kB2Ai4nr-c-pQoIERrHyk_Fve8An8pdxoxH6uPMxF43IKuBgSJKlHGfCignvkkhaoxr_p9SVuyC46r-1QBlNwK8rd0T1v2-GVWoGKrdVCHFRSjjbKUGJBqz4rthKcoZzqKzrmU5gsO9nY5mBPQatnPI_7kbkX3wheALoInbOq"/>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Javier Ortiz</h3>
+<p class="text-on-surface-variant text-sm">Data Scientist • Analytics</p>
+</div>
+</div>
+<div class="flex-1 max-w-md">
+<span class="bg-tertiary-container/10 text-tertiary-container text-[10px] uppercase tracking-widest font-bold px-2 py-0.5 rounded-full mb-1 inline-block">Curso Solicitado</span>
+<h4 class="font-headline font-semibold text-on-surface">Deep Learning for Business Intelligence</h4>
+<p class="text-sm text-on-surface-variant line-clamp-1">Duración: 40 horas • Plataforma: Coursera Specialization</p>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-full text-primary border-2 border-primary/10 hover:border-primary/40 font-semibold text-sm transition-all active:scale-95">Rechazar</button>
+<button class="flex-1 md:flex-none px-6 py-2.5 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-semibold text-sm shadow-md hover:shadow-lg transition-all active:scale-95">Aprobar</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Historial de Formación -->
+<section>
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-8">Historial de Formación</h2>
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_12px_40px_rgba(24,28,30,0.04)]">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low">
+<tr>
+<th class="px-6 py-4 font-label text-xs uppercase tracking-widest text-on-surface-variant">Empleado</th>
+<th class="px-6 py-4 font-label text-xs uppercase tracking-widest text-on-surface-variant">Curso</th>
+<th class="px-6 py-4 font-label text-xs uppercase tracking-widest text-on-surface-variant text-center">Estado</th>
+<th class="px-6 py-4 font-label text-xs uppercase tracking-widest text-on-surface-variant text-right">Fecha</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low">
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-4">
+<span class="font-semibold text-on-surface">Elena Rivas</span>
+</td>
+<td class="px-6 py-4">
+<span class="text-sm text-on-surface-variant">Leadership Mastery Program</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-bold uppercase px-3 py-1 rounded-full">Completado</span>
+</td>
+<td class="px-6 py-4 text-right text-sm text-on-surface-variant">12 Oct, 2023</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-4">
+<span class="font-semibold text-on-surface">Marcos Gil</span>
+</td>
+<td class="px-6 py-4">
+<span class="text-sm text-on-surface-variant">Agile Project Management</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-bold uppercase px-3 py-1 rounded-full">Completado</span>
+</td>
+<td class="px-6 py-4 text-right text-sm text-on-surface-variant">05 Oct, 2023</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="px-6 py-4">
+<span class="font-semibold text-on-surface">Lucía Méndez</span>
+</td>
+<td class="px-6 py-4">
+<span class="text-sm text-on-surface-variant">Python for Data Analysis</span>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="bg-error-container text-on-error-container text-[10px] font-bold uppercase px-3 py-1 rounded-full">Denegado</span>
+</td>
+<td class="px-6 py-4 text-right text-sm text-on-surface-variant">28 Sep, 2023</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)] rounded-t-3xl border-t border-white/20">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-[#3E51FF] dark:hover:text-white transition-all duration-300 ease-in-out transform active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="school">school</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-wider">Formación</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#f1f4f6] dark:bg-slate-800 text-[#3E51FF] rounded-2xl px-5 py-2 transition-all duration-300 ease-in-out transform active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="explore">explore</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-wider">Catálogo</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:text-[#3E51FF] dark:hover:text-white transition-all duration-300 ease-in-out transform active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="account_circle">account_circle</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-wider">Perfil</span>
+</a>
+</nav>
+</body></html>

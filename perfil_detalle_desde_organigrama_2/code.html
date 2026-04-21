@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "on-surface": "#181c1e",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "surface-variant": "#e0e3e5",
+                        "background": "#f7fafc",
+                        "outline": "#757688",
+                        "surface-container-high": "#e5e9eb",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "primary": "#1b31e7",
+                        "outline-variant": "#c5c5d9",
+                        "on-background": "#181c1e",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#2d3133",
+                        "secondary": "#006a6a",
+                        "surface-tint": "#3044f4",
+                        "on-secondary-container": "#006e6e",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d7dadc",
+                        "on-tertiary-container": "#cfeefe",
+                        "surface-container": "#ebeef0",
+                        "secondary-fixed": "#93f2f2",
+                        "on-primary-fixed": "#000865",
+                        "surface-bright": "#f7fafc",
+                        "inverse-primary": "#bdc2ff",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dfe0ff",
+                        "on-primary-fixed-variant": "#001ede",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "secondary-container": "#90efef",
+                        "on-surface-variant": "#444556",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#c9e7f7",
+                        "tertiary-container": "#506d7b",
+                        "tertiary": "#385562",
+                        "on-primary-container": "#e8e8ff",
+                        "primary-container": "#3e51ff",
+                        "surface": "#f7fafc",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f1f4f6",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "on-secondary-fixed": "#002020"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#f7fafc] dark:bg-[#181c1e] docked full-width top-0 sticky z-50">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="hover:bg-[#e5e9eb] dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-bold tracking-tight text-slate-900 dark:text-slate-50 text-lg">Perfil del Empleado</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="hover:bg-[#e5e9eb] dark:hover:bg-slate-800 transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500">more_vert</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-6 pt-8">
+<!-- Hero Section: Profile Identity -->
+<section class="relative mb-12">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="relative group">
+<div class="w-40 h-40 rounded-full overflow-hidden shadow-[0_12px_40px_rgba(24,28,30,0.06)] border-4 border-surface-container-lowest">
+<img alt="Elena Vaca" class="w-full h-full object-cover" data-alt="Professional headshot of a confident woman with a friendly smile, clean corporate office background with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmALnoIdd1z62JSYG21xPMGtFsZgzbPgJ18RszJLEV6ihCx-u0WPXSSr7ZrH4zAsyNnrpdnHPpd5svCq1TXVsFXJsqTYFLPBZosIiK4wPr8I0j1SwcwrJHPn3T6xPIeWZwoNe8RKOy2WJ_JuQv_K0tBBegXMordcpaYCmrgKeBQkMR1t8yNUji-ZyRBavDrUQltVeMotdlVP9mgq5tziwn_s3kpiL4dJ3oFjGTXKy08hSXz5rifFJqNlBcLj55V5A_WaUW51UputnP"/>
+</div>
+<div class="absolute bottom-2 right-2 bg-secondary-fixed text-on-secondary-fixed p-1.5 rounded-full border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex-1 space-y-4">
+<div class="space-y-1">
+<div class="flex flex-wrap items-center gap-3">
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface">Elena Vaca</h2>
+<div class="flex gap-2">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider">Activo</span>
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider">Admin</span>
+</div>
+</div>
+<p class="text-xl text-primary font-semibold">Directora de RRHH</p>
+</div>
+<p class="text-on-surface-variant max-w-xl body-md leading-relaxed">
+                        Líder estratégica con más de 10 años de experiencia en gestión de talento y cultura organizacional. Especializada en escalabilidad de equipos tecnológicos.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-2">
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm font-medium" href="mailto:elena.vaca@empresa.com">
+<span class="material-symbols-outlined text-lg">mail</span>
+                            elena.vaca@empresa.com
+                        </a>
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm font-medium" href="tel:+34600000000">
+<span class="material-symbols-outlined text-lg">call</span>
+                            +34 600 000 000
+                        </a>
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors text-sm font-medium" href="#">
+<span class="material-symbols-outlined text-lg">link</span>
+                            Perfil de LinkedIn
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Quick Actions & Navigation (Left/Top) -->
+<div class="md:col-span-4 space-y-6">
+<!-- Navigation Tabs Style -->
+<nav class="bg-surface-container-low rounded-xl p-2 space-y-1">
+<button class="w-full flex items-center justify-between p-4 bg-surface-container-lowest rounded-lg shadow-sm text-primary font-semibold">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">description</span>
+<span>Contrato</span>
+</div>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors rounded-lg text-on-surface-variant font-medium">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">folder_open</span>
+<span>Documentos</span>
+</div>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-surface-container-high transition-colors rounded-lg text-on-surface-variant font-medium">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">verified_user</span>
+<span>Permisos</span>
+</div>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</nav>
+<!-- Reporting Structure Card -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_12px_40px_rgba(24,28,30,0.06)]">
+<h3 class="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-6">Reporta a</h3>
+<div class="flex items-center gap-4">
+<img alt="Marcus Thorne" class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a male executive in a neutral grey studio setting, focused look, professional attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVADb5lYrfgDFjSIh3OLz3Q2oo9jGxYZMivDlkGDLu63YTcLKViErIDY3kD-NPnA2R2Yt1ua2ZOXhFIdxhsaNIhQNDIe90j7MRC0XTEv1O0E4ZrotJwF-qNoOJcq1xszqc1Dy1mXLvPnEHpPp-QODTux2LoOsRdjv6ziSP0Cq06FqmONeIcDQGWbXl9N_bRjddqiQGUhELuc3vmTee74CbLNM8E1N-8JmE9F9pcQZlPquF8QJYJ1PHxsVGx4x0rjGY4VZtK56f9Ene"/>
+<div>
+<p class="font-bold text-on-surface">Marcus Thorne</p>
+<p class="text-xs text-on-surface-variant">CEO &amp; Fundador</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed Info (Right/Bottom) -->
+<div class="md:col-span-8 space-y-6">
+<!-- Bento Card: Statistics/Brief -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-primary-container/10 p-6 rounded-xl border border-primary/5">
+<p class="text-xs font-bold text-primary uppercase tracking-widest mb-1">Antigüedad</p>
+<p class="text-2xl font-extrabold text-on-surface">4.5 Años</p>
+</div>
+<div class="bg-secondary-container/10 p-6 rounded-xl border border-secondary/5">
+<p class="text-xs font-bold text-secondary uppercase tracking-widest mb-1">Departamento</p>
+<p class="text-2xl font-extrabold text-on-surface">People</p>
+</div>
+</div>
+<!-- Info Section: No Lines, Tonal Separation -->
+<div class="bg-surface-container-low rounded-3xl p-8 space-y-8">
+<div>
+<h3 class="text-xl font-extrabold text-on-surface mb-6">Información del Puesto</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-y-6 gap-x-12">
+<div class="space-y-1">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">ID Empleado</p>
+<p class="body-md font-medium text-on-surface">#EMP-2024-089</p>
+</div>
+<div class="space-y-1">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Fecha de Inicio</p>
+<p class="body-md font-medium text-on-surface">15 de Marzo, 2020</p>
+</div>
+<div class="space-y-1">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Jornada</p>
+<p class="body-md font-medium text-on-surface">Tiempo Completo</p>
+</div>
+<div class="space-y-1">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Oficina</p>
+<p class="body-md font-medium text-on-surface">Madrid Central (HQ)</p>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant/10">
+<h3 class="text-xl font-extrabold text-on-surface mb-6">Equipos a Cargo</h3>
+<div class="flex -space-x-3 overflow-hidden">
+<img alt="" class="inline-block h-10 w-10 rounded-full ring-4 ring-surface-container-low object-cover" data-alt="Portrait of a young woman with smiling expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWKiVHMftZaYJUA7yuckQztFs_E5DCg_LgfBLTIsK-92SnKAbIaUFr9L3BKhbyX4BUMdjW6C2d6cHOzfYS1qzT-WRY4scEnmfgqfK6mT260n5ApXIleJJY7y0y2YfztVHxCkVYnKH65CSBpp8NnuG_AttRlpLbQUJ_eEch0OHBnrYh6dWK3EHBh0LrpQBk5BB4jnDwTKoxT-BSFgbqbrw09gkYWs6SV9I-lhif-ytO80Zm6algIYvckY-GaQRyiEIKLGDPJCoLhuAJ"/>
+<img alt="" class="inline-block h-10 w-10 rounded-full ring-4 ring-surface-container-low object-cover" data-alt="Portrait of a man in casual clothes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUu0MrrHvF94ZyBDBslG713cqtNEWbxFx51dovSrGZA05DM2cbeIzmncSdxfzWKKnF44awJXDajIwDchr1-A3F5HtzMKDh1BK0C032TVHwID4rNZJZolp9E9idvzUI_ssKIqPlyPd_DVIaTOhMH4aFfuHs-vrSl5Hqy0nXiUtxKZuGicw1QkU8h_vGSiP6rIY6OLluYQL3g3VJkjXiycmRlDbPqrORIzPl0LwJmp4gGhCUgRyvkuMX381PNXh2iYL8a0mwuJjIBQGs"/>
+<img alt="" class="inline-block h-10 w-10 rounded-full ring-4 ring-surface-container-low object-cover" data-alt="Portrait of a smiling professional man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9qZ08sDd6cjNQePQtZZjd1HUHKBGHbvVfe3Z_7fCpFHRVZqYJ2t3P4ljeQA8k0L5-FSOTwrE--Q2CmljH4RXGAjXssSGbl6FNpQF173u2iJHeOhytDX7jwdBjpWPK0jQQZAtM1Tymu1c4bfkRTH3HaWePA1T-_Y4W5BptxZNgmKft7nG4a9hvRQZbB7u8Vl4fwY_RekhgYtAAMrPJN1gKQobJmnBUpysDUFo-3oTVsCZnDdYt0I4hUBBzc9xtoKF1f-tWuA9DWrk_"/>
+<div class="flex items-center justify-center h-10 w-10 rounded-full bg-surface-container-high ring-4 ring-surface-container-low">
+<span class="text-xs font-bold text-on-surface-variant">+12</span>
+</div>
+</div>
+<p class="mt-4 text-sm text-on-surface-variant font-medium">Gestiona directamente a los equipos de Adquisición de Talento, Operaciones y Felicidad del Empleado.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-[#181c1e]/80 backdrop-blur-xl shadow-[0_-12px_40px_rgba(24,28,30,0.06)] rounded-t-3xl border-t border-white/10">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-[#3E51FF] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">badge</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Directorio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-[#3E51FF] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">account_tree</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Org. Chart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#3E51FF] bg-[#3E51FF]/10 rounded-2xl px-6 py-2 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Yo</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-[#3E51FF] transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Ajustes</span>
+</a>
+</nav>
+</body></html>

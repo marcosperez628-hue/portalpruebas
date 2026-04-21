@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Perfil del Empleado - The Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#3044f4",
+                      "secondary": "#006a6a",
+                      "surface-container-highest": "#e0e3e5",
+                      "surface-bright": "#f7fafc",
+                      "outline-variant": "#c5c5d9",
+                      "on-primary-container": "#e8e8ff",
+                      "secondary-container": "#90efef",
+                      "on-secondary-fixed": "#002020",
+                      "surface": "#f7fafc",
+                      "on-tertiary-fixed-variant": "#2e4b57",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f1f4f6",
+                      "inverse-on-surface": "#eef1f3",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-container": "#3e51ff",
+                      "on-background": "#181c1e",
+                      "on-tertiary-container": "#cfeefe",
+                      "on-surface": "#181c1e",
+                      "inverse-surface": "#2d3133",
+                      "surface-variant": "#e0e3e5",
+                      "inverse-primary": "#bdc2ff",
+                      "secondary-fixed-dim": "#76d6d5",
+                      "tertiary-container": "#506d7b",
+                      "on-secondary-fixed-variant": "#004f4f",
+                      "tertiary-fixed": "#c9e7f7",
+                      "secondary-fixed": "#93f2f2",
+                      "on-surface-variant": "#444556",
+                      "primary": "#1b31e7",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "on-secondary": "#ffffff",
+                      "background": "#f7fafc",
+                      "tertiary-fixed-dim": "#adcbda",
+                      "primary-fixed": "#dfe0ff",
+                      "on-primary-fixed": "#000865",
+                      "on-secondary-container": "#006e6e",
+                      "on-primary-fixed-variant": "#001ede",
+                      "on-tertiary-fixed": "#001f2a",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "surface-container": "#ebeef0",
+                      "outline": "#757688",
+                      "error-container": "#ffdad6",
+                      "surface-dim": "#d7dadc",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "tertiary": "#385562",
+                      "surface-container-high": "#e5e9eb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Navigation Drawer (Shell Implementation) -->
+<aside class="fixed left-0 top-0 h-full flex flex-col p-4 gap-2 bg-[#f1f4f6] dark:bg-[#121212] h-screen w-64 rounded-r-none border-r-0">
+<div class="flex items-center gap-3 px-2 mb-8 mt-2">
+<span class="text-lg font-bold text-[#3e51ff]">The Curator</span>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-4 py-3 text-[#506d7b] dark:text-[#c5c5d9] hover:bg-[#e5e9eb] dark:hover:bg-[#2c2c2c] hover:translate-x-1 transition-transform duration-300 font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+            Panel de Control
+        </a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-[#1b31e7] text-[#3e51ff] dark:text-white rounded-xl shadow-sm border-l-4 border-[#3e51ff] transition-transform duration-300 font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+            Solicitudes de Ausencia
+        </a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#506d7b] dark:text-[#c5c5d9] hover:bg-[#e5e9eb] dark:hover:bg-[#2c2c2c] hover:translate-x-1 transition-transform duration-300 font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+            Equipo
+        </a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#506d7b] dark:text-[#c5c5d9] hover:bg-[#e5e9eb] dark:hover:bg-[#2c2c2c] hover:translate-x-1 transition-transform duration-300 font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+            Ajustes
+        </a>
+</nav>
+<div class="mt-auto p-4 bg-surface-container-lowest rounded-xl flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<img alt="Alex Rivera" class="w-10 h-10 rounded-full bg-primary-fixed" data-alt="Professional headshot of a product designer in a bright modern studio with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvauI-yhHFS3qR4Y-Ry9iLtopT7lKoX9wNXKm4VbUfLm4KHr4wfQzuGlPae5jj5LmLkFfykLlyBJsFyytChicCh50pbvwidbTjVvIp7v9Xi6ECOK_kaIVIeXfyplGg55Wx-PiE84KlFRcdTgPzqIXyUDE2JgZmeCC93lRQBNtFeP8uQwz26lj8xXBK9v9sWEu9FMKNMaQ6GmgUPbSmM-aR3AZr__F8dp1gJR2zF_EV1xrcTBt7ZCAcakzPlodc6LV-5GGuWZgcAnRH"/>
+<div>
+<p class="font-bold text-sm">Alex Rivera</p>
+<p class="text-xs text-on-surface-variant">Diseñador de Producto</p>
+</div>
+</div>
+<button class="text-xs font-bold text-primary text-left mt-2">Ver Perfil</button>
+</div>
+</aside>
+<main class="ml-64 min-h-screen">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-8 py-6 max-w-full bg-[#f7fafc] dark:bg-[#181c1e]">
+<h1 class="font-['Manrope'] font-bold tracking-tight text-2xl text-on-surface">Perfil del Empleado</h1>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#e5e9eb] dark:hover:bg-[#3e3e3e] transition-all">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+<img alt="Foto de perfil del empleado" class="w-8 h-8 rounded-full" data-alt="Portrait of a young professional smiling softly with a clean blurred office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqo5TWFW23fSrGEP7SwjSsPU6R6f2bX22ncyTnzOaq06PPgR0RgJTGx0jYUNNfrRXJirZhStwbenSngeFK5_qK6xA0wgiMomG8IgIzwYhtwGzwym5yMGYnZF6SSQBtS4rGQp7B4_vXuIIjPn-ChIsn6vyL5nyYnMl3B8Im6dYGSCzJFs4C4A-p2mK5Xtcn3EaAvi7O91bv0Y8PUlNIt3o-15OTjGwZTvYzWFKlJXjOEysaWnBSqGeiSU1t-O_o7ALzuMFHOcMyJyGw"/>
+</div>
+</header>
+<div class="px-8 pb-12">
+<!-- Profile Header Section -->
+<div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="font-headline font-extrabold text-4xl tracking-tight text-on-surface mb-2">Alex Rivera</h2>
+<p class="text-on-surface-variant font-medium">Diseñador de Producto Senior ⋅ Equipo de Diseño</p>
+</div>
+<!-- Action Button: Solicitar Vacaciones -->
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-4 rounded-xl font-bold flex items-center gap-2 shadow-lg hover:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                Solicitar Vacaciones
+            </button>
+</div>
+<!-- Tab Navigation -->
+<div class="mb-10 flex gap-8 border-none overflow-x-auto pb-2">
+<button class="text-on-surface-variant font-medium hover:text-primary transition-colors py-2 px-1 whitespace-nowrap">Información</button>
+<button class="text-on-surface-variant font-medium hover:text-primary transition-colors py-2 px-1 whitespace-nowrap">Contrato</button>
+<button class="text-primary font-bold border-b-2 border-primary py-2 px-1 whitespace-nowrap">Permisos</button>
+</div>
+<!-- Dashboard Content: Leave Balances (Bento Grid Style) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4">
+<span class="text-label-md text-on-surface-variant font-bold tracking-wider uppercase">Días Totales</span>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-headline font-extrabold text-on-surface">30</span>
+<span class="text-on-surface-variant font-medium">días</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4">
+<span class="text-label-md text-on-surface-variant font-bold tracking-wider uppercase">Días Usados</span>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-headline font-extrabold text-secondary">12</span>
+<span class="text-on-surface-variant font-medium">días</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 border-none shadow-none">
+<span class="text-label-md text-on-surface-variant font-bold tracking-wider uppercase">Días Restantes</span>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-headline font-extrabold text-primary">18</span>
+<span class="text-on-surface-variant font-medium">días</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden mt-2">
+<div class="bg-primary h-full w-[60%]"></div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- My Requests Section -->
+<div class="lg:col-span-7">
+<h3 class="font-headline font-bold text-xl mb-6 text-on-surface">Mis Solicitudes</h3>
+<div class="flex flex-col gap-4">
+<!-- Request Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl hover:bg-surface-container transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="beach_access">beach_access</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Vacaciones de Verano</p>
+<p class="text-sm text-on-surface-variant">15 Jul - 30 Jul, 2024</p>
+</div>
+</div>
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide">Aprobado</span>
+</div>
+</div>
+<!-- Request Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl hover:bg-surface-container transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-white" data-icon="medical_services">medical_services</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Cita Médica</p>
+<p class="text-sm text-on-surface-variant">05 Abr, 2024</p>
+</div>
+</div>
+<span class="bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide">Pendiente</span>
+</div>
+</div>
+<!-- Request Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl hover:bg-surface-container transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="beach_access">beach_access</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Día de asuntos propios</p>
+<p class="text-sm text-on-surface-variant">12 Mar, 2024</p>
+</div>
+</div>
+<span class="bg-error-container text-on-error-container px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide">Rechazado</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Manager View Section -->
+<div class="lg:col-span-5">
+<div class="bg-surface-container-low rounded-2xl p-8 sticky top-8">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="supervisor_account">supervisor_account</span>
+<h3 class="font-headline font-bold text-xl text-on-surface">Solicitudes de mi Equipo</h3>
+</div>
+<p class="text-sm text-on-surface-variant mb-8 leading-relaxed">Como Responsable, tienes 2 solicitudes pendientes que requieren tu revisión inmediata.</p>
+<div class="flex flex-col gap-6">
+<!-- Team Request 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex gap-4 mb-4">
+<img class="w-10 h-10 rounded-full" data-alt="Headshot of a smiling employee with creative glasses in a modern collaborative workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-CcoREHPVBe8PYZ6RHDiT_H5QHOkIxhthowLl85EBAnBLPENLepwVWIWmetY7-7iBmo6LDS8uUdzKnQyupEdRUXXMwaGUHaVKf_PznzLlPQDNT31zbGaZfyHS3okKpPdDTTLWZvJ3c54FXDQ2-TGucFoV1WxEvTt6eut4l8T8rkAH3RKoL5nku2to_yOVho4li3ZP0JlWNTXGHnPa1X2UhZCUVNH-3lVyzV_GZ4AyWYKYT0xXBl-NQS_Y1Hpx3jdXxToMTyzKSpol"/>
+<div>
+<p class="font-bold text-sm">Julian Domínguez</p>
+<p class="text-xs text-on-surface-variant">Vacaciones ⋅ 5 días</p>
+</div>
+</div>
+<div class="flex gap-3 mt-4">
+<button class="flex-1 bg-surface-container-high py-2 rounded-lg text-sm font-bold hover:bg-error-container hover:text-on-error-container transition-colors">Rechazar</button>
+<button class="flex-1 bg-primary text-on-primary py-2 rounded-lg text-sm font-bold hover:bg-primary-container transition-colors">Aprobar</button>
+</div>
+</div>
+<!-- Team Request 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex gap-4 mb-4">
+<img class="w-10 h-10 rounded-full" data-alt="Professional portrait of a woman with a confident expression in a bright architectural environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEXsPtBBeHe2hy3PU9g7RNcN2wxM-Pi5ViLNdPWZETs-d9fFmdhnnxDhsYx7kLA106wIe6Ys-ZCIYZxgWZUoRnXgn7rPfmFxqemO0CkSPnitL7ZVkvfvhs1p9F3fizwf1oJgnkZZP4_9dTI7QwNhPVphVWg8ddmA1yJp34QBCB31Uf2cszNl2eQWfmgWtIUsL9aQrmQ9yv1JWGyy1NU_QIBEXLoNEzC9_MEwduCJA0Yuy9CeEh-DheKoJwviAekLyTim6aKhWEBX78"/>
+<div>
+<p class="font-bold text-sm">Maria Perez</p>
+<p class="text-xs text-on-surface-variant">Enfermedad ⋅ 1 día</p>
+</div>
+</div>
+<div class="flex gap-3 mt-4">
+<button class="flex-1 bg-surface-container-high py-2 rounded-lg text-sm font-bold hover:bg-error-container hover:text-on-error-container transition-colors">Rechazar</button>
+<button class="flex-1 bg-primary text-on-primary py-2 rounded-lg text-sm font-bold hover:bg-primary-container transition-colors">Aprobar</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

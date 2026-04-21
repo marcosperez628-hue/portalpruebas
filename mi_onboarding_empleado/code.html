@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e0e3e5",
+                        "inverse-surface": "#2d3133",
+                        "on-background": "#181c1e",
+                        "on-tertiary-container": "#cfeefe",
+                        "tertiary": "#385562",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "surface-container-low": "#f1f4f6",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "primary": "#1b31e7",
+                        "on-primary-container": "#e8e8ff",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-surface-variant": "#444556",
+                        "error-container": "#ffdad6",
+                        "outline": "#757688",
+                        "surface-variant": "#e0e3e5",
+                        "outline-variant": "#c5c5d9",
+                        "on-primary-fixed": "#000865",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f7fafc",
+                        "secondary-fixed": "#93f2f2",
+                        "surface-tint": "#3044f4",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f7fafc",
+                        "surface-dim": "#d7dadc",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "primary-fixed": "#dfe0ff",
+                        "secondary-container": "#90efef",
+                        "inverse-on-surface": "#eef1f3",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-secondary-container": "#006e6e",
+                        "tertiary-container": "#506d7b",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "primary-container": "#3e51ff",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#bdc2ff",
+                        "tertiary-fixed": "#c9e7f7",
+                        "on-surface": "#181c1e",
+                        "on-primary-fixed-variant": "#001ede",
+                        "surface-container-high": "#e5e9eb",
+                        "on-secondary-fixed": "#002020",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary": "#006a6a",
+                        "surface-container": "#ebeef0",
+                        "surface-bright": "#f7fafc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #1b31e7 0%, #3e51ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Header Navigation Shell (Suppressed as per Rules for Onboarding, but using TopAppBar logic for identity) -->
+<header class="docked full-width top-0 sticky z-50 bg-[#f7fafc]/80 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-6 py-6 w-full max-w-7xl mx-auto">
+<div class="text-xl font-bold text-[#3E51FF] tracking-tighter font-headline">Workspace</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Employee Profile Picture" data-alt="Professional portrait of a smiling young creative professional woman in a bright modern office setting with natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRNwwsY2sX7QQe9ZYeC0vmFTOGE3kxXZbtqQrLaBieKvBI-tUwovh9B_DkK7ko-YncIWX4fnrnUkeO3vAJ9LMyK4eIYVd3NTBNB2nCoLj-5oYu1OCIoZxBBWN5Q4KCW7nLep3yPHDUkrV5l31S0LmXj-YK_Zg808-L_AILIfKuRJG90H239odyRhA5NP0pkAOgIh2a4kWJ4fAFOOWJxBHfwrtB5qD5AAbjFbCj5dM5kIdfKzuPtRz3cObZb4wqYYpfENaUDE5XHefy"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-12 pb-24">
+<!-- Editorial Hero Section -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end mb-20">
+<div class="lg:col-span-8">
+<span class="font-label text-primary font-bold tracking-[0.2em] uppercase text-sm mb-4 block">Onboarding en curso</span>
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold tracking-tighter leading-[0.9] text-on-background mb-8">
+                    ¡Bienvenido <br/> a bordo, <span class="text-gradient">Alex</span>!
+                </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+                    Estamos encantados de tenerte aquí. Tu viaje en Workspace comienza hoy. Hemos preparado esta hoja de ruta para que tu integración sea fluida, inspiradora y productiva.
+                </p>
+</div>
+<div class="lg:col-span-4 flex flex-col items-end">
+<div class="w-full bg-surface-container-low p-8 rounded-xl">
+<div class="flex justify-between items-end mb-4">
+<span class="font-label text-sm font-semibold text-on-surface-variant">PROGRESO TOTAL</span>
+<span class="font-headline text-4xl font-extrabold text-primary">25%</span>
+</div>
+<div class="w-full h-3 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container w-[25%] rounded-full"></div>
+</div>
+<p class="font-label text-[11px] text-outline mt-4 uppercase tracking-widest">1 de 4 tareas completadas</p>
+</div>
+</div>
+</section>
+<!-- Bento Grid Checklist Section -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Task 1: Completed -->
+<div class="group relative bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/20 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 flex flex-col justify-between min-h-[320px]">
+<div>
+<div class="flex justify-between items-start mb-8">
+<div class="w-14 h-14 bg-secondary-container/30 text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-label text-[10px] font-bold py-1 px-3 bg-secondary-fixed text-on-secondary-fixed rounded-full uppercase tracking-tighter">Completado</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3">Completar perfil personal</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">Configura tu identidad digital y cuéntanos más sobre ti para conectar con el equipo.</p>
+</div>
+<div class="mt-8 pt-6 border-t border-surface-container">
+<button class="text-secondary font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">
+                        Ver detalles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Task 2: Active -->
+<div class="group relative bg-surface-container-lowest p-8 rounded-xl border-2 border-primary/10 transition-all duration-300 shadow-xl shadow-primary/5 flex flex-col justify-between min-h-[320px]">
+<div class="absolute top-0 left-0 w-1.5 h-full bg-primary rounded-l-xl"></div>
+<div>
+<div class="flex justify-between items-start mb-8">
+<div class="w-14 h-14 bg-primary/10 text-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">draw</span>
+</div>
+<span class="font-label text-[10px] font-bold py-1 px-3 bg-primary text-on-primary rounded-full uppercase tracking-tighter">Pendiente</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3">Firmar contrato digital</h3>
+<p class="font-body text-on-surface-variant text-sm leading-relaxed">Revisa y firma tus documentos legales a través de nuestra plataforma segura de e-sign.</p>
+</div>
+<div class="mt-8 pt-6 border-t border-surface-container">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold py-3 px-6 rounded-xl text-center shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform">
+                        Firmar Documentos
+                    </button>
+</div>
+</div>
+<!-- Task 3: Locked/Next -->
+<div class="group relative bg-surface-container-low/50 p-8 rounded-xl border border-outline-variant/10 flex flex-col justify-between min-h-[320px]">
+<div>
+<div class="flex justify-between items-start mb-8">
+<div class="w-14 h-14 bg-surface-container-high text-outline rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<span class="font-label text-[10px] font-bold py-1 px-3 bg-surface-container-highest text-outline rounded-full uppercase tracking-tighter">Bloqueado</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-outline mb-3">Curso de bienvenida LMS</h3>
+<p class="font-body text-outline text-sm leading-relaxed opacity-60">Aprende sobre nuestra cultura, valores y herramientas internas en el portal Academy.</p>
+</div>
+<div class="mt-8 pt-6 border-t border-surface-container-high">
+<span class="text-outline/50 font-medium text-sm italic">Disponible tras firmar contrato</span>
+</div>
+</div>
+<!-- Task 4: Future -->
+<div class="group relative bg-surface-container-low/50 p-8 rounded-xl border border-outline-variant/10 flex flex-col justify-between min-h-[320px]">
+<div>
+<div class="flex justify-between items-start mb-8">
+<div class="w-14 h-14 bg-surface-container-high text-outline rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<span class="font-label text-[10px] font-bold py-1 px-3 bg-surface-container-highest text-outline rounded-full uppercase tracking-tighter">Programado</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-outline mb-3">Reunión con el equipo</h3>
+<p class="font-body text-outline text-sm leading-relaxed opacity-60">Una sesión de bienvenida informal para conocer a tus nuevos compañeros y mentores.</p>
+</div>
+<div class="mt-8 pt-6 border-t border-surface-container-high">
+<div class="flex items-center gap-2 text-outline/70">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="font-label text-xs uppercase tracking-wider">Viernes, 10:00 AM</span>
+</div>
+</div>
+</div>
+<!-- Motivation / Community Card -->
+<div class="md:col-span-2 lg:col-span-2 relative overflow-hidden rounded-xl bg-inverse-surface group min-h-[320px]">
+<img alt="Team Collaboration" class="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-overlay group-hover:scale-110 transition-transform duration-1000" data-alt="A diverse group of modern professionals collaborating in a bright, high-ceilinged office with plants and warm wooden accents, feeling of unity and innovation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXNYLegXVu-DJ-nTU_1SaHn7JjLcfQlwR_dOnIg_iClBUEe2LnHdmqSmEZytsAU9JXjbuQhU-HFP3jOoRHgoIt1yNC_QmdZvf9tzodBINfPproJpIul17M_PGLI_CtcBYHkI42eVLeuVhxoxqGEX5hiR7ghtzV44DnHU4YzTOL9A3PvyZfC9xvIMVWprwPbBbk856tYh40wTj3sMd-c4pVylkcpMGVSho97z0IftnRhnebzhAXhDmbjbGpRDYEkeJI1M2Bcsm8d4d_"/>
+<div class="relative z-10 p-10 h-full flex flex-col justify-center">
+<h2 class="font-headline text-4xl font-bold text-white mb-6 leading-tight max-w-lg">
+                        "El talento gana partidos, pero el trabajo en equipo gana campeonatos."
+                    </h2>
+<p class="font-body text-surface-dim text-lg mb-8 max-w-md">
+                        No estás solo en esto. Tu mentor asignado, <span class="font-bold text-secondary-fixed">Daniela</span>, te escribirá pronto por el chat interno.
+                    </p>
+<div class="flex items-center gap-4">
+<button class="bg-white text-on-background px-8 py-3 rounded-full font-bold transition-all hover:bg-surface-container-low active:scale-95">
+                            Explorar la Comunidad
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Help Section (Tonal Shift) -->
+<footer class="mt-32 p-12 bg-surface-container-low rounded-[2rem] flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 rounded-2xl bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined text-4xl">help_center</span>
+</div>
+<div>
+<h4 class="font-headline text-xl font-bold">¿Necesitas ayuda con el proceso?</h4>
+<p class="font-body text-on-surface-variant">Nuestro equipo de People Success está disponible para asistirte en cada paso.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-3 border-2 border-outline-variant/30 rounded-xl font-bold hover:bg-surface-container-high transition-colors">Ver Preguntas Frecuentes</button>
+<button class="px-6 py-3 bg-on-background text-surface rounded-xl font-bold hover:opacity-90 transition-opacity">Contactar Soporte</button>
+</div>
+</footer>
+</main>
+</body></html>

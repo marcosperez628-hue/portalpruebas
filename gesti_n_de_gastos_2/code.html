@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "tertiary-fixed": "#c9e7f7",
+                    "outline": "#757688",
+                    "inverse-surface": "#2d3133",
+                    "on-primary-fixed": "#000865",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#3e51ff",
+                    "on-surface": "#181c1e",
+                    "surface-container-low": "#f1f4f6",
+                    "primary-fixed": "#dfe0ff",
+                    "inverse-on-surface": "#eef1f3",
+                    "surface-bright": "#f7fafc",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "outline-variant": "#c5c5d9",
+                    "surface-dim": "#d7dadc",
+                    "secondary-container": "#90efef",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-tertiary-container": "#cfeefe",
+                    "tertiary": "#385562",
+                    "surface": "#f7fafc",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-secondary-container": "#006e6e",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#506d7b",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface-variant": "#444556",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#bdc2ff",
+                    "secondary-fixed": "#93f2f2",
+                    "surface-tint": "#3044f4",
+                    "background": "#f7fafc",
+                    "on-secondary-fixed": "#002020",
+                    "on-background": "#181c1e",
+                    "secondary": "#006a6a",
+                    "on-primary-fixed-variant": "#001ede",
+                    "surface-container": "#ebeef0",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-secondary": "#ffffff",
+                    "primary": "#1b31e7",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-primary-container": "#e8e8ff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#e5e9eb",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(247, 250, 252, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .ghost-border {
+            outline: 1px solid rgba(197, 197, 217, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-[#f7fafc]/80 dark:bg-[#181c1e]/80 backdrop-blur-xl">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden">
+<img alt="Employee Profile Picture" class="w-full h-full object-cover" data-alt="Professional headshot of a smiling middle-aged man in a business suit against a clean studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIwGt8Tz9Wmx0NmMc6K08Rl3JOQYF3g96_e0kM4lLlJiZOwhI9oUADD38b35bnAlt_aGxcG1TxggqlPhZx5w0Cc4VOd19l1dVSg_zAKTPQSQ4GVUjbNABGW_CyqvgEis_oU6tOB1FShGu-oGeQG2ug7lyFHQ8Vurh0rf5weHOj99JvmgZrr_0nqP-CrvjlodOS-_i4OcLZiuyuKxPloximLB48yBr4AQBC3r72KetXMOrv45iK9-Nvv45q4B2advgJiPEXx4N3OYNc"/>
+</div>
+<span class="font-['Manrope'] font-bold tracking-tight text-lg text-[#181c1e] dark:text-[#f7fafc]">The Workspace</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#e5e9eb] dark:hover:bg-[#2d3748] transition-colors active:scale-95 duration-200 transition-transform">
+<span class="material-symbols-outlined text-[#181c1e] dark:text-[#f7fafc]">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-12">
+<h1 class="font-headline font-extrabold text-5xl tracking-tighter text-on-surface mb-2">Gestión de Gastos</h1>
+<p class="text-on-surface-variant font-body text-lg max-w-2xl">Administra tus reembolsos, sube justificantes y consulta el estado de tus solicitudes en tiempo real.</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Report Section (Left Column) -->
+<div class="lg:col-span-5 space-y-8">
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_12px_40px_rgba(24,28,30,0.06)] relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full -mr-16 -mt-16 transition-transform group-hover:scale-110 duration-500"></div>
+<h2 class="font-headline font-bold text-2xl mb-6">Nuevo Reporte</h2>
+<form class="space-y-6">
+<!-- Upload Area -->
+<div class="relative group cursor-pointer border-2 border-dashed border-outline-variant/30 rounded-xl p-8 text-center hover:border-primary/50 transition-colors">
+<input class="absolute inset-0 opacity-0 cursor-pointer" type="file"/>
+<span class="material-symbols-outlined text-primary text-4xl mb-3">cloud_upload</span>
+<p class="font-semibold text-on-surface">Subir Ticket o Factura</p>
+<p class="text-sm text-on-surface-variant mt-1">Formatos JPG, PNG o PDF (Máx. 5MB)</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Amount -->
+<div class="space-y-2">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant">Importe (€)</label>
+<input class="w-full bg-surface-container-low border-none ghost-border rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary transition-all outline-none text-on-surface font-semibold" placeholder="0.00" step="0.01" type="number"/>
+</div>
+<!-- Date -->
+<div class="space-y-2">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant">Fecha</label>
+<input class="w-full bg-surface-container-low border-none ghost-border rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary transition-all outline-none text-on-surface" type="date"/>
+</div>
+</div>
+<!-- Category -->
+<div class="space-y-2">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant">Categoría</label>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center gap-3 p-3 rounded-xl bg-surface-container-high border-2 border-primary text-primary transition-all" type="button">
+<span class="material-symbols-outlined text-sm">restaurant</span>
+<span class="text-sm font-semibold">Comida</span>
+</button>
+<button class="flex items-center gap-3 p-3 rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all" type="button">
+<span class="material-symbols-outlined text-sm">directions_car</span>
+<span class="text-sm font-semibold">Transporte</span>
+</button>
+<button class="flex items-center gap-3 p-3 rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all" type="button">
+<span class="material-symbols-outlined text-sm">hotel</span>
+<span class="text-sm font-semibold">Alojamiento</span>
+</button>
+<button class="flex items-center gap-3 p-3 rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-all" type="button">
+<span class="material-symbols-outlined text-sm">more_horiz</span>
+<span class="text-sm font-semibold">Otros</span>
+</button>
+</div>
+</div>
+<button class="w-full py-4 rounded-xl bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold text-lg shadow-lg shadow-primary/20 hover:opacity-90 active:scale-[0.98] transition-all">
+                            Enviar para aprobación
+                        </button>
+</form>
+</div>
+</div>
+<!-- History Section (Right Column) -->
+<div class="lg:col-span-7 space-y-6">
+<div class="flex items-center justify-between mb-2">
+<h2 class="font-headline font-bold text-2xl">Historial Reciente</h2>
+<button class="text-primary font-semibold flex items-center gap-1 hover:underline">
+                        Ver todo <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="space-y-4">
+<!-- Expense Item: Pending -->
+<div class="bg-surface-container-lowest rounded-xl p-5 flex items-center justify-between group hover:bg-surface-container-low transition-colors duration-300 shadow-sm">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg">Cena de equipo - Proyecto X</h3>
+<p class="text-on-surface-variant text-sm">14 Oct 2023 • Madrid, ES</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline font-extrabold text-xl text-on-surface">45.20 €</div>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container text-[10px] font-bold uppercase tracking-widest mt-1">Pendiente</span>
+</div>
+</div>
+<!-- Expense Item: Approved -->
+<div class="bg-surface-container-lowest rounded-xl p-5 flex items-center justify-between group hover:bg-surface-container-low transition-colors duration-300 shadow-sm">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg">Kilometraje visita cliente</h3>
+<p class="text-on-surface-variant text-sm">10 Oct 2023 • Valencia, ES</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline font-extrabold text-xl text-on-surface">12.50 €</div>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-bold uppercase tracking-widest mt-1">Aprobado</span>
+</div>
+</div>
+<!-- Expense Item: Rejected -->
+<div class="bg-surface-container-lowest rounded-xl p-5 flex items-center justify-between group hover:bg-surface-container-low transition-colors duration-300 shadow-sm">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined">hotel</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg">Alojamiento Cumbre anual</h3>
+<p class="text-on-surface-variant text-sm">05 Oct 2023 • Barcelona, ES</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-headline font-extrabold text-xl text-on-surface">189.00 €</div>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-error-container text-on-error-container text-[10px] font-bold uppercase tracking-widest mt-1">Rechazado</span>
+</div>
+</div>
+<!-- Stats Bento Grid -->
+<div class="grid grid-cols-2 gap-4 mt-8">
+<div class="bg-primary/5 rounded-3xl p-6 border-none">
+<p class="font-label text-xs font-bold uppercase tracking-widest text-primary mb-2">Total este mes</p>
+<div class="font-headline font-extrabold text-3xl text-primary">542,80 €</div>
+<p class="text-primary/70 text-xs mt-2">+12% vs mes anterior</p>
+</div>
+<div class="bg-secondary-container/20 rounded-3xl p-6 border-none">
+<p class="font-label text-xs font-bold uppercase tracking-widest text-on-secondary-container mb-2">Gastos Aprobados</p>
+<div class="font-headline font-extrabold text-3xl text-on-secondary-container">14</div>
+<p class="text-on-secondary-container/70 text-xs mt-2">Sincronizado con nómina</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#ffffff]/90 dark:bg-[#181c1e]/90 backdrop-blur-xl rounded-t-3xl shadow-[0_-12px_40px_rgba(24,28,30,0.06)]">
+<a class="flex flex-col items-center justify-center bg-[#3E51FF] text-white rounded-2xl px-5 py-2.5 active:scale-90 duration-300 ease-out transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[11px] font-medium tracking-wide uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#181c1e]/60 dark:text-[#f7fafc]/60 px-5 py-2.5 hover:text-[#3E51FF] active:scale-90 duration-300 ease-out transition-all" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-['Inter'] text-[11px] font-medium tracking-wide uppercase mt-1">Documents</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#181c1e]/60 dark:text-[#f7fafc]/60 px-5 py-2.5 hover:text-[#3E51FF] active:scale-90 duration-300 ease-out transition-all" href="#">
+<span class="material-symbols-outlined">card_membership</span>
+<span class="font-['Inter'] text-[11px] font-medium tracking-wide uppercase mt-1">Benefits</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#181c1e]/60 dark:text-[#f7fafc]/60 px-5 py-2.5 hover:text-[#3E51FF] active:scale-90 duration-300 ease-out transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[11px] font-medium tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Background Decorative Shape -->
+<div class="fixed top-1/2 left-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-x-1/2 pointer-events-none"></div>
+<div class="fixed bottom-0 right-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl translate-x-1/4 translate-y-1/4 pointer-events-none"></div>
+</body></html>

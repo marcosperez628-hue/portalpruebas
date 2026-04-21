@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#3044f4",
+                      "secondary-fixed": "#93f2f2",
+                      "surface-bright": "#f7fafc",
+                      "on-error": "#ffffff",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "on-surface-variant": "#444556",
+                      "on-secondary-container": "#006e6e",
+                      "tertiary-fixed-dim": "#adcbda",
+                      "on-tertiary": "#ffffff",
+                      "inverse-surface": "#2d3133",
+                      "primary-container": "#3e51ff",
+                      "tertiary": "#385562",
+                      "on-primary": "#ffffff",
+                      "surface-container": "#ebeef0",
+                      "inverse-on-surface": "#eef1f3",
+                      "surface-container-low": "#f1f4f6",
+                      "inverse-primary": "#bdc2ff",
+                      "on-tertiary-container": "#cfeefe",
+                      "surface": "#f7fafc",
+                      "surface-dim": "#d7dadc",
+                      "background": "#f7fafc",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "surface-container-highest": "#e0e3e5",
+                      "outline": "#757688",
+                      "on-tertiary-fixed": "#001f2a",
+                      "secondary-container": "#90efef",
+                      "on-tertiary-fixed-variant": "#2e4b57",
+                      "secondary-fixed-dim": "#76d6d5",
+                      "on-primary-fixed": "#000865",
+                      "primary-fixed": "#dfe0ff",
+                      "primary": "#1b31e7",
+                      "surface-container-high": "#e5e9eb",
+                      "on-background": "#181c1e",
+                      "tertiary-container": "#506d7b",
+                      "on-secondary-fixed-variant": "#004f4f",
+                      "on-secondary": "#ffffff",
+                      "secondary": "#006a6a",
+                      "outline-variant": "#c5c5d9",
+                      "on-primary-container": "#e8e8ff",
+                      "error-container": "#ffdad6",
+                      "surface-variant": "#e0e3e5",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface": "#181c1e",
+                      "on-primary-fixed-variant": "#001ede",
+                      "tertiary-fixed": "#c9e7f7",
+                      "on-secondary-fixed": "#002020"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Top Navigation Anchor -->
+<header class="flex justify-between items-center px-8 py-4 w-full z-40 bg-[#f7fafc]">
+<div class="text-xl font-black tracking-tight text-[#3E51FF] font-headline">The Curator</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-500" data-icon="notifications">notifications</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<img alt="Employee Profile" data-alt="Professional portrait of a male HR manager in a clean office environment with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF7sErzCYtFDXNbjdUS8mYaf1yL8S_RFYTi7IlbMjUos_s_uDczTdr_ZWjPG1otyyTuU0t3C42jbo599PLYF0hhIhZwBfvT3giiwkEVbIi3ifStonI_5lafq5KO6z5kQD-tJBtaQ-ZzzHS_3mB2tXIQabU9cUWi-yPOuflotREg0YfBlCYoYNN_rgicocbH-ZFBDl39UAhwCE3YV8Gewtj14hLMn_dxvaaRQ2xFmRhSIinLj9V48hqS0cp8ryMzgWxl5g8U6Z36j9s"/>
+</div>
+</div>
+</header>
+<main class="max-w-4xl mx-auto py-12 px-6">
+<!-- Hero Section: Editorial Headline -->
+<section class="mb-16">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-[#FFF9C4] text-[#F57F17] font-label text-xs font-bold tracking-widest mb-6">
+                PENDIENTE
+            </div>
+<h1 class="font-headline text-5xl font-extrabold tracking-tight text-on-surface mb-4">
+                Tu solicitud está siendo revisada
+            </h1>
+<p class="font-body text-xl text-on-surface-variant leading-relaxed">
+                Hemos recibido tu petición correctamente. Estamos procesando la información para darte una respuesta lo antes posible.
+            </p>
+</section>
+<!-- Asymmetric Layout: Bento Grid Style -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-12">
+<!-- Request Detail Card -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-xl p-8 flex flex-col justify-between">
+<div>
+<h2 class="font-headline text-2xl font-bold mb-8">Detalles de la Solicitud</h2>
+<div class="space-y-6">
+<div class="flex justify-between items-center group">
+<span class="font-label text-sm uppercase tracking-wider text-on-surface-variant">Tipo de Solicitud</span>
+<span class="font-body font-semibold text-primary">Vacaciones Anuales</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label text-sm uppercase tracking-wider text-on-surface-variant">Fechas</span>
+<span class="font-body font-semibold">15 Jul — 30 Jul, 2024</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label text-sm uppercase tracking-wider text-on-surface-variant">Total Días</span>
+<span class="font-body font-semibold">12 días laborales</span>
+</div>
+</div>
+</div>
+<div class="mt-12 p-6 bg-surface-container-low rounded-xl">
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">
+                        Tu manager ya ha sido notificado y revisará tu solicitud pronto. Te avisaremos en cuanto haya una actualización.
+                    </p>
+</div>
+</div>
+<!-- Timeline Card -->
+<div class="md:col-span-5 bg-surface-container-low rounded-xl p-8">
+<h3 class="font-headline text-lg font-bold mb-8">Estado del Proceso</h3>
+<div class="relative space-y-10">
+<!-- Timeline Line -->
+<div class="absolute left-3 top-2 bottom-2 w-0.5 bg-outline-variant opacity-20"></div>
+<!-- Step 1 -->
+<div class="relative flex items-start gap-6">
+<div class="z-10 w-6 h-6 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px] text-on-secondary-fixed" data-icon="check" data-weight="fill">check</span>
+</div>
+<div>
+<p class="font-body font-bold text-sm">Solicitud Enviada</p>
+<p class="font-body text-xs text-on-surface-variant">Hoy, 09:42 AM</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex items-start gap-6">
+<div class="z-10 w-6 h-6 rounded-full bg-primary-container flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-white"></div>
+</div>
+<div>
+<p class="font-body font-bold text-sm text-primary">Revisión de Manager</p>
+<p class="font-body text-xs text-on-surface-variant">En progreso</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex items-start gap-6 opacity-40">
+<div class="z-10 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-outline"></div>
+</div>
+<div>
+<p class="font-body font-bold text-sm">Validación de HR</p>
+<p class="font-body text-xs text-on-surface-variant">Pendiente</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Call to Action Section -->
+<div class="flex flex-col items-center justify-center py-12 px-8 bg-surface-container-lowest rounded-xl border-l-4 border-primary">
+<h4 class="font-headline text-xl font-bold mb-2">¿Necesitas hacer algún cambio?</h4>
+<p class="font-body text-on-surface-variant mb-8 text-center max-w-md">
+                Puedes gestionar tus peticiones y ver el historial completo directamente desde tu panel de control.
+            </p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-4 rounded-xl font-headline font-bold tracking-wide transition-all hover:shadow-lg hover:shadow-primary/20 active:scale-95">
+                Ver estado en el Portal
+            </button>
+</div>
+<!-- Footer Editorial -->
+<footer class="mt-20 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+<div>
+<p class="font-headline font-black text-primary text-lg mb-1">The Curator</p>
+<p class="font-body text-xs text-on-surface-variant">© 2024 Workspace Solutions S.L. Todos los derechos reservados.</p>
+</div>
+<div class="flex gap-6">
+<a class="font-label text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">Centro de Ayuda</a>
+<a class="font-label text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">Políticas Internas</a>
+<a class="font-label text-xs text-on-surface-variant hover:text-primary transition-colors" href="#">Preferencias</a>
+</div>
+</footer>
+</main>
+<!-- Navigation Drawer Anchor (Desktop only, hidden by default on small screens) -->
+<aside class="hidden xl:flex fixed left-0 top-0 h-full w-64 bg-[#f1f4f6] flex-col p-6 z-50 transition-transform">
+<div class="mb-12 flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-white shadow-sm flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="dashboard">dashboard</span>
+</div>
+<div>
+<p class="font-manrope text-sm font-semibold tracking-wide text-on-surface">Alex Rivera</p>
+<p class="font-body text-[10px] text-on-surface-variant uppercase tracking-widest">HR Manager</p>
+</div>
+</div>
+<nav class="space-y-2">
+<div class="flex items-center gap-4 px-4 py-3 rounded-lg text-slate-600 hover:bg-white/50 transition-colors">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-manrope text-sm font-semibold">Dashboard</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 rounded-lg text-[#3E51FF] bg-[#ffffff] shadow-sm border-l-4 border-[#3E51FF]">
+<span class="material-symbols-outlined" data-icon="pending_actions">pending_actions</span>
+<span class="font-manrope text-sm font-semibold">Requests</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 rounded-lg text-slate-600 hover:bg-white/50 transition-colors">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span class="font-manrope text-sm font-semibold">Documents</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 rounded-lg text-slate-600 hover:bg-white/50 transition-colors">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-manrope text-sm font-semibold">Team</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 rounded-lg text-slate-600 hover:bg-white/50 transition-colors mt-12">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-manrope text-sm font-semibold">Settings</span>
+</div>
+</nav>
+</aside>
+</body></html>

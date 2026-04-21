@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestión de Gastos - Digital Curator</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e0e3e5",
+                        "on-surface": "#181c1e",
+                        "outline-variant": "#c5c5d9",
+                        "surface-container": "#ebeef0",
+                        "on-primary-fixed-variant": "#001ede",
+                        "surface-tint": "#3044f4",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#eef1f3",
+                        "surface-dim": "#d7dadc",
+                        "surface-container-low": "#f1f4f6",
+                        "surface-container-high": "#e5e9eb",
+                        "surface-bright": "#f7fafc",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#bdc2ff",
+                        "surface": "#f7fafc",
+                        "on-tertiary-container": "#cfeefe",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-secondary-fixed": "#002020",
+                        "tertiary-fixed": "#c9e7f7",
+                        "secondary": "#006a6a",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "secondary-container": "#90efef",
+                        "background": "#f7fafc",
+                        "tertiary-container": "#506d7b",
+                        "surface-container-highest": "#e0e3e5",
+                        "secondary-fixed": "#93f2f2",
+                        "on-primary-container": "#e8e8ff",
+                        "tertiary": "#385562",
+                        "primary-container": "#3e51ff",
+                        "outline": "#757688",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#444556",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "on-background": "#181c1e",
+                        "primary": "#1b31e7",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#006e6e",
+                        "primary-fixed": "#dfe0ff",
+                        "inverse-surface": "#2d3133",
+                        "on-primary-fixed": "#000865"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #1b31e7 0%, #3e51ff 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-background min-h-screen">
+<!-- Shared TopAppBar -->
+<div class="flex items-center bg-surface p-4 pb-2 justify-between">
+<div class="text-on-surface flex size-12 shrink-0 items-center" data-icon="List" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">list</span>
+</div>
+<h2 class="text-on-surface text-lg font-headline font-bold leading-tight tracking-[-0.015em] flex-1">Gastos</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded h-12 bg-transparent text-on-surface gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<div class="text-on-surface" data-icon="Bell" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">doorbell</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Main Content Container -->
+<main class="px-6 pb-24 max-w-2xl mx-auto">
+<!-- Monthly Summary (Editorial Hero) -->
+<section class="mt-4 mb-10">
+<div class="bg-surface-container-low rounded-xl p-8 relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-on-surface-variant font-label text-sm tracking-wider uppercase mb-2">Total de Octubre</p>
+<h1 class="text-on-surface font-headline text-5xl font-extrabold tracking-tight">€1.250,00</h1>
+<div class="mt-4 flex items-center gap-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-semibold">-5% vs mes pasado</span>
+<span class="text-on-surface-variant text-sm">Presupuesto restante: €750</span>
+</div>
+</div>
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined text-[160px]">receipt</span>
+</div>
+</div>
+</section>
+<!-- Action Button -->
+<section class="mb-10">
+<button class="primary-gradient w-full py-5 rounded-xl shadow-lg flex items-center justify-center gap-3 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-on-primary">add_circle</span>
+<span class="text-on-primary font-headline font-bold text-lg">Registrar Gasto</span>
+</button>
+</section>
+<!-- Categories Section -->
+<section class="mb-10">
+<h3 class="text-on-surface font-headline text-xl font-bold mb-6">Categorías</h3>
+<div class="grid grid-cols-4 gap-4">
+<div class="flex flex-col items-center gap-2">
+<div class="size-16 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="ForkKnife">restaurant</span>
+</div>
+<span class="text-xs font-medium text-on-surface">Comida</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-16 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="Car">directions_car</span>
+</div>
+<span class="text-xs font-medium text-on-surface">Transporte</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-16 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="Ticket">confirmation_number</span>
+</div>
+<span class="text-xs font-medium text-on-surface">Ocio</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-16 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="Pulse">medical_services</span>
+</div>
+<span class="text-xs font-medium text-on-surface">Salud</span>
+</div>
+</div>
+</section>
+<!-- Recent Transactions -->
+<section class="space-y-4">
+<div class="flex items-end justify-between mb-4">
+<h3 class="text-on-surface font-headline text-xl font-bold">Transacciones Recientes</h3>
+<span class="text-primary text-sm font-semibold cursor-pointer">Ver todo</span>
+</div>
+<!-- Transaction Card 1: Approved -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center justify-between group">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">shopping_cart</span>
+</div>
+<div>
+<h4 class="text-on-surface font-bold">Supermercado Central</h4>
+<p class="text-on-surface-variant text-sm">Hace 2 horas • Comida</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-on-surface font-bold">€125,50</p>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-secondary-fixed text-on-secondary-fixed">
+                        Aprobado
+                    </span>
+</div>
+</div>
+<!-- Transaction Card 2: Pending -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">gas_meter</span>
+</div>
+<div>
+<h4 class="text-on-surface font-bold">Gasolinera Shell</h4>
+<p class="text-on-surface-variant text-sm">Ayer, 18:30 • Transporte</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-on-surface font-bold">€45,00</p>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-tertiary-fixed text-on-tertiary-fixed">
+                        Pendiente
+                    </span>
+</div>
+</div>
+<!-- Transaction Card 3: Rejected -->
+<div class="bg-surface-container-lowest p-5 rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-xl bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">home_repair_service</span>
+</div>
+<div>
+<h4 class="text-on-surface font-bold">Mantenimiento Oficina</h4>
+<p class="text-on-surface-variant text-sm">24 Oct • Otros</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-on-surface font-bold">€310,00</p>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-error-container text-on-error-container">
+                        Rechazado
+                    </span>
+</div>
+</div>
+</section>
+</main>
+<!-- Shared BottomNavBar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-surface border-t border-outline-variant/20 px-4 pb-3 pt-2 z-50">
+<div class="flex gap-2 max-w-2xl mx-auto">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary/60" href="#">
+<div class="flex h-8 items-center justify-center" data-icon="House" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Inicio</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-on-surface" href="#">
+<div class="flex h-8 items-center justify-center" data-icon="Receipt" data-size="24px" data-weight="fill">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">receipt</span>
+</div>
+<p class="text-xs font-bold leading-normal tracking-[0.015em]">Gastos</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary/60" href="#">
+<div class="flex h-8 items-center justify-center" data-icon="ChartPie" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">pie_chart</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Presupuesto</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary/60" href="#">
+<div class="flex h-8 items-center justify-center" data-icon="User" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Perfil</p>
+</a>
+</div>
+</nav>
+</body></html>

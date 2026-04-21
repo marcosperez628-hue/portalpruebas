@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Recordatorio: Firma Pendiente</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#000865",
+                        "tertiary-container": "#506d7b",
+                        "surface-container-high": "#e5e9eb",
+                        "secondary": "#006a6a",
+                        "inverse-surface": "#2d3133",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#181c1e",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "on-secondary-fixed": "#002020",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f7fafc",
+                        "secondary-container": "#90efef",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#dfe0ff",
+                        "on-background": "#181c1e",
+                        "surface": "#f7fafc",
+                        "on-secondary-container": "#006e6e",
+                        "on-surface-variant": "#444556",
+                        "tertiary-fixed": "#c9e7f7",
+                        "primary": "#1b31e7",
+                        "tertiary": "#385562",
+                        "inverse-primary": "#bdc2ff",
+                        "background": "#f7fafc",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#3e51ff",
+                        "surface-container-highest": "#e0e3e5",
+                        "outline-variant": "#c5c5d9",
+                        "on-primary-fixed-variant": "#001ede",
+                        "secondary-fixed": "#93f2f2",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "surface-tint": "#3044f4",
+                        "on-primary-container": "#e8e8ff",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f1f4f6",
+                        "on-tertiary-container": "#cfeefe",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "surface-dim": "#d7dadc",
+                        "outline": "#757688",
+                        "surface-container": "#ebeef0",
+                        "surface-variant": "#e0e3e5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="bg-[#f7fafc] dark:bg-slate-900 flex justify-between items-center w-full px-6 py-4 fixed top-0 z-50">
+<div class="flex items-center gap-3">
+<span class="font-['Manrope'] font-black text-[#3E51FF] text-xl">Firma de Documentos</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-500 hover:bg-[#e5e9eb] p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Profile" data-alt="Professional headshot of a business user in a clean office setting with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxmjUdDeAXqZMTdfXlNvNH1Zo30MVROnyAXYTqt6VmV_0iNWzmeoBLgBrKdejfcxkqKBSztmC-tQaXf7SikvVqmOaNCPiXRMETUD4-FMe9NUFX90pIi1bhTaP1Sf9O4YOJHhZFNcdC63AtG1JtKcnBbVtGg7oGQa_VxanduRzZWoyRZjJ0chp4PsVON44VWW_4nbDlxF2ytzN5E_ya0_epqGBPsGvvncnprxVnERCbhWaK0Xjsow0n8-jegOTDbYr04yxzD0oZBA6_"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 max-w-4xl mx-auto min-h-screen">
+<!-- Notification Canvas -->
+<div class="bg-surface-container-low rounded-[2rem] p-8 md:p-12 shadow-sm relative overflow-hidden">
+<!-- Decorative Gradient Shape -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<!-- Status Badge -->
+<div class="mb-8 px-4 py-1 bg-tertiary-container/10 text-tertiary-container rounded-full inline-flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="pending_actions">pending_actions</span>
+<span class="font-label text-xs font-bold uppercase tracking-widest">Acción Requerida</span>
+</div>
+<h1 class="font-headline text-4xl md:text-5xl font-extrabold text-on-surface tracking-tight mb-6">
+                    Recordatorio: Firma Pendiente
+                </h1>
+<!-- Glassmorphism Card for Content -->
+<div class="glass-panel w-full max-w-2xl rounded-3xl p-8 mb-10 text-left shadow-xl shadow-on-surface/5">
+<p class="text-on-surface-variant text-lg leading-relaxed mb-6">
+                        Hola <span class="font-bold text-on-surface">[Nombre]</span>, te recordamos que tienes un documento pendiente de firma:
+                    </p>
+<div class="bg-surface-container-lowest border border-outline-variant/20 rounded-2xl p-6 mb-8 flex items-center gap-5">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="description">description</span>
+</div>
+<div>
+<p class="font-headline font-bold text-xl text-on-surface">[Nombre del Documento]</p>
+<p class="text-sm text-slate-500">Expira en 48 horas</p>
+</div>
+</div>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                        Tu firma es necesaria para completar el trámite correspondiente. Este proceso es seguro y solo tomará un par de minutos.
+                    </p>
+<a class="block w-full text-center py-5 px-8 bg-gradient-to-r from-primary to-primary-container text-white font-headline font-bold text-lg rounded-xl shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform active:scale-95" href="#">
+                        Revisar y Firmar Documento
+                    </a>
+</div>
+<!-- Bento Grid Style Info -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-2xl">
+<div class="bg-surface-container-lowest p-6 rounded-2xl text-left">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="verified_user" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h3 class="font-headline font-bold text-on-surface mb-2">Seguridad Legal</h3>
+<p class="text-sm text-on-surface-variant">Firmas con validez legal garantizada bajo estándares internacionales.</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl text-left">
+<span class="material-symbols-outlined text-primary mb-3" data-icon="cloud_done" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+<h3 class="font-headline font-bold text-on-surface mb-2">Almacenamiento</h3>
+<p class="text-sm text-on-surface-variant">Una copia firmada será enviada a tu correo y guardada en tu panel.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="mt-12 text-center text-slate-500 space-y-4">
+<p class="font-label text-sm">Gestionado por <span class="font-bold text-on-surface-variant">The Workspace</span></p>
+<div class="flex justify-center gap-6 text-xs uppercase tracking-widest font-semibold opacity-60">
+<a class="hover:text-primary transition-colors" href="#">Privacidad</a>
+<a class="hover:text-primary transition-colors" href="#">Términos</a>
+<a class="hover:text-primary transition-colors" href="#">Soporte</a>
+</div>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_-12px_40px_rgba(24,28,30,0.06)] rounded-t-3xl md:hidden">
+<div class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 hover:text-[#3E51FF] transition-transform duration-200 active:scale-90">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[11px] font-medium">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#3E51FF] text-white rounded-2xl px-4 py-2 transition-transform duration-200 active:scale-90">
+<span class="material-symbols-outlined" data-icon="edit_document">edit_document</span>
+<span class="font-['Inter'] text-[11px] font-medium">Pendientes</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 hover:text-[#3E51FF] transition-transform duration-200 active:scale-90">
+<span class="material-symbols-outlined" data-icon="task_alt">task_alt</span>
+<span class="font-['Inter'] text-[11px] font-medium">Firmados</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 hover:text-[#3E51FF] transition-transform duration-200 active:scale-90">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Inter'] text-[11px] font-medium">Ajustes</span>
+</div>
+</nav>
+</body></html>

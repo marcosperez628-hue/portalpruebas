@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "background": "#f7fafc",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "inverse-surface": "#2d3133",
+                    "on-background": "#181c1e",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "tertiary": "#385562",
+                    "primary-fixed": "#dfe0ff",
+                    "outline": "#757688",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "primary-container": "#3e51ff",
+                    "surface-container-high": "#e5e9eb",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "secondary-fixed": "#93f2f2",
+                    "on-error-container": "#93000a",
+                    "surface-bright": "#f7fafc",
+                    "surface-variant": "#e0e3e5",
+                    "tertiary-container": "#506d7b",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#001f2a",
+                    "on-secondary-container": "#006e6e",
+                    "primary": "#1b31e7",
+                    "inverse-primary": "#bdc2ff",
+                    "outline-variant": "#c5c5d9",
+                    "on-surface": "#181c1e",
+                    "on-error": "#ffffff",
+                    "surface": "#f7fafc",
+                    "surface-tint": "#3044f4",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-primary-fixed-variant": "#001ede",
+                    "on-primary": "#ffffff",
+                    "secondary": "#006a6a",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "on-primary-fixed": "#000865",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#ebeef0",
+                    "inverse-on-surface": "#eef1f3",
+                    "on-secondary-fixed": "#002020",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-primary-container": "#e8e8ff",
+                    "secondary-container": "#90efef",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f1f4f6",
+                    "tertiary-fixed": "#c9e7f7",
+                    "surface-dim": "#d7dadc",
+                    "on-surface-variant": "#444556"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f7fafc]/80 backdrop-blur-xl flex items-center justify-between px-8 py-4 w-full shadow-[0_12px_40px_rgba(24,28,30,0.06)]">
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="Employee Profile" class="w-full h-full object-cover" data-alt="professional headshot of a smiling young man in a clean studio setting with soft neutral lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTQrSsGeSqp0_uF8TY__QgjgFE0nNv8D7gWo5sg-I71RgG7Z1PF5b3GBdhlNwWnbndGu7Twq3H6nbLLbNCUQMbph9LV4OPSW8YBHAajIhpFsx1elSfDTSJ9QSXvokvalcZgUw8hIzMKYd_IOANPcouTlEo9ptPjFFl62Rrj7Y9_vlWvcBGnu7q6LN64hYzVkIRaKvCU5MicE7-w-Vq3icE1CySfBnkNZu0CMW3ofvHQjuOFLFk1Ux2rI94cA_-BXKv3S8a6yWRKX4l"/>
+</div>
+<span class="text-[#181c1e] font-extrabold tracking-tighter text-2xl ml-2 font-headline">The Curator LMS</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface opacity-70 hover:bg-[#e5e9eb] transition-colors p-2 rounded-xl">notifications</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-md mx-auto">
+<!-- Title Anchor -->
+<section class="mb-10">
+<h1 class="font-headline font-bold text-4xl tracking-tight text-on-background">Mi Formación</h1>
+<p class="text-on-surface-variant text-sm mt-2 font-medium">Potencia tu talento con aprendizaje curado.</p>
+</section>
+<!-- Bento Progress Summary -->
+<section class="grid grid-cols-2 gap-4 mb-10">
+<div class="col-span-2 bg-primary-container p-6 rounded-xl flex flex-col justify-between relative overflow-hidden h-40">
+<div class="z-10">
+<span class="text-on-primary-container text-xs font-bold uppercase tracking-widest block mb-1">Tu Objetivo Mensual</span>
+<h3 class="text-white text-2xl font-bold font-headline leading-tight">85% Completado</h3>
+</div>
+<div class="z-10 flex items-center gap-2">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="text-white text-sm font-medium">3 cursos finalizados esta semana</span>
+</div>
+<!-- Aesthetic Background Gradient -->
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-white/10 rounded-full blur-3xl"></div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl flex flex-col gap-2">
+<span class="text-on-surface-variant text-[10px] uppercase font-bold tracking-widest">En curso</span>
+<span class="text-3xl font-black font-headline text-primary">12</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-xl flex flex-col gap-2">
+<span class="text-on-surface-variant text-[10px] uppercase font-bold tracking-widest">Completados</span>
+<span class="text-3xl font-black font-headline text-secondary">48</span>
+</div>
+</section>
+<!-- Active Courses Horizontal List -->
+<section class="mb-12">
+<div class="flex justify-between items-end mb-6">
+<h2 class="font-headline font-bold text-xl tracking-tight">Continuar Aprendiendo</h2>
+<span class="text-primary text-xs font-bold uppercase tracking-widest">Ver todos</span>
+</div>
+<div class="flex gap-6 overflow-x-auto no-scrollbar pb-4 snap-x">
+<!-- Course Card 1 -->
+<div class="min-w-[280px] snap-center bg-surface-container-lowest rounded-xl overflow-hidden group active:scale-95 transition-all">
+<div class="h-40 relative">
+<img alt="Liderazgo Moderno" class="w-full h-full object-cover" data-alt="diverse team of creative professionals collaborating around a large table in a bright modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUtqJzKI_0o8ts8bRSJV3aO_V3uY2sdJ4kchfrqtk19xEy74hN7vG2JnPhzZ_dmbkMlSNzedH2oVnH5Nl1Z-o-YpLgegLd5cFTz7jJD8Yq8N62VxM5GA3QMpQJrdv15GdDU5-REvmiRKcZq9w3H04WXlbZnYYN9jsc6xaj0KBnehv-3Vf9HNSN9e4aXv9iF1d9p66RWL0Z1YQc2SVoa3nUfBMxOQnTyKMCRoqzl_XhnmP7etkmcA8TP0XF57kxO44X3bpZH94fGYmY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-4 right-4">
+<span class="bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Estrategia</span>
+</div>
+</div>
+<div class="p-4">
+<h4 class="font-headline font-bold text-base leading-snug mb-3">Liderazgo Ágil en Entornos Remotos</h4>
+<div class="flex items-center justify-between mb-2">
+<span class="text-on-surface-variant text-xs">Progreso</span>
+<span class="text-primary text-xs font-bold">65%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high rounded-full">
+<div class="h-full bg-primary rounded-full" style="width: 65%"></div>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="min-w-[280px] snap-center bg-surface-container-lowest rounded-xl overflow-hidden group active:scale-95 transition-all">
+<div class="h-40 relative">
+<img alt="Data Science" class="w-full h-full object-cover" data-alt="high-tech workspace with multiple glowing computer monitors showing complex data visualizations and code" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfcMWqBjGX42-woqfufX4mXE1e-WFDKLAJVwSS-2wA2_sYrgeJ_6JY7CxexwdAbmTWLAV98GCNIBTU6XIu3U58urgWLcfBiJN27t-0QnJo1RqIFMpFa_15dYE9kQKQCuTCUsWU5LCZ-QZkpDIhIze_bAMCLVqnt3EgwUu_VcsBuzpZLEq-zm0jaSYf5G_f789WHJBZ3MEdzgFrbXVTTQl1jpfElfp13T_hhWztEHSc3o9LS98adOg9F_Ew0H4AOWtDgFSeozPJjGPb"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-4 right-4">
+<span class="bg-primary-fixed text-on-primary-fixed text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Tecnología</span>
+</div>
+</div>
+<div class="p-4">
+<h4 class="font-headline font-bold text-base leading-snug mb-3">Fundamentos de Análisis de Datos</h4>
+<div class="flex items-center justify-between mb-2">
+<span class="text-on-surface-variant text-xs">Progreso</span>
+<span class="text-primary text-xs font-bold">30%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-high rounded-full">
+<div class="h-full bg-primary rounded-full" style="width: 30%"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Requests Section -->
+<section class="mb-12 bg-surface-container-low p-6 rounded-xl">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<h2 class="font-headline font-bold text-xl tracking-tight">Mis Solicitudes</h2>
+</div>
+<div class="space-y-3">
+<!-- Request Item 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center justify-between">
+<div>
+<p class="text-sm font-bold text-on-surface">Certificación AWS Architect</p>
+<p class="text-[10px] text-on-surface-variant font-medium">Externo • 12 Oct</p>
+</div>
+<span class="bg-tertiary-container text-on-tertiary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Pendiente</span>
+</div>
+<!-- Request Item 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl flex items-center justify-between">
+<div>
+<p class="text-sm font-bold text-on-surface">Workshop: Storytelling</p>
+<p class="text-[10px] text-on-surface-variant font-medium">Interno • 08 Oct</p>
+</div>
+<span class="bg-secondary-fixed text-on-secondary-container text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">Aprobado</span>
+</div>
+</div>
+</section>
+<!-- Featured Catalog -->
+<section class="mb-8">
+<h2 class="font-headline font-bold text-xl tracking-tight mb-6">Explorar Destacados</h2>
+<div class="flex gap-2 mb-6 overflow-x-auto no-scrollbar">
+<button class="bg-primary text-white px-5 py-2 rounded-full text-xs font-bold whitespace-nowrap">Todo</button>
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-2 rounded-full text-xs font-bold whitespace-nowrap">Soft Skills</button>
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-2 rounded-full text-xs font-bold whitespace-nowrap">Diseño</button>
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-2 rounded-full text-xs font-bold whitespace-nowrap">Ventas</button>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="flex gap-4 p-4 bg-surface-container-lowest rounded-xl items-center">
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0">
+<img alt="Communication" class="w-full h-full object-cover" data-alt="abstract close-up of colorful crystal glass textures with refracted light and soft bokeh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArhjHmmQFdlToYrNsgVId2rUas5_ScgJWv4q885mssXCkAz-0oGelfajzrE5brA8vbahBipt04-xlGgEDSBXT7iFL_SAht8zb_9wcENrDlKG4vURqUwjCQo7mz9eIdyyGjdCpVtZUZf3wU3ymrwMsVr0yUU9XsO-6_TrGDxCP7wIYr4--nP7V55o7hOSFYXzWtliD-H-yG3ipxW6vIiw9h-34vOwPHdt6aFFpeghYBmkyCrzrXbh6d2e6TAku9gEfZhS4801sw_LQo"/>
+</div>
+<div>
+<h5 class="text-sm font-bold leading-tight mb-1">Comunicación Persuasiva</h5>
+<p class="text-xs text-on-surface-variant mb-2">4 módulos • Intermedio</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] font-bold">4.9</span>
+</div>
+</div>
+</div>
+<div class="flex gap-4 p-4 bg-surface-container-lowest rounded-xl items-center">
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0">
+<img alt="Tech" class="w-full h-full object-cover" data-alt="minimalist overhead shot of a sleek keyboard and smartphone on a light wood desk surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuSKoKDF0WBMnL0gOWnVZT0kZYC3n5SUfXpDr5hnuHLHeCBQs_WpkWK8cbDVNvPxAYvwrIZRR8qT4aq1gKa3s4GOfHLKRn65QD7Tw_07bmFyvheyuHBGeBjAC2d7uwRBZsw0bAGCy7PzsHBH12J_NakZB-jkb-i0evJtbOPB4dk1qWGD_mq7QmyfRrsoxvWnjfhrPIA0cHBms0WjkUXFj13rIOqiRy67v_ZjaKxqEwM2wsWBQ0LMMQNs6ah7oSyYDEfuwvHTJLzqxn"/>
+</div>
+<div>
+<h5 class="text-sm font-bold leading-tight mb-1">Inteligencia Artificial 101</h5>
+<p class="text-xs text-on-surface-variant mb-2">6 módulos • Básico</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] font-bold">4.7</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 z-50 bg-[#ffffff]/90 backdrop-blur-2xl shadow-2xl rounded-t-3xl">
+<a class="bg-[#3E51FF] text-white rounded-2xl px-4 py-2 flex flex-col items-center justify-center active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="school" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Learn</span>
+</a>
+<a class="text-[#506d7b] flex flex-col items-center justify-center hover:opacity-80 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="search">search</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Catalog</span>
+</a>
+<a class="text-[#506d7b] flex flex-col items-center justify-center hover:opacity-80 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="add_circle">add_circle</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Create</span>
+</a>
+<a class="text-[#506d7b] flex flex-col items-center justify-center hover:opacity-80 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl" data-icon="verified">verified</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-widest font-bold mt-1">Approve</span>
+</a>
+</nav>
+</body></html>

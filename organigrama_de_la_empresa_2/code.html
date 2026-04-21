@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#bdc2ff",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "surface-dim": "#d7dadc",
+                    "secondary-container": "#90efef",
+                    "surface": "#f7fafc",
+                    "tertiary": "#385562",
+                    "inverse-surface": "#2d3133",
+                    "tertiary-fixed": "#c9e7f7",
+                    "outline": "#757688",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "surface-container-low": "#f1f4f6",
+                    "primary-fixed": "#dfe0ff",
+                    "inverse-on-surface": "#eef1f3",
+                    "primary-container": "#3e51ff",
+                    "on-surface": "#181c1e",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "outline-variant": "#c5c5d9",
+                    "surface-bright": "#f7fafc",
+                    "on-primary-fixed": "#000865",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#006a6a",
+                    "on-primary-fixed-variant": "#001ede",
+                    "on-background": "#181c1e",
+                    "on-secondary-fixed": "#002020",
+                    "surface-tint": "#3044f4",
+                    "background": "#f7fafc",
+                    "surface-container-high": "#e5e9eb",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary": "#1b31e7",
+                    "on-tertiary-fixed": "#001f2a",
+                    "surface-container": "#ebeef0",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#e8e8ff",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-secondary-container": "#006e6e",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#93f2f2",
+                    "tertiary-container": "#506d7b",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#444556",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#bdc2ff",
+                    "surface-variant": "#e0e3e5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Manrope', sans-serif; }
+        .glass-header { backdrop-filter: blur(20px); }
+        /* Hierarchical Lines */
+        .org-line-v { width: 2px; background-color: #c5c5d933; margin: 0 auto; height: 32px; }
+        .org-line-h { height: 2px; background-color: #c5c5d933; position: absolute; top: 0; left: 50%; transform: translateX(-50%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 left-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-fixed">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a young executive woman with a friendly expression in a modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVPQDIDCTD60VYBjLdwNPpF-Jl-ENTWK_TcnQsgPHENQzbjEx5Ig8Te64qqcoR2PCEB5w-1djweNbWeZA4v15jwoH536CRidPAd_caA-k_80j-CSiVdDhBPkgibu9kt42S5qSihbpTAKZzYCzkD-uxssd6ywrdeDOnfFK5CMuhzf5AokXo7s4BHiOplBKKkXfJ9viWwOeYupQFqkYqi5Y1vroutc3OdhElnk7F2CLb07oR3D80QydQwYHkVblperPem3NYbMJyfGFG"/>
+</div>
+<h1 class="font-['Manrope'] font-bold tracking-tight text-slate-900 dark:text-slate-50 text-xl">Curated Workspace</h1>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-indigo-600 dark:text-indigo-400">search</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-6 max-w-screen-2xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="text-4xl md:text-5xl font-extrabold font-headline tracking-tighter text-on-surface mb-2">Organigrama</h2>
+<p class="text-on-surface-variant max-w-md font-body leading-relaxed">
+                        Explora la estructura de talento de la organización y conecta con tus colaboradores de manera visual e intuitiva.
+                    </p>
+</div>
+<!-- Search & Filter Controls -->
+<div class="w-full md:w-auto flex flex-col gap-4">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors">person_search</span>
+<input class="w-full md:w-80 pl-12 pr-4 py-3 bg-surface-container-lowest border-none outline outline-2 outline-outline-variant/20 focus:outline-primary rounded-xl font-body transition-all" placeholder="Buscar por nombre o cargo..." type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- View Switcher Tabs -->
+<nav class="flex p-1.5 bg-surface-container-low rounded-2xl w-fit mb-12">
+<button class="px-8 py-2.5 rounded-xl font-headline font-bold text-sm bg-surface-container-lowest text-primary shadow-sm transition-all">Empresa</button>
+<button class="px-8 py-2.5 rounded-xl font-headline font-semibold text-sm text-on-surface-variant hover:text-on-surface transition-all">Departamento</button>
+<button class="px-8 py-2.5 rounded-xl font-headline font-semibold text-sm text-on-surface-variant hover:text-on-surface transition-all">Equipo</button>
+</nav>
+<!-- Hierarchy Tree Visualization -->
+<div class="flex flex-col items-center">
+<!-- Root Node (CEO) -->
+<div class="relative flex flex-col items-center">
+<a class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_40px_rgba(24,28,30,0.06)] flex flex-col items-center text-center w-64 group hover:bg-surface-container-high hover:shadow-lg hover:-translate-y-1 transition-all duration-300 block cursor-pointer" href="#">
+<div class="w-20 h-20 rounded-full mb-4 ring-4 ring-primary/10 overflow-hidden group-hover:ring-primary/20 transition-all">
+<img class="w-full h-full object-cover" data-alt="mature professional man with glasses and grey hair, creative director appearance, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArlDj2V2inCge3RkEeIAtxXKVkLtw6AnHf1RrS9gOoxN6SWMpAi0GpEvWXBLPoENt95LLqnDVFgJiwBvfg_yZiijy02yIoBHAaddMBxY-1OTa7X7O9Gn8V2mQSQYAGrZdZRUbkvtNkXoVdAsywtVktEu27LwFhfOBxA3MinOTzq6CIPUCKQvsWUYLrYrJqsq13uV9TGagnTm9VxRBMbyHnrX3wHMZM7ODqiFlwt8sseNvTQBLUaazrUwa9kiL3e0ECr4o2AylP4dcP"/>
+</div>
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-container text-[10px] font-bold uppercase tracking-widest rounded-full mb-2">Ejecutivo</span>
+<h3 class="font-headline font-bold text-lg text-on-surface">Alejandro Sanz</h3>
+<p class="text-sm text-on-surface-variant font-body mb-3">Chief Executive Officer</p>
+<div class="flex gap-1.5">
+<span class="px-2 py-0.5 bg-tertiary-container/20 text-tertiary text-[11px] font-semibold rounded-lg">Estrategia</span>
+</div>
+</a>
+<!-- Vertical Line -->
+<div class="org-line-v"></div>
+</div>
+<!-- Level 1 (Directors) -->
+<div class="relative pt-8">
+<!-- Horizontal Connecting Line -->
+<div class="absolute top-0 left-[25%] right-[25%] h-[2px] bg-outline-variant/20"></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 relative">
+<!-- Director 1 (Left) -->
+<div class="flex flex-col items-center">
+<div class="org-line-v -mt-8 mb-0"></div>
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_8px_30px_rgba(24,28,30,0.04)] flex flex-col items-center text-center w-60 group hover:bg-surface-container-high transition-all">
+<div class="w-16 h-16 rounded-full mb-3 ring-2 ring-primary/5 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="confident professional woman in smart business attire, minimalist office background, high key lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhLZCB5s-Wxz8pHpKtflLfBImB8Rd9kw1F8slRVyE2txf5gPMQvyEFdtz5tYOWNHF5NIRghGuGbByPIA3Q_UEUaH7TlvTjg-cXFeEUpp6cOT7JHPfxlrPiU_WQs2s-2PwEyEJrXmJeTx5jsgKe63asFO-4-mDePXdDlFVzt_BiVyQ3RfqrX5NfsFXjFwLZsbgpOrYww-vmmHjefd6XvDX_nvYJGd_2k9cYxRPQJEhzWgKKKhTMntQFFfJzyHdbOwvGjh5_FLiq0juO"/>
+</div>
+<h3 class="font-headline font-bold text-base text-on-surface">Marta Domínguez</h3>
+<p class="text-xs text-on-surface-variant font-body mb-2">Directora de Operaciones</p>
+<span class="px-2 py-0.5 bg-primary-fixed-dim/30 text-primary text-[10px] font-bold rounded-lg">OPERACIONES</span>
+</div>
+<div class="org-line-v"></div>
+<!-- Level 2 Sub-nodes -->
+<div class="grid grid-cols-1 gap-6 pt-6">
+<div class="bg-surface-container-lowest px-4 py-3 rounded-xl flex items-center gap-3 w-56 shadow-sm">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="friendly man in denim shirt, casual professional portrait, warm natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbdVPhWZ4kVZX7BnGcMMp8GvEbeKH__58Hjlody9SAepPrhbWHfUhJvvsKayFvkZ4YfGy1IxZAg8-wq3Kckm6Q7oy4mB_z-lm9hrHm2YfDDgo_QZo4KX9VMWEGwH_XhrzFHSrk5e0etldjlNkosWfk9ldlXVhSZjNACPFCm5MjOTkyh2ZBuys_kg_ik0fNPZIRc-DBPRqw1HAMLiC9F4dNMkGieDGH39GcJU1NNw5YLTmU5_wE-gtcEhjBs2unMl_RyRzsAG8apSIO"/>
+<div>
+<p class="text-sm font-headline font-bold">Hugo Torres</p>
+<p class="text-[10px] text-on-surface-variant">Logística Senior</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Director 2 (Center) -->
+<div class="flex flex-col items-center">
+<div class="org-line-v -mt-8 mb-0"></div>
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_8px_30px_rgba(24,28,30,0.04)] flex flex-col items-center text-center w-60 ring-2 ring-primary-container/20">
+<div class="w-16 h-16 rounded-full mb-3 ring-2 ring-primary/10 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="middle-aged man in blue suit, sharp corporate headshot, urban window background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ3JDLHLsmsgbu9sGXUqXzprYcWU60wNIS-RmjkGvsmQohN5X0cW4uIcOM5iCAQKMyDWr1vX0PAEuwvSAnypdHuW3ObC4XKDxZlp3zogLGlAciAGKBtyU2lmdtiGLThWpclxg0uA9MOtBbVKjD4nIx2IVQXfjS32Nn3EGbJlg4uSAQuLo4DZJ4bSBZ29lvqs9pBSyCdo4l4yPBrWjGNfcOpDxmN8wsLsb5z7BudMTaynhG-5oIgaWWfqcxjoZsAppAE_9BrpDRILap"/>
+</div>
+<h3 class="font-headline font-bold text-base text-on-surface">Javier Ruiz</h3>
+<p class="text-xs text-on-surface-variant font-body mb-2">Director de Ingeniería</p>
+<span class="px-2 py-0.5 bg-primary-fixed-dim/30 text-primary text-[10px] font-bold rounded-lg">TECNOLOGÍA</span>
+</div>
+<div class="org-line-v"></div>
+<!-- Level 2 Sub-nodes -->
+<div class="grid grid-cols-1 gap-6 pt-6">
+<div class="bg-surface-container-lowest px-4 py-3 rounded-xl flex items-center gap-3 w-56 shadow-sm border-l-4 border-primary">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="creative woman with glasses looking at camera, designer aesthetic, soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgl-n5Dx-dEEF-Z_RCziw1BBV8Hpr-7VdG5dyI47jhoHFNWC1PsEpT0SWru_8g2WjKs9MV87N5Zc1rTzgUkrHGrX_k4ky-vfmh_Iwkbwmu3qf39e5d6LCAIK8w1Ek3JfINOC4KQ2Y-nAtL5aiAGvvD2FQZf0gHvZak-BjLjSg8Uwo44tGzpoMwQ4ucbCMQUVW9aBwDb1yj2ZT4UeuWjbVaMviTPNS36BIMlyIEaPxOJ8sUmvGbMSTsbCbHTBp4eaBgDwYinbmze9uI"/>
+<div>
+<p class="text-sm font-headline font-bold">Sofía Méndez</p>
+<p class="text-[10px] text-on-surface-variant">Lead Product Designer</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest px-4 py-3 rounded-xl flex items-center gap-3 w-56 shadow-sm">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="man in black turtleneck, clean portrait style, professional and confident" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-DE3M6HL-P9_khGtsT-lJ8H9bblmswG6Fh87ZjkCBJNm28v0A8Zz2LnQ4oju2EVbu68n6nVIzgB-C8-oYqqWGSojV2ExDjOwRLSA4YOYTUOwemcz97FnIxK-86rJKqVQcXBa4S3jdxL9Yh04dng6ZZ_tHyrgIqGiwzD3w4TID6YzkZXcKiI_HuHUvfLbNGIreUsCdkcgLse7mLwkWd3nppOFM0424tfvwI80rJEQDbQsc60scdHdfyY7dUUxbVgp2-a6NDgo71zjT"/>
+<div>
+<p class="text-sm font-headline font-bold">Marcos Gil</p>
+<p class="text-[10px] text-on-surface-variant">Engineering Lead</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Director 3 (Right) -->
+<div class="flex flex-col items-center">
+<div class="org-line-v -mt-8 mb-0"></div>
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-[0_8px_30px_rgba(24,28,30,0.04)] flex flex-col items-center text-center w-60 group hover:bg-surface-container-high transition-all">
+<div class="w-16 h-16 rounded-full mb-3 ring-2 ring-primary/5 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="hispanic woman in bright blazer, enthusiastic smile, bright airy photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3ob3RsEw7KP-HD9uTK7NIIjA4iSjws4gRHLknpdehIN4N5y1nXAm9mBSb0GRrFa_m4Q8sy_dPfef2tPPjBrUKsBXymbI_g-F-eK5cm55onQIv7nHaoLZDPDd-hYsd0ZDqbX6t61ms5mzZGfTCg_m3jsIUYAnQKY2bXsPqJvX9yFbgVYENIdpVDn5pLEo-43FT8Vn4zUfPKHO4O-W2YALl1Oc_N2T_cxyMUVZdaKNUiFLsaDvh_7_PxT-5Fd62BlyYdWvXqtAkbIFt"/>
+</div>
+<h3 class="font-headline font-bold text-base text-on-surface">Elena Vaca</h3>
+<p class="text-xs text-on-surface-variant font-body mb-2">Directora de RRHH</p>
+<span class="px-2 py-0.5 bg-primary-fixed-dim/30 text-primary text-[10px] font-bold rounded-lg">CULTURA</span>
+</div>
+<div class="org-line-v"></div>
+<!-- Level 2 Sub-nodes -->
+<div class="grid grid-cols-1 gap-6 pt-6">
+<div class="bg-surface-container-lowest px-4 py-3 rounded-xl flex items-center gap-3 w-56 shadow-sm">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="young woman with minimalist style, professional headshot, neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5kf0fkzjbzaZbRTY405VVmPThOqViBAGvaLhiwTlvYeo2nXki21sWkVAfpEkq7Tx3QsfdR9EAzIURtgskjI7Yo84Uh2B_ZBVXukQX5FJfU7_z89OAJd9BVt958vScQCSYme-cK4qB20p2gxcZalXNoaJPpmItR5YUgPRyw9YjLOi6wJJZ07lI8njl6Af3NQydSgsVjqFxD8YkXV7rORR4mVwgELDLHCvvjRKFsQiRNgNPZqUhiA44y7mbywbHtSiXpv3ytDQMbneB"/>
+<div>
+<p class="text-sm font-headline font-bold">Lola Pérez</p>
+<p class="text-[10px] text-on-surface-variant">Talent Acquisition</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Quick View Bento Grid Section -->
+<section class="mt-24 mb-20">
+<h4 class="text-2xl font-headline font-bold text-on-surface mb-8">Información por Departamentos</h4>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 bg-primary-container p-8 rounded-2xl relative overflow-hidden text-on-primary-container group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl mb-4">groups</span>
+<h5 class="text-3xl font-headline font-extrabold mb-2">Diseño de Producto</h5>
+<p class="opacity-80 font-body mb-6">Liderando la visión visual y experiencia de usuario de la plataforma.</p>
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-primary-container" data-alt="avatar 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPo4hgk_tJFa429fib0M4f-Ik9TKfToCsYPyyd9fFpF1IRsiX7lh3TDIFz6YdNhv9YEhMUNYp4CHgKaOradLn--KnTeOGVNLIUNgFb4lYmazQs93FBpgJ5TzVjmws8_Of2tFyl_DzxrzciGek8oZvszsSXFYQ6gk1OZNSpu7jwy8Fa9t2cjbtCylL6bZxD-nP_Rnz42g-cNWAyxsum36pFWpFlotFzKCR3hCkWQh8aQkw9JNfr4REGRcjL3uIV8Oo6c7HT-i5wRYQK"/>
+<img class="w-10 h-10 rounded-full border-2 border-primary-container" data-alt="avatar 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUY7uVsxRxGwxRzlstbSwDZ_htEgHcr_KNHH_oW0132c_gNceh5Lr-VLBn6eKphXj_YHFmFbmBbCDVijvs2rD-76n9N-Fdrk7hFyVbsHwm7lHRxMvLrwUhryKlNgVbCWoEzP08P9XXjZkRDiTuXJ2RUILx7GRJeOJjg87ojnKFkAJC08RPHgFhLL4Q8RzU4EvTJPCbzNepW_7BxBFU9ZwFOIevRsobr287ieYup6C89QQHtoJR10Knm_UTGwk_iMShAI4CtrRwve7Q"/>
+<img class="w-10 h-10 rounded-full border-2 border-primary-container" data-alt="avatar 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6CGexPVZoHSlxuBydiU-n4YFIcIP2e6C8mhcEPa-cjuIQSdePoIrvQgdX7XS66tksiyqu8ZhR0zMn_VdVz2NgBGa_79z-kGSGl7LlL02TYtlFUbQersix1gf1VDUGPNh7X43_UBewdTdmBKA1gdOv0orXool-lQNgb0g1keQp7KAsLPDpsP0aBemRnznsXbjej84gH0KAW2bXOwvJlk5IzcjjUazdwcCR1JJNqlofy5qULdBn9Vopso9z7iEbnBwX3tJADojmTLZ3"/>
+<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-xs font-bold border-2 border-primary-container">+5</div>
+</div>
+</div>
+<div class="absolute right-[-20px] bottom-[-20px] opacity-10 rotate-12 transition-transform group-hover:scale-110 duration-500">
+<span class="material-symbols-outlined text-[160px]" style="font-variation-settings: 'FILL' 1;">palette</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary">engineering</span>
+<span class="text-xs font-bold text-on-surface-variant">12 personas</span>
+</div>
+<h5 class="text-xl font-headline font-bold text-on-surface">Ingeniería</h5>
+</div>
+<button class="text-primary font-headline font-bold text-sm flex items-center gap-2 mt-4"> Ver equipo <span class="material-symbols-outlined text-sm">arrow_forward</span></button>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary">diversity_3</span>
+<span class="text-xs font-bold text-on-surface-variant">4 personas</span>
+</div>
+<h5 class="text-xl font-headline font-bold text-on-surface">Cultura &amp; RRHH</h5>
+</div>
+<button class="text-primary font-headline font-bold text-sm flex items-center gap-2 mt-4"> Ver equipo <span class="material-symbols-outlined text-sm">arrow_forward</span></button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-2xl rounded-t-[2rem] shadow-[0_-8px_30px_rgb(0,0,0,0.04)]">
+<div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-3">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:text-indigo-500 transition-all active:scale-90 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-xs font-semibold tracking-wide uppercase mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-300 rounded-2xl px-6 py-2 active:scale-90 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-['Inter'] text-xs font-semibold tracking-wide uppercase mt-1">Directorio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:text-indigo-500 transition-all active:scale-90 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-['Inter'] text-xs font-semibold tracking-wide uppercase mt-1">Documentos</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 hover:text-indigo-500 transition-all active:scale-90 duration-150 ease-out" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-xs font-semibold tracking-wide uppercase mt-1">Perfil</span>
+</a>
+</div>
+</nav>
+</body></html>

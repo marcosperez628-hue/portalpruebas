@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Módulo de Mapeo de Nóminas | El Curador</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "surface-container": "#ebeef0",
+                        "surface-container-high": "#e5e9eb",
+                        "surface": "#f7fafc",
+                        "tertiary-container": "#506d7b",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-background": "#181c1e",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#001ede",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "primary": "#1b31e7",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#93f2f2",
+                        "on-primary-fixed": "#000865",
+                        "surface-bright": "#f7fafc",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3044f4",
+                        "on-primary-container": "#e8e8ff",
+                        "secondary-container": "#90efef",
+                        "outline": "#757688",
+                        "tertiary-fixed": "#c9e7f7",
+                        "on-tertiary-container": "#cfeefe",
+                        "inverse-surface": "#2d3133",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#181c1e",
+                        "background": "#f7fafc",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#eef1f3",
+                        "surface-variant": "#e0e3e5",
+                        "on-secondary-container": "#006e6e",
+                        "surface-container-low": "#f1f4f6",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "surface-dim": "#d7dadc",
+                        "primary-fixed": "#dfe0ff",
+                        "outline-variant": "#c5c5d9",
+                        "secondary": "#006a6a",
+                        "inverse-primary": "#bdc2ff",
+                        "tertiary": "#385562",
+                        "on-secondary-fixed": "#002020",
+                        "primary-container": "#3e51ff",
+                        "on-surface-variant": "#444556"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary/20">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center w-10 h-10 rounded-xl bg-primary text-on-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<h1 class="text-indigo-700 dark:text-indigo-400 font-manrope font-black tracking-tighter text-xl">El Curador</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-8 text-sm font-manrope font-bold uppercase tracking-widest text-slate-500">
+<a class="hover:text-indigo-600 transition-colors" href="#">Panel</a>
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600 pb-1" href="#">Nóminas</a>
+<a class="hover:text-indigo-600 transition-colors" href="#">Directorio</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-slate-200/50 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-slate-500">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden border-2 border-primary/10">
+<img alt="Avatar de Administrador" data-alt="professional headshot of a business executive in a light-filled modern office, soft lighting, professional attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJHhGKbVkp6ih-QjV7hegSkYCz5XrNcA1n45By-g3wdm2uB7lBkdFGarbwdJlNXNq-hXJRZpwUukTrT3mEkdcoaMsX7NKcqaE71L2xFo1CMukcc8KJ6VoPFg_1QqYlOKgUamcG84ASKMInJvuJn4Bbkde-9iEJ3OevOx1cFXbZomWtEmW9TyPX1TtOgj54ep_ySvgiEBCgm5Xla5Dfcr7xsfCEvGCEtYWYZIQc679-KVqcEyu00XMaM9gq6MuT7Jf6qWKOfmJaN92B"/>
+</div>
+</div>
+</div>
+</header>
+<!-- NavigationDrawer (Large Screen Only) -->
+<aside class="hidden lg:flex flex-col h-screen w-72 left-0 top-0 fixed pt-24 pb-8 px-4 bg-slate-50 dark:bg-slate-950 border-r-0 z-40">
+<div class="mb-8 px-4 py-6 rounded-3xl bg-surface-container-low">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-2xl bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+</div>
+<div>
+<p class="font-manrope font-bold text-on-surface">Administración Central</p>
+<p class="text-xs text-on-surface-variant font-medium">Líder de Organización</p>
+</div>
+</div>
+</div>
+<nav class="space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300 rounded-2xl font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Panel de Control</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300 rounded-2xl font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined">badge</span>
+<span>Personal</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-indigo-700 dark:text-indigo-400 bg-white dark:bg-slate-900 border-l-4 border-indigo-600 transition-all duration-300 rounded-r-2xl font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span>Nóminas</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300 rounded-2xl font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined">upload_file</span>
+<span>Carga Masiva</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 transition-all duration-300 rounded-2xl font-manrope font-semibold" href="#">
+<span class="material-symbols-outlined">settings_suggest</span>
+<span>Configuración</span>
+</a>
+</nav>
+</aside>
+<!-- Main Canvas -->
+<main class="lg:ml-72 pt-28 pb-32 px-6 md:px-12 min-h-screen">
+<!-- Header Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tighter text-on-surface mb-2">Mapeo de Nóminas</h2>
+<p class="font-body text-on-surface-variant max-w-lg">Procesamiento por lotes de recibos de sueldo. Nuestro sistema vincula automáticamente el contenido del PDF con los registros de empleados mediante el DNI.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="bg-surface-container-high text-on-surface px-6 py-3 rounded-full font-manrope font-bold transition-all hover:bg-surface-container-highest active:scale-95 flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">history</span>
+                        Ver Historial
+                    </button>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-8 py-3 rounded-full font-manrope font-bold shadow-lg shadow-primary/20 transition-all hover:brightness-110 active:scale-95 flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">upload_file</span>
+                        Subir Lote PDF
+                    </button>
+</div>
+</div>
+</section>
+<!-- Bento Grid Stats & Status -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+<!-- Scanning Progress -->
+<div class="md:col-span-2 p-8 rounded-3xl bg-surface-container-lowest border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-center mb-4">
+<span class="text-xs font-label uppercase tracking-widest text-on-surface-variant font-bold">Estado del Escaneo</span>
+<span class="flex items-center gap-2 text-secondary font-bold text-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+                            Motor Activo
+                        </span>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-6">Procesando Lote #8841</h3>
+</div>
+<div class="space-y-4">
+<div class="w-full bg-surface-container-high h-4 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-3/4 rounded-full shadow-[0_0_10px_rgba(27,49,231,0.4)]"></div>
+</div>
+<div class="flex justify-between text-sm font-medium">
+<span class="text-on-surface">342 de 450 archivos mapeados</span>
+<span class="text-primary font-bold">75% Completado</span>
+</div>
+</div>
+</div>
+<!-- Ready To Send Stat -->
+<div class="p-8 rounded-3xl bg-secondary-fixed text-on-secondary-fixed-variant flex flex-col justify-between overflow-hidden relative">
+<span class="material-symbols-outlined absolute -right-4 -top-4 text-9xl opacity-10">check_circle</span>
+<span class="text-xs font-label uppercase tracking-widest font-bold">Listo para Enviar</span>
+<div>
+<p class="text-5xl font-headline font-black mb-1">342</p>
+<p class="text-sm font-medium opacity-80">Mapeos Verificados</p>
+</div>
+</div>
+<!-- Unmapped Stat -->
+<div class="p-8 rounded-3xl bg-error-container text-on-error-container flex flex-col justify-between overflow-hidden relative">
+<span class="material-symbols-outlined absolute -right-4 -top-4 text-9xl opacity-10">warning</span>
+<span class="text-xs font-label uppercase tracking-widest font-bold">No Mapeados</span>
+<div>
+<p class="text-5xl font-headline font-black mb-1">108</p>
+<p class="text-sm font-medium opacity-80">Requiere Vínculo Manual</p>
+</div>
+</div>
+</div>
+<!-- Action Header -->
+<div class="flex items-center justify-between mb-6 px-4">
+<div class="flex items-center gap-6">
+<button class="text-primary font-manrope font-bold border-b-2 border-primary pb-2">Listos para Enviar (342)</button>
+<button class="text-on-surface-variant font-manrope font-medium hover:text-on-surface transition-colors pb-2">No Mapeados (108)</button>
+</div>
+<button class="flex items-center gap-2 bg-on-background text-surface px-6 py-2 rounded-full font-manrope font-bold text-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-lg">forward_to_inbox</span>
+                Enviar Todos los Listos
+            </button>
+</div>
+<!-- Mapping List -->
+<div class="bg-surface-container-lowest rounded-[2rem] overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant text-xs font-label uppercase tracking-widest">
+<th class="px-8 py-5 font-bold">Empleado / DNI</th>
+<th class="px-8 py-5 font-bold">Nombre de Archivo</th>
+<th class="px-8 py-5 font-bold">Confianza de Escaneo</th>
+<th class="px-8 py-5 font-bold">Período</th>
+<th class="px-8 py-5 text-right font-bold">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<!-- Item 1 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed font-bold">EM</div>
+<div>
+<p class="font-manrope font-bold text-on-surface">Elena Moretti</p>
+<p class="text-xs text-on-surface-variant">DNI: 44.291.002-K</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/60">description</span>
+<span class="text-sm font-medium">recibo_ago_24_moretti.pdf</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-24 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-full"></div>
+</div>
+<span class="text-xs font-bold text-secondary">99%</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm font-medium text-on-surface-variant">Agosto 2024</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 rounded-xl hover:bg-white transition-shadow shadow-none group-hover:shadow-sm">
+<span class="material-symbols-outlined text-on-surface-variant">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Item 2 -->
+<tr class="hover:bg-surface-container-low/50 transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-bold">JA</div>
+<div>
+<p class="font-manrope font-bold text-on-surface">Julian Alvarez</p>
+<p class="text-xs text-on-surface-variant">DNI: 38.112.559-2</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary/60">description</span>
+<span class="text-sm font-medium">recibo_ago_24_alvarez_j.pdf</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-24 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-[94%]"></div>
+</div>
+<span class="text-xs font-bold text-secondary">94%</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm font-medium text-on-surface-variant">Agosto 2024</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 rounded-xl hover:bg-white transition-shadow shadow-none group-hover:shadow-sm">
+<span class="material-symbols-outlined text-on-surface-variant">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Item 3 (Unmapped/Low Confidence) -->
+<tr class="hover:bg-error-container/10 transition-colors group">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-on-error-container font-bold italic">?</div>
+<div>
+<p class="font-manrope font-bold text-error">No Identificado</p>
+<p class="text-xs text-error/70">Error OCR: Múltiples DNI</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-error/60">warning</span>
+<span class="text-sm font-medium italic">SCAN_00924_P_LUCAS.pdf</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<div class="flex items-center gap-3">
+<div class="w-24 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-error h-full w-[35%]"></div>
+</div>
+<span class="text-xs font-bold text-error">35%</span>
+</div>
+</td>
+<td class="px-8 py-5 text-sm font-medium text-on-surface-variant">Desconocido</td>
+<td class="px-8 py-5 text-right">
+<button class="px-4 py-1.5 rounded-full bg-on-error-container text-white text-xs font-bold transition-transform active:scale-95">
+                                Vincular Manualmente
+                            </button>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Footer of list -->
+<div class="px-8 py-6 bg-surface-container-low/30 border-t border-surface-container flex items-center justify-between text-sm">
+<p class="text-on-surface-variant">Mostrando 3 de 450 resultados en el lote actual</p>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-xl bg-white flex items-center justify-center border border-outline-variant/20 hover:bg-surface-container-low"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-md">1</button>
+<button class="w-10 h-10 rounded-xl bg-white flex items-center justify-center border border-outline-variant/20 hover:bg-surface-container-low">2</button>
+<button class="w-10 h-10 rounded-xl bg-white flex items-center justify-center border border-outline-variant/20 hover:bg-surface-container-low">3</button>
+<button class="w-10 h-10 rounded-xl bg-white flex items-center justify-center border border-outline-variant/20 hover:bg-surface-container-low"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg shadow-[0_-8px_30px_rgba(0,0,0,0.04)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Directorio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-indigo-600 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-900/30 rounded-xl px-3 py-1.5 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Docs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-indigo-500 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-inter text-[11px] font-medium uppercase tracking-widest mt-1">Perfil</span>
+</a>
+</nav>
+<!-- Floating Helper Bubble -->
+<div class="fixed bottom-24 lg:bottom-12 right-6 lg:right-12 z-50">
+<button class="w-14 h-14 rounded-2xl bg-on-background text-surface-container-lowest shadow-2xl flex items-center justify-center group hover:scale-110 transition-transform">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform">smart_toy</span>
+<div class="absolute right-16 px-4 py-2 bg-on-background text-surface text-xs rounded-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                Asistente OCR Activo
+            </div>
+</button>
+</div>
+</body></html>

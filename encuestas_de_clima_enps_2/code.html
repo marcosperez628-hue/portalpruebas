@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#006e6e",
+                        "secondary": "#006a6a",
+                        "surface-container-high": "#e5e9eb",
+                        "background": "#f7fafc",
+                        "on-surface": "#181c1e",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "outline": "#757688",
+                        "on-tertiary-fixed": "#001f2a",
+                        "tertiary-fixed": "#c9e7f7",
+                        "surface-container-low": "#f1f4f6",
+                        "surface-container-highest": "#e0e3e5",
+                        "primary-fixed": "#dfe0ff",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "secondary-fixed": "#93f2f2",
+                        "surface-dim": "#d7dadc",
+                        "tertiary": "#385562",
+                        "surface-container": "#ebeef0",
+                        "inverse-on-surface": "#eef1f3",
+                        "tertiary-fixed-dim": "#adcbda",
+                        "on-tertiary-container": "#cfeefe",
+                        "inverse-surface": "#2d3133",
+                        "outline-variant": "#c5c5d9",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#90efef",
+                        "primary-container": "#3e51ff",
+                        "on-primary-fixed": "#000865",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "on-primary-fixed-variant": "#001ede",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#444556",
+                        "on-secondary-fixed": "#002020",
+                        "inverse-primary": "#bdc2ff",
+                        "on-primary-container": "#e8e8ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#506d7b",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#3044f4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#181c1e",
+                        "surface-bright": "#f7fafc",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#2e4b57",
+                        "primary": "#1b31e7",
+                        "surface-variant": "#e0e3e5",
+                        "surface": "#f7fafc",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-[#f7fafc] dark:bg-[#181c1e] docked full-width top-0 sticky z-40">
+<div class="flex justify-between items-center px-8 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="Employee Profile Picture" class="w-full h-full object-cover" data-alt="Professional headshot of a smiling employee in a creative office setting with soft background bokeh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFG7wARIgVdAiL0x_Ml3Fkn-gawMXL_0szgV6PmIWgKEsbGDTLHCvfBTQrm9XIbLY-OHTVzZNJG8Mu8vhFzFSxclKQwyc3F62rwJG_nhd4D6BIRKQBjdHDeKGL1UuaP1LOXHvl-1WeioejpV7Wa---jbwkCBB6-PnL6owU0WYbhehrGggyPf8tf7WU9DMGwUUpRV7ycsS_yNd1evPOHHfMustgfUWCmK0Fx4Dv177rUDMTA5_h_riO_wbsM-kAJPQ5i6vtBCGQloO5"/>
+</div>
+<h1 class="font-['Manrope'] font-black text-indigo-600 dark:text-indigo-400 text-2xl tracking-tighter">The Workspace</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 font-medium hover:bg-slate-100 transition-colors px-3 py-2 rounded-lg" href="#">Home</a>
+<a class="text-slate-500 font-medium hover:bg-slate-100 transition-colors px-3 py-2 rounded-lg" href="#">Reviews</a>
+<a class="text-slate-500 font-medium hover:bg-slate-100 transition-colors px-3 py-2 rounded-lg" href="#">Time</a>
+<a class="text-slate-500 font-medium hover:bg-slate-100 transition-colors px-3 py-2 rounded-lg" href="#">Jobs</a>
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600 px-3 py-2" href="#">Surveys</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:bg-slate-100 transition-colors p-2 rounded-full">notifications</button>
+</div>
+</div>
+</header>
+<div class="flex max-w-screen-2xl mx-auto min-h-screen">
+<!-- NavigationDrawer (Sidebar) -->
+<aside class="hidden lg:flex flex-col h-full py-8 w-80 bg-[#f1f4f6] dark:bg-[#1c2124] rounded-r-3xl sticky top-24">
+<div class="px-8 mb-10">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-indigo-600 flex items-center justify-center text-white font-bold">AR</div>
+<div>
+<p class="font-['Manrope'] font-bold text-on-surface">Alex Rivera</p>
+<p class="text-xs text-on-surface-variant font-medium">Product Strategy</p>
+</div>
+</div>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="text-slate-500 hover:text-slate-900 px-8 py-4 flex items-center gap-3 transition-all hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-['Manrope'] font-semibold">My Performance</span>
+</a>
+<a class="text-slate-500 hover:text-slate-900 px-8 py-4 flex items-center gap-3 transition-all hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">schedule</span>
+<span class="font-['Manrope'] font-semibold">Time Tracking</span>
+</a>
+<a class="text-slate-500 hover:text-slate-900 px-8 py-4 flex items-center gap-3 transition-all hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">group_add</span>
+<span class="font-['Manrope'] font-semibold">Recruitment</span>
+</a>
+<a class="bg-white dark:bg-slate-800 text-indigo-600 shadow-sm rounded-xl ml-4 mr-6 px-4 py-4 flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-['Manrope'] font-semibold">Engagement</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 px-4 md:px-12 py-8 overflow-x-hidden">
+<!-- Hero Banner -->
+<section class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-primary to-primary-container p-8 md:p-16 mb-12 text-white">
+<div class="relative z-10 max-w-2xl">
+<span class="inline-block px-4 py-1 rounded-full bg-white/20 backdrop-blur-md font-label text-xs font-bold uppercase tracking-widest mb-6">Encuesta eNPS activa</span>
+<h2 class="font-headline font-extrabold text-4xl md:text-6xl tracking-tight mb-6">Tu voz define nuestra cultura.</h2>
+<p class="text-lg text-primary-fixed leading-relaxed mb-10 opacity-90">Participa en nuestra encuesta trimestral de compromiso. Es 100% anónima y solo toma 2 minutos.</p>
+<button class="bg-white text-primary font-bold px-8 py-4 rounded-xl hover:bg-surface-container-lowest transition-all scale-100 active:scale-95 flex items-center gap-2">
+                        Comenzar Ahora
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Abstract Glass Shapes -->
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-white/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 right-24 w-96 h-96 bg-secondary-container/20 rounded-full blur-2xl"></div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Anonymous Quick Survey -->
+<div class="lg:col-span-7 flex flex-col gap-8">
+<div class="bg-surface-container-lowest rounded-3xl p-8 shadow-sm">
+<div class="flex justify-between items-start mb-8">
+<div>
+<h3 class="font-headline font-bold text-2xl mb-1">Encuestas Rápidas</h3>
+<p class="text-on-surface-variant">Preguntas anónimas de un solo clic.</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-3xl">bolt</span>
+</div>
+<div class="space-y-10">
+<!-- Question 1 -->
+<div class="space-y-4">
+<p class="font-semibold text-lg">¿Qué tan probable es que recomiendes trabajar aquí a un amigo?</p>
+<div class="flex justify-between gap-2 md:gap-4 overflow-x-auto no-scrollbar pb-2">
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">1</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">2</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">3</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">4</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">5</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">6</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">7</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">8</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-indigo-600 bg-indigo-50 text-indigo-600 font-bold transition-all flex items-center justify-center">9</button>
+<button class="w-10 h-10 md:w-12 md:h-12 rounded-xl border-2 border-surface-container text-on-surface-variant font-bold hover:border-primary hover:text-primary transition-all flex items-center justify-center">10</button>
+</div>
+<div class="flex justify-between text-xs font-bold text-on-surface-variant uppercase tracking-widest px-1">
+<span>Poco probable</span>
+<span>Muy probable</span>
+</div>
+</div>
+<!-- Question 2 -->
+<div class="space-y-4 pt-4 border-t border-surface-container-low">
+<p class="font-semibold text-lg">¿Cómo calificarías tu equilibrio vida-trabajo esta semana?</p>
+<div class="flex gap-4">
+<button class="flex-1 py-4 px-2 rounded-2xl bg-surface-container-low hover:bg-primary-container hover:text-white transition-all text-center">
+<span class="block text-2xl mb-1">😔</span>
+<span class="text-xs font-bold uppercase">Bajo</span>
+</button>
+<button class="flex-1 py-4 px-2 rounded-2xl bg-surface-container-low hover:bg-primary-container hover:text-white transition-all text-center">
+<span class="block text-2xl mb-1">😐</span>
+<span class="text-xs font-bold uppercase">Medio</span>
+</button>
+<button class="flex-1 py-4 px-2 rounded-2xl bg-primary-container text-white text-center">
+<span class="block text-2xl mb-1">😊</span>
+<span class="text-xs font-bold uppercase">Bueno</span>
+</button>
+<button class="flex-1 py-4 px-2 rounded-2xl bg-surface-container-low hover:bg-primary-container hover:text-white transition-all text-center">
+<span class="block text-2xl mb-1">✨</span>
+<span class="text-xs font-bold uppercase">Excelente</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Suggestion Box -->
+<div class="bg-surface-container-low rounded-3xl p-8">
+<h3 class="font-headline font-bold text-2xl mb-2">Buzón de Sugerencias</h3>
+<p class="text-on-surface-variant mb-6">Comparte tus ideas para mejorar el equipo. Tu identidad nunca será revelada.</p>
+<div class="relative">
+<textarea class="w-full min-h-[150px] bg-white border-0 rounded-2xl p-6 focus:ring-2 focus:ring-primary transition-all text-on-surface resize-none shadow-sm" placeholder="Escribe aquí tu sugerencia anónima..."></textarea>
+<div class="absolute bottom-4 right-4 flex items-center gap-3">
+<span class="text-xs font-medium text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">lock</span> Anónimo
+                                </span>
+<button class="bg-indigo-600 text-white p-3 rounded-xl hover:shadow-lg transition-all">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Visualization Panel (Engagement) -->
+<div class="lg:col-span-5 space-y-8">
+<div class="bg-surface-container-lowest rounded-3xl p-8 border border-surface-container-high/20 shadow-sm">
+<h4 class="font-headline font-bold text-xl mb-6">Compromiso del Equipo</h4>
+<div class="space-y-8">
+<!-- eNPS Metric -->
+<div class="flex items-center justify-between">
+<div class="space-y-1">
+<p class="text-3xl font-black text-indigo-600 tracking-tighter">+48</p>
+<p class="text-xs font-bold uppercase text-on-surface-variant tracking-wider">Score eNPS actual</p>
+</div>
+<div class="text-right">
+<p class="text-secondary font-bold flex items-center justify-end gap-1">
+<span class="material-symbols-outlined text-sm">trending_up</span> 12%
+                                    </p>
+<p class="text-[10px] text-on-surface-variant uppercase">vs mes anterior</p>
+</div>
+</div>
+<!-- Progress Bars -->
+<div class="space-y-6">
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span>Participación</span>
+<span>84%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 84%;"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span>Clima Laboral</span>
+<span>7.8/10</span>
+</div>
+<div class="h-2 w-full bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full bg-secondary-fixed-dim rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sentiment Card -->
+<div class="bg-tertiary-container rounded-3xl p-8 text-on-tertiary-container relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="font-headline font-bold text-xl mb-4">Pulso de Sentimiento</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 bg-white/20 rounded-full text-xs font-bold">Optimismo</span>
+<span class="px-3 py-1.5 bg-white/20 rounded-full text-xs font-bold">Colaboración</span>
+<span class="px-3 py-1.5 bg-white/40 rounded-full text-xs font-bold">Crecimiento</span>
+<span class="px-3 py-1.5 bg-white/10 rounded-full text-xs font-bold">Flexibilidad</span>
+</div>
+<p class="mt-6 text-sm italic opacity-80 leading-relaxed">"El equipo se siente altamente motivado por los nuevos proyectos de IA y el horario flexible."</p>
+</div>
+<span class="material-symbols-outlined absolute -bottom-6 -right-6 text-9xl opacity-10">sentiment_very_satisfied</span>
+</div>
+<!-- Recent Updates -->
+<div class="space-y-4">
+<h4 class="font-label text-xs font-black uppercase tracking-[0.2em] text-on-surface-variant px-2">Actividad Reciente</h4>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-white shadow-sm transition-transform hover:scale-[1.02] duration-200 cursor-pointer">
+<div class="w-10 h-10 rounded-xl bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">campaign</span>
+</div>
+<div>
+<p class="text-sm font-bold">Nueva acción basada en feedback</p>
+<p class="text-xs text-on-surface-variant">Implementación de "Viernes de Enfoque"</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-2xl bg-white shadow-sm transition-transform hover:scale-[1.02] duration-200 cursor-pointer">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined">poll</span>
+</div>
+<div>
+<p class="text-sm font-bold">Encuesta de Beneficios cerrada</p>
+<p class="text-xs text-on-surface-variant">42 sugerencias recolectadas</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="h-32 md:hidden"></div> <!-- Spacer for mobile nav -->
+</main>
+</div>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-white/80 dark:bg-[#181c1e]/80 backdrop-blur-xl shadow-[0_-12px_40px_rgba(24,28,30,0.06)] rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-indigo-500 transition-all" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-indigo-500 transition-all" href="#">
+<span class="material-symbols-outlined">rocket_launch</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Reviews</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-indigo-500 transition-all" href="#">
+<span class="material-symbols-outlined">timer</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Time</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-indigo-500 transition-all" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Jobs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-indigo-600 bg-indigo-50 dark:bg-indigo-900/20 rounded-2xl px-4 py-2 scale-110 duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">poll</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest mt-1">Surveys</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#001ede",
+                    "secondary-fixed": "#93f2f2",
+                    "on-secondary-container": "#006e6e",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f1f4f6",
+                    "tertiary-container": "#506d7b",
+                    "surface-container-high": "#e5e9eb",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "tertiary-fixed": "#c9e7f7",
+                    "primary-container": "#3e51ff",
+                    "outline-variant": "#c5c5d9",
+                    "primary": "#1b31e7",
+                    "on-surface": "#181c1e",
+                    "surface-tint": "#3044f4",
+                    "surface": "#f7fafc",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d7dadc",
+                    "on-tertiary-fixed": "#001f2a",
+                    "outline": "#757688",
+                    "inverse-on-surface": "#eef1f3",
+                    "background": "#f7fafc",
+                    "on-surface-variant": "#444556",
+                    "surface-bright": "#f7fafc",
+                    "secondary": "#006a6a",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e0e3e5",
+                    "primary-fixed-dim": "#bdc2ff",
+                    "primary-fixed": "#dfe0ff",
+                    "on-tertiary-container": "#cfeefe",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#2d3133",
+                    "secondary-fixed-dim": "#76d6d5",
+                    "on-primary-container": "#e8e8ff",
+                    "tertiary-fixed-dim": "#adcbda",
+                    "surface-container": "#ebeef0",
+                    "on-background": "#181c1e",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "tertiary": "#385562",
+                    "secondary-container": "#90efef",
+                    "on-primary-fixed": "#000865",
+                    "inverse-primary": "#bdc2ff",
+                    "on-tertiary-fixed-variant": "#2e4b57",
+                    "on-secondary-fixed": "#002020"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7fafc; }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-card { backdrop-filter: blur(20px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-40 flex justify-between items-center px-6 py-4 bg-slate-50/80 backdrop-blur-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="text-2xl font-black text-indigo-700 tracking-tighter">Portal Ethos</div>
+<nav class="hidden md:flex ml-10 space-x-8">
+<a class="text-indigo-700 font-headline font-bold tracking-tight text-lg" href="#">Dashboard</a>
+<a class="text-slate-500 hover:bg-slate-200/50 transition-colors px-3 py-1 rounded-xl" href="#">Documentos</a>
+<a class="text-slate-500 hover:bg-slate-200/50 transition-colors px-3 py-1 rounded-xl" href="#">Nóminas</a>
+</nav>
+</div>
+<div class="flex items-center gap-3">
+<button class="material-symbols-outlined text-slate-500 hover:bg-slate-200/50 p-2 rounded-full transition-colors">notifications</button>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border-2 border-primary-container">
+<img alt="Foto de perfil del empleado" class="w-full h-full object-cover" data-alt="Close-up portrait of a professional male designer with glasses in a bright studio, soft natural lighting, high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7Kte7hGspzLbt5Fv38XIY9ipLoDudhD-LBRQ7009wY9wygO8f4kuLMhsNPYEV3XyF1fNIEwRyqfqZOfLTGiSVSx1mKeSGwFUMF4veuIimghbX8KGy47HUuiN88L3k9k3N5AW961LtWE2ljYJIRxrJ-KB40kF7BTRjnmGi74KpJzutuuq2hkY2lRl48sRl3GU9jYGHMM69YJe2eVgEHrm3X6lmxoZDeH_5dsh7fZhL6K9AIJuENtBXQzp3v6bCYIJR7bU8XBp78k_F"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 md:pl-80 max-w-7xl mx-auto">
+<!-- NavigationDrawer (Mobile suppressed, Desktop revealed) -->
+<aside class="fixed inset-y-0 left-0 z-50 flex flex-col p-6 bg-white w-80 rounded-r-3xl shadow-2xl hidden md:flex">
+<div class="flex items-center gap-4 mb-10 pb-6 border-b border-surface-container">
+<div class="w-14 h-14 rounded-2xl overflow-hidden shadow-lg">
+<img alt="Avatar de usuario" class="w-full h-full object-cover" data-alt="Professional headshot of a creative male executive, clean background, soft directional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQNp_iW9pWtL-lL47zgJpAAzI6UFR-sYTbIgWoUPfrz7saxjDiu17KczatzOE2KGgUBPqUPK2BzFSdVggYZAlAMC-1l4IO2gtP-u61qruYllE5-vne_4a-YLgkdXFHbZYY4FmtHFy2PcOwafAKb4tDQJgreJrvKiuka59cQUnCigWzdQDBrgnSfqUivflEP98yyTM65kXIHX1PSKRGfDiYk_HX0DGhHlD5D3rvIvBtZSUYahyOHGsrO0tYVXZgAfRfYjCWzOGDPmrU"/>
+</div>
+<div>
+<h3 class="font-headline font-bold text-slate-900">Alex Rivera</h3>
+<p class="text-xs font-medium text-slate-500 uppercase tracking-widest">Diseñador UX Senior</p>
+</div>
+</div>
+<nav class="space-y-2 flex-grow">
+<div class="flex items-center gap-4 px-4 py-3 rounded-2xl bg-indigo-50 text-indigo-700 border-l-4 border-indigo-600 font-headline font-semibold text-sm">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 rounded-2xl text-slate-600 hover:pl-6 hover:bg-slate-50 transition-all font-headline font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined">description</span>
+<span>Documentos</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 rounded-2xl text-slate-600 hover:pl-6 hover:bg-slate-50 transition-all font-headline font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined">payments</span>
+<span>Nóminas</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 rounded-2xl text-slate-600 hover:pl-6 hover:bg-slate-50 transition-all font-headline font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined">calendar_month</span>
+<span>Calendario</span>
+</div>
+<div class="flex items-center gap-4 px-4 py-3 rounded-2xl text-slate-600 hover:pl-6 hover:bg-slate-50 transition-all font-headline font-semibold text-sm cursor-pointer">
+<span class="material-symbols-outlined">settings</span>
+<span>Configuración</span>
+</div>
+</nav>
+</aside>
+<!-- Profile Hero Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="text-primary font-headline font-extrabold tracking-widest text-xs uppercase mb-2 block">Ficha del Trabajador</span>
+<h1 class="text-4xl md:text-5xl font-headline font-black text-on-surface tracking-tighter">Pestaña Contrato</h1>
+</div>
+<div class="flex gap-3">
+<button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-xl font-headline font-bold text-sm shadow-sm hover:scale-105 transition-transform flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">edit</span>
+                        Editar Contrato
+                    </button>
+<button class="bg-primary bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-3 rounded-xl font-headline font-bold text-sm shadow-lg hover:shadow-primary/20 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">download</span>
+                        Descargar PDF
+                    </button>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Main Contract Info -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Card: Puesto & Departamento -->
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-full shadow-sm flex items-center gap-8 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16 transition-transform group-hover:scale-110"></div>
+<div class="w-20 h-20 bg-indigo-50 rounded-2xl flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">work</span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-1">
+<span class="text-slate-400 font-label font-bold text-[10px] uppercase tracking-widest">Puesto Actual</span>
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-pulse"></span>
+</div>
+<h2 class="text-2xl font-headline font-bold text-on-surface">Senior UX/UI Designer</h2>
+<p class="text-on-surface-variant font-body mt-1">Departamento de Innovación Digital</p>
+</div>
+<div class="hidden lg:block border-l border-outline-variant/20 pl-8">
+<span class="text-slate-400 font-label font-bold text-[10px] uppercase tracking-widest block mb-1">Rol</span>
+<div class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-[11px] font-bold inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">admin_panel_settings</span>
+                        ADMINISTRADOR
+                    </div>
+</div>
+</div>
+<!-- Card: Salario -->
+<div class="bg-surface-container-lowest p-8 rounded-full shadow-sm flex flex-col justify-center relative overflow-hidden group">
+<div class="w-12 h-12 bg-secondary-container rounded-xl flex items-center justify-center text-on-secondary-container mb-4">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="text-slate-400 font-label font-bold text-[10px] uppercase tracking-widest mb-1">Salario Bruto Anual</span>
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-headline font-black text-on-surface">48.500</span>
+<span class="text-xl font-headline font-bold text-primary">€</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-secondary">trending_up</span>
+                    +5% respecto al año anterior
+                </p>
+</div>
+<!-- Grid Items: Row 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm flex items-center gap-4">
+<div class="w-12 h-12 bg-slate-100 rounded-xl flex items-center justify-center text-slate-600">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<div>
+<span class="text-slate-400 font-label font-bold text-[10px] uppercase tracking-widest block mb-1">Fecha de Inicio</span>
+<p class="font-headline font-bold text-on-surface">12 Oct, 2021</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm flex items-center gap-4">
+<div class="w-12 h-12 bg-slate-100 rounded-xl flex items-center justify-center text-slate-600">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<span class="text-slate-400 font-label font-bold text-[10px] uppercase tracking-widest block mb-1">Jornada</span>
+<p class="font-headline font-bold text-on-surface">40 Horas / Semanal</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-full shadow-sm flex items-center gap-4">
+<div class="w-12 h-12 bg-slate-100 rounded-xl flex items-center justify-center text-slate-600">
+<span class="material-symbols-outlined">badge</span>
+</div>
+<div>
+<span class="text-slate-400 font-label font-bold text-[10px] uppercase tracking-widest block mb-1">Tipo Contrato</span>
+<p class="font-headline font-bold text-on-surface">Indefinido</p>
+</div>
+</div>
+</section>
+<!-- Main Content Area: Two Columns -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Side: Vacations & Prorrateo -->
+<div class="lg:col-span-2 space-y-8">
+<div class="bg-surface-container-lowest p-8 rounded-full shadow-sm">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h3 class="text-xl font-headline font-bold text-on-surface tracking-tight">Gestión de Vacaciones</h3>
+<p class="text-on-surface-variant text-sm mt-1">Año natural actual: 2024</p>
+</div>
+<div class="text-right">
+<span class="text-3xl font-headline font-black text-primary">18 / 22</span>
+<span class="text-slate-400 font-label font-bold text-[10px] uppercase tracking-widest block">Días Disfrutados</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="relative w-full h-4 bg-surface-container rounded-full overflow-hidden mb-6">
+<div class="absolute top-0 left-0 h-full bg-primary bg-gradient-to-r from-primary to-primary-container rounded-full" style="width: 82%"></div>
+</div>
+<!-- Vacation Breakdown Bento -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-surface-container-low p-4 rounded-xl">
+<span class="text-[10px] font-bold text-slate-500 uppercase block mb-1">Prorrateo Acumulado</span>
+<p class="font-headline font-bold text-on-surface">1.83 días/mes</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl border-l-4 border-secondary">
+<span class="text-[10px] font-bold text-slate-500 uppercase block mb-1">Días Disponibles</span>
+<p class="font-headline font-bold text-secondary">4 Días restantes</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<span class="text-[10px] font-bold text-slate-500 uppercase block mb-1">Próxima Caducidad</span>
+<p class="font-headline font-bold text-on-surface">15 Ene, 2025</p>
+</div>
+</div>
+<div class="mt-8 p-6 bg-indigo-50/50 rounded-2xl border border-indigo-100">
+<h4 class="font-headline font-bold text-indigo-700 text-sm mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">info</span>
+                            Explicación del Prorrateo
+                        </h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            Su contrato estipula 22 días laborables de vacaciones anuales. El cálculo se realiza en base a los días trabajados en el año natural (365 días). A día de hoy, ha generado 14.6 días de los cuales ha disfrutado 18 (incluyendo el adelanto de cuota anual autorizado).
+                        </p>
+</div>
+</div>
+</div>
+<!-- Right Side: Timeline Historial -->
+<div class="bg-surface-container-lowest p-8 rounded-full shadow-sm flex flex-col">
+<h3 class="text-xl font-headline font-bold text-on-surface tracking-tight mb-8">Historial de Cambios</h3>
+<div class="space-y-8 relative flex-grow">
+<!-- Vertical Line -->
+<div class="absolute left-[11px] top-2 bottom-2 w-[2px] bg-outline-variant/30"></div>
+<!-- Timeline Item 1 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center ring-4 ring-white">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">upgrade</span>
+</div>
+<div>
+<p class="text-xs font-bold text-primary mb-1">01 ENE, 2024</p>
+<h4 class="font-headline font-bold text-sm text-on-surface">Actualización Salarial</h4>
+<p class="text-xs text-on-surface-variant mt-1">Incremento del 5% por revisión anual de objetivos (OKR Q4).</p>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-slate-200 flex items-center justify-center ring-4 ring-white">
+<span class="material-symbols-outlined text-[14px] text-slate-500">edit_note</span>
+</div>
+<div>
+<p class="text-xs font-bold text-slate-500 mb-1">15 SEP, 2023</p>
+<h4 class="font-headline font-bold text-sm text-on-surface">Cambio de Departamento</h4>
+<p class="text-xs text-on-surface-variant mt-1">Traslado de 'Diseño Gráfico' a 'Innovación Digital'.</p>
+</div>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-secondary-fixed flex items-center justify-center ring-4 ring-white">
+<span class="material-symbols-outlined text-[14px] text-on-secondary-container">military_tech</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-secondary-container mb-1">12 OCT, 2022</p>
+<h4 class="font-headline font-bold text-sm text-on-surface">Promoción a Senior</h4>
+<p class="text-xs text-on-surface-variant mt-1">Cambio de categoría profesional tras 1 año de permanencia.</p>
+</div>
+</div>
+<!-- Timeline Item 4 -->
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-slate-200 flex items-center justify-center ring-4 ring-white">
+<span class="material-symbols-outlined text-[14px] text-slate-500">assignment_turned_in</span>
+</div>
+<div>
+<p class="text-xs font-bold text-slate-500 mb-1">12 OCT, 2021</p>
+<h4 class="font-headline font-bold text-sm text-on-surface">Alta de Contrato</h4>
+<p class="text-xs text-on-surface-variant mt-1">Contrato Indefinido inicial firmado por ambas partes.</p>
+</div>
+</div>
+</div>
+<button class="mt-8 w-full py-3 border border-outline-variant/50 rounded-xl text-sm font-headline font-bold text-slate-600 hover:bg-slate-50 transition-colors">
+                    Ver historial completo
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/90 backdrop-blur-lg shadow-[0_-8px_30px_rgb(0,0,0,0.04)] md:hidden rounded-t-[2rem]">
+<div class="flex flex-col items-center justify-center text-slate-400 py-2">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-indigo-600 bg-indigo-50/50 rounded-2xl px-4 py-2 scale-110">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">assignment</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Trámites</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 py-2">
+<span class="material-symbols-outlined">groups</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Equipo</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 py-2">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[11px] font-medium uppercase tracking-widest mt-1">Perfil</span>
+</div>
+</nav>
+</body></html>
